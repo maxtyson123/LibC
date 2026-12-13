@@ -7,7 +7,7 @@ src/errno.c \- Implements where the error codes are stored\&.
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <errno\&.h>\fP
+\fR#include <errno\&.h>\fP
 .br
 
 .SS "Functions"
@@ -45,14 +45,15 @@ Max Tyson
 Definition in file \fBerrno\&.c\fP\&.
 .SH "Function Documentation"
 .PP 
-.SS "int * __errno_location (void)"
+.SS "int * __errno_location (void )"
 
 .PP
-Definition at line \fB15\fP of file \fBerrno\&.c\fP\&..PP
+Definition at line \fB15\fP of file \fBerrno\&.c\fP\&.
 .nf
 15                             {
 16  return &__errno_storage;
 17 }
+.PP
 .fi
 
 .SH "Variable Documentation"

@@ -7,23 +7,23 @@ include/stdarg.h \- Handle variable argument lists\&.
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <libc_common\&.h>\fP
+\fR#include <libc_common\&.h>\fP
 .br
 
 .SS "Macros"
 
 .in +1c
 .ti -1c
-.RI "#define \fBva_start\fP(ap,  argN)   __builtin_va_start(ap, argN)"
+.RI "#define \fBva_start\fP(ap,  argN)"
 .br
 .ti -1c
-.RI "#define \fBva_arg\fP(ap,  type)   __builtin_va_arg(ap, type)"
+.RI "#define \fBva_arg\fP(ap,  type)"
 .br
 .ti -1c
-.RI "#define \fBva_copy\fP(dest,  src)   __builtin_va_copy(dest, src)"
+.RI "#define \fBva_copy\fP(dest,  src)"
 .br
 .ti -1c
-.RI "#define \fBva_end\fP(ap)   __builtin_va_end(ap)"
+.RI "#define \fBva_end\fP(ap)"
 .br
 .in -1c
 .SS "Typedefs"
@@ -59,19 +59,39 @@ Max Tyson
 Definition in file \fBstdarg\&.h\fP\&.
 .SH "Macro Definition Documentation"
 .PP 
-.SS "#define va_arg(ap, type)   __builtin_va_arg(ap, type)"
+.SS "#define va_arg( ap,  type)"
+\fBValue:\fP
+.nf
+__builtin_va_arg(ap, type)
+.PP
+.fi
 
 .PP
 Definition at line \fB25\fP of file \fBstdarg\&.h\fP\&.
-.SS "#define va_copy(dest, src)   __builtin_va_copy(dest, src)"
+.SS "#define va_copy( dest,  src)"
+\fBValue:\fP
+.nf
+__builtin_va_copy(dest, src)
+.PP
+.fi
 
 .PP
 Definition at line \fB26\fP of file \fBstdarg\&.h\fP\&.
-.SS "#define va_end(ap)   __builtin_va_end(ap)"
+.SS "#define va_end( ap)"
+\fBValue:\fP
+.nf
+__builtin_va_end(ap)
+.PP
+.fi
 
 .PP
 Definition at line \fB27\fP of file \fBstdarg\&.h\fP\&.
-.SS "#define va_start(ap, argN)   __builtin_va_start(ap, argN)"
+.SS "#define va_start( ap,  argN)"
+\fBValue:\fP
+.nf
+__builtin_va_start(ap, argN)
+.PP
+.fi
 
 .PP
 Definition at line \fB24\fP of file \fBstdarg\&.h\fP\&.

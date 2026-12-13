@@ -7,11 +7,11 @@ include/sys/socket.h \- Provides networking sockets\&.
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <libc_common\&.h>\fP
+\fR#include <libc_common\&.h>\fP
 .br
-\fC#include <stdint\&.h>\fP
+\fR#include <stdint\&.h>\fP
 .br
-\fC#include <sys/types\&.h>\fP
+\fR#include <sys/types\&.h>\fP
 .br
 
 .SS "Classes"
@@ -57,11 +57,11 @@ include/sys/socket.h \- Provides networking sockets\&.
 .br
 .RI "Indicates that the data array contains the access rights to be sent or received\&. "
 .ti -1c
-.RI "#define \fBCMSG_ALIGN\fP(length)   (((length) + sizeof(size_t) \- 1) & ~(sizeof(size_t) \- 1))"
+.RI "#define \fBCMSG_ALIGN\fP(length)"
 .br
 .RI "Align a length to the CMSG spec\&. "
 .ti -1c
-.RI "#define \fBCMSG_DATA\fP(cmsg)   ((unsigned char *)(cmsg) + \fBCMSG_ALIGN\fP(sizeof(struct \fBcmsghdr\fP)))"
+.RI "#define \fBCMSG_DATA\fP(cmsg)"
 .br
 .RI "Pointer to the data array associated with the cmsghdr structure\&. "
 .ti -1c
@@ -73,11 +73,11 @@ include/sys/socket.h \- Provides networking sockets\&.
 .br
 .RI "The first cmsg header from a message\&. "
 .ti -1c
-.RI "#define \fBCMSG_SPACE\fP(length)   (\fBCMSG_ALIGN\fP(sizeof(struct \fBcmsghdr\fP)) + \fBCMSG_ALIGN\fP(length))"
+.RI "#define \fBCMSG_SPACE\fP(length)"
 .br
-.RI "The space required by an ancillary data object of the specified length and its cmsghdr structure (aligned) "
+.RI "The space required by an ancillary data object of the specified length and its cmsghdr structure (aligned)\&. "
 .ti -1c
-.RI "#define \fBCMSG_LEN\fP(length)   (\fBCMSG_ALIGN\fP(sizeof(struct \fBcmsghdr\fP)) + (length))"
+.RI "#define \fBCMSG_LEN\fP(length)"
 .br
 .RI "The value to store in cmsg_len\&. "
 .ti -1c
@@ -159,7 +159,7 @@ include/sys/socket.h \- Provides networking sockets\&.
 .ti -1c
 .RI "#define \fBSO_RCVLOWAT\fP   12"
 .br
-.RI "Receive 'low water mark'\&. "
+.RI "Receive "low water mark"\&. "
 .ti -1c
 .RI "#define \fBSO_RCVTIMEO\fP   13"
 .br
@@ -175,7 +175,7 @@ include/sys/socket.h \- Provides networking sockets\&.
 .ti -1c
 .RI "#define \fBSO_SNDLOWAT\fP   16"
 .br
-.RI "Send 'low water mark'\&. "
+.RI "Send "low water mark"\&. "
 .ti -1c
 .RI "#define \fBSO_SNDTIMEO\fP   17"
 .br
@@ -191,11 +191,11 @@ include/sys/socket.h \- Provides networking sockets\&.
 .ti -1c
 .RI "#define \fBMSG_CMSG_CLOEXEC\fP   0"
 .br
-.RI "Atomically set the FD_CLOEXEC flag on any file descriptors created via SCM_RIGHTS during recvmsg() "
+.RI "Atomically set the FD_CLOEXEC flag on any file descriptors created via SCM_RIGHTS during recvmsg()\&. "
 .ti -1c
 .RI "#define \fBMSG_CMSG_CLOFORK\fP   1"
 .br
-.RI "Atomically set the FD_CLOFORK flag on any file descriptors created via SCM_RIGHTS during recvmsg() "
+.RI "Atomically set the FD_CLOFORK flag on any file descriptors created via SCM_RIGHTS during recvmsg()\&. "
 .ti -1c
 .RI "#define \fBMSG_CTRUNC\fP   2"
 .br
@@ -207,7 +207,7 @@ include/sys/socket.h \- Provides networking sockets\&.
 .ti -1c
 .RI "#define \fBMSG_EOR\fP   4"
 .br
-.RI "Terminates a record (if supported by the protocol) "
+.RI "Terminates a record (if supported by the protocol)\&. "
 .ti -1c
 .RI "#define \fBMSG_OOB\fP   5"
 .br
@@ -316,22 +316,22 @@ include/sys/socket.h \- Provides networking sockets\&.
 .RI "int \fBlisten\fP (int, int)"
 .br
 .ti -1c
-.RI "ssize_t \fBrecv\fP (int, void *, size_t, int)"
+.RI "ssize_t \fBrecv\fP (int, void *, \fBsize_t\fP, int)"
 .br
 .ti -1c
-.RI "ssize_t \fBrecvfrom\fP (int, void *restrict, size_t, int, struct \fBsockaddr\fP *restrict, socklen_t *restrict)"
+.RI "ssize_t \fBrecvfrom\fP (int, void *restrict, \fBsize_t\fP, int, struct \fBsockaddr\fP *restrict, socklen_t *restrict)"
 .br
 .ti -1c
 .RI "ssize_t \fBrecvmsg\fP (int, struct \fBmsghdr\fP *, int)"
 .br
 .ti -1c
-.RI "ssize_t \fBsend\fP (int, const void *, size_t, int)"
+.RI "ssize_t \fBsend\fP (int, const void *, \fBsize_t\fP, int)"
 .br
 .ti -1c
 .RI "ssize_t \fBsendmsg\fP (int, const struct \fBmsghdr\fP *, int)"
 .br
 .ti -1c
-.RI "ssize_t \fBsendto\fP (int, const void *, size_t, int, const struct \fBsockaddr\fP *, socklen_t)"
+.RI "ssize_t \fBsendto\fP (int, const void *, \fBsize_t\fP, int, const struct \fBsockaddr\fP *, socklen_t)"
 .br
 .ti -1c
 .RI "int \fBsetsockopt\fP (int, int, int, const void *, socklen_t)"
@@ -415,43 +415,64 @@ Definition at line \fB205\fP of file \fBsocket\&.h\fP\&.
 Unspecified\&. 
 .PP
 Definition at line \fB202\fP of file \fBsocket\&.h\fP\&.
-.SS "#define CMSG_ALIGN(length)   (((length) + sizeof(size_t) \- 1) & ~(sizeof(size_t) \- 1))"
+.SS "#define CMSG_ALIGN( length)"
+\fBValue:\fP
+.nf
+(((length) + sizeof(size_t) \- 1) & ~(sizeof(size_t) \- 1))
+.PP
+.fi
 
 .PP
 Align a length to the CMSG spec\&. 
 .PP
 Definition at line \fB111\fP of file \fBsocket\&.h\fP\&.
-.SS "#define CMSG_DATA(cmsg)   ((unsigned char *)(cmsg) + \fBCMSG_ALIGN\fP(sizeof(struct \fBcmsghdr\fP)))"
+.SS "#define CMSG_DATA( cmsg)"
+\fBValue:\fP
+.nf
+((unsigned char *)(cmsg) + CMSG_ALIGN(sizeof(struct cmsghdr)))
+.PP
+.fi
 
 .PP
 Pointer to the data array associated with the cmsghdr structure\&. 
 .PP
 Definition at line \fB114\fP of file \fBsocket\&.h\fP\&.
-.SS "#define CMSG_FIRSTHDR(mhdr)"
-\fBValue:\fP.PP
+.SS "#define CMSG_FIRSTHDR( mhdr)"
+\fBValue:\fP
 .nf
     (((mhdr)\->msg_control != NULL && \\
       (mhdr)\->msg_controllen >= sizeof(struct cmsghdr)) \\
         ? (struct cmsghdr *)(mhdr)\->msg_control \\
         : (struct cmsghdr *)0)
+.PP
 .fi
 
 .PP
 The first cmsg header from a message\&. 
 .PP
-Definition at line \fB132\fP of file \fBsocket\&.h\fP\&..PP
+Definition at line \fB132\fP of file \fBsocket\&.h\fP\&.
 .nf
+132 #define CMSG_FIRSTHDR(mhdr) \\
+133     (((mhdr)\->msg_control != NULL && \\
+134       (mhdr)\->msg_controllen >= sizeof(struct cmsghdr)) \\
+135         ? (struct cmsghdr *)(mhdr)\->msg_control \\
 136         : (struct cmsghdr *)0)
+.PP
 .fi
 
-.SS "#define CMSG_LEN(length)   (\fBCMSG_ALIGN\fP(sizeof(struct \fBcmsghdr\fP)) + (length))"
+.SS "#define CMSG_LEN( length)"
+\fBValue:\fP
+.nf
+(CMSG_ALIGN(sizeof(struct cmsghdr)) + (length))
+.PP
+.fi
 
 .PP
 The value to store in cmsg_len\&. 
 .PP
 Definition at line \fB142\fP of file \fBsocket\&.h\fP\&.
-.SS "#define CMSG_NXTHDR(mhdr, cmsg)"
-\fBValue:\fP.PP
+.SS "#define CMSG_NXTHDR( mhdr,  cmsg)"
+\fBValue:\fP
 .nf
     ((cmsg) == NULL \\
         ? CMSG_FIRSTHDR(mhdr) \\
@@ -465,13 +486,17 @@ Definition at line \fB142\fP of file \fBsocket\&.h\fP\&.
             ? (struct cmsghdr *)0 \\
             : (struct cmsghdr *)((unsigned char *)(cmsg) + \\
                                  CMSG_ALIGN((cmsg)\->cmsg_len)))
+.PP
 .fi
 
 .PP
 Get the next header of a cmsg\&. 
 .PP
-Definition at line \fB117\fP of file \fBsocket\&.h\fP\&..PP
+Definition at line \fB117\fP of file \fBsocket\&.h\fP\&.
 .nf
+117 #define CMSG_NXTHDR(mhdr, cmsg) \\
+118     ((cmsg) == NULL \\
+119         ? CMSG_FIRSTHDR(mhdr) \\
 120         : ((mhdr)\->msg_control == NULL || \\
 121            (cmsg)\->cmsg_len < CMSG_LEN(0) || \\
 122            (unsigned char *)(cmsg) + \\
@@ -482,24 +507,30 @@ Definition at line \fB117\fP of file \fBsocket\&.h\fP\&..PP
 127             ? (struct cmsghdr *)0 \\
 128             : (struct cmsghdr *)((unsigned char *)(cmsg) + \\
 129                                  CMSG_ALIGN((cmsg)\->cmsg_len)))
+.PP
 .fi
 
-.SS "#define CMSG_SPACE(length)   (\fBCMSG_ALIGN\fP(sizeof(struct \fBcmsghdr\fP)) + \fBCMSG_ALIGN\fP(length))"
+.SS "#define CMSG_SPACE( length)"
+\fBValue:\fP
+.nf
+(CMSG_ALIGN(sizeof(struct cmsghdr)) + CMSG_ALIGN(length))
+.PP
+.fi
 
 .PP
-The space required by an ancillary data object of the specified length and its cmsghdr structure (aligned) 
+The space required by an ancillary data object of the specified length and its cmsghdr structure (aligned)\&. 
 .PP
 Definition at line \fB139\fP of file \fBsocket\&.h\fP\&.
 .SS "#define MSG_CMSG_CLOEXEC   0"
 
 .PP
-Atomically set the FD_CLOEXEC flag on any file descriptors created via SCM_RIGHTS during recvmsg() 
+Atomically set the FD_CLOEXEC flag on any file descriptors created via SCM_RIGHTS during recvmsg()\&. 
 .PP
 Definition at line \fB191\fP of file \fBsocket\&.h\fP\&.
 .SS "#define MSG_CMSG_CLOFORK   1"
 
 .PP
-Atomically set the FD_CLOFORK flag on any file descriptors created via SCM_RIGHTS during recvmsg() 
+Atomically set the FD_CLOFORK flag on any file descriptors created via SCM_RIGHTS during recvmsg()\&. 
 .PP
 Definition at line \fB192\fP of file \fBsocket\&.h\fP\&.
 .SS "#define MSG_CTRUNC   2"
@@ -517,7 +548,7 @@ Definition at line \fB194\fP of file \fBsocket\&.h\fP\&.
 .SS "#define MSG_EOR   4"
 
 .PP
-Terminates a record (if supported by the protocol) 
+Terminates a record (if supported by the protocol)\&. 
 .PP
 Definition at line \fB195\fP of file \fBsocket\&.h\fP\&.
 .SS "#define MSG_NOSIGNAL   6"
@@ -643,7 +674,7 @@ Definition at line \fB179\fP of file \fBsocket\&.h\fP\&.
 .SS "#define SO_RCVLOWAT   12"
 
 .PP
-Receive 'low water mark'\&. 
+Receive "low water mark"\&. 
 .PP
 Definition at line \fB180\fP of file \fBsocket\&.h\fP\&.
 .SS "#define SO_RCVTIMEO   13"
@@ -667,7 +698,7 @@ Definition at line \fB183\fP of file \fBsocket\&.h\fP\&.
 .SS "#define SO_SNDLOWAT   16"
 
 .PP
-Send 'low water mark'\&. 
+Send "low water mark"\&. 
 .PP
 Definition at line \fB184\fP of file \fBsocket\&.h\fP\&.
 .SS "#define SO_SNDTIMEO   17"
@@ -738,7 +769,7 @@ The maximum backlog queue length\&.
 Definition at line \fB189\fP of file \fBsocket\&.h\fP\&.
 .SH "Typedef Documentation"
 .PP 
-.SS "\fBsa_family_t\fP"
+.SS "typedef unsigned int \fBsa_family_t\fP"
 
 .PP
 Represents a sockets address or protocol family\&. 

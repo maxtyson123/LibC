@@ -7,11 +7,11 @@ include/netinet/in.h \- Internet address family\&.
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <libc_common\&.h>\fP
+\fR#include <libc_common\&.h>\fP
 .br
-\fC#include <inttypes\&.h>\fP
+\fR#include <inttypes\&.h>\fP
 .br
-\fC#include <sys/socket\&.h>\fP
+\fR#include <sys/socket\&.h>\fP
 .br
 
 .SS "Classes"
@@ -134,13 +134,13 @@ include/netinet/in.h \- Internet address family\&.
 .ti -1c
 .RI "#define \fBIN6_IS_ADDR_UNSPECIFIED\fP(a)"
 .br
-.RI "Test whether an IPv6 address is unspecified (::) "
+.RI "Test whether an IPv6 address is unspecified (::)\&. "
 .ti -1c
 .RI "#define \fBIN6_IS_ADDR_LOOPBACK\fP(a)"
 .br
-.RI "Test whether an IPv6 address is loopback (::1) "
+.RI "Test whether an IPv6 address is loopback (::1)\&. "
 .ti -1c
-.RI "#define \fBIN6_IS_ADDR_MULTICAST\fP(a)       ((a)\->s6_addr[0] == 0xff)"
+.RI "#define \fBIN6_IS_ADDR_MULTICAST\fP(a)"
 .br
 .RI "Test whether an IPv6 address is multicast\&. "
 .ti -1c
@@ -233,188 +233,330 @@ Max Tyson
 Definition in file \fBin\&.h\fP\&.
 .SH "Macro Definition Documentation"
 .PP 
-.SS "#define __LIBC_IN6_FIRST_10_ZERO(a)"
-\fBValue:\fP.PP
+.SS "#define __LIBC_IN6_FIRST_10_ZERO( a)"
+\fBValue:\fP
 .nf
     (__LIBC_IN6_FIRST_8_ZERO(a) && \\
      (a)\->s6_addr[8] == 0 && (a)\->s6_addr[9] == 0)
+.PP
 .fi
 
 .PP
 Test if first 10 bytes are 0\&. 
 .PP
 Definition at line \fB132\fP of file \fBin\&.h\fP\&.
-.SS "#define __LIBC_IN6_FIRST_12_ZERO(a)"
-\fBValue:\fP.PP
+.nf
+132 #define __LIBC_IN6_FIRST_10_ZERO(a) \\
+133     (__LIBC_IN6_FIRST_8_ZERO(a) && \\
+134      (a)\->s6_addr[8] == 0 && (a)\->s6_addr[9] == 0)
+.PP
+.fi
+
+.SS "#define __LIBC_IN6_FIRST_12_ZERO( a)"
+\fBValue:\fP
 .nf
     (__LIBC_IN6_FIRST_10_ZERO(a) && \\
      (a)\->s6_addr[10] == 0 && (a)\->s6_addr[11] == 0)
+.PP
 .fi
 
 .PP
 Test if first 12 bytes are 0\&. 
 .PP
 Definition at line \fB137\fP of file \fBin\&.h\fP\&.
-.SS "#define __LIBC_IN6_FIRST_4_ZERO(a)"
-\fBValue:\fP.PP
+.nf
+137 #define __LIBC_IN6_FIRST_12_ZERO(a) \\
+138     (__LIBC_IN6_FIRST_10_ZERO(a) && \\
+139      (a)\->s6_addr[10] == 0 && (a)\->s6_addr[11] == 0)
+.PP
+.fi
+
+.SS "#define __LIBC_IN6_FIRST_4_ZERO( a)"
+\fBValue:\fP
 .nf
     ((a)\->s6_addr[0] == 0 && (a)\->s6_addr[1] == 0 && \\
      (a)\->s6_addr[2] == 0 && (a)\->s6_addr[3] == 0)
+.PP
 .fi
 
 .PP
 Test if first 4 bytes are 0\&. 
 .PP
 Definition at line \fB121\fP of file \fBin\&.h\fP\&.
-.SS "#define __LIBC_IN6_FIRST_8_ZERO(a)"
-\fBValue:\fP.PP
+.nf
+121 #define __LIBC_IN6_FIRST_4_ZERO(a) \\
+122     ((a)\->s6_addr[0] == 0 && (a)\->s6_addr[1] == 0 && \\
+123      (a)\->s6_addr[2] == 0 && (a)\->s6_addr[3] == 0)
+.PP
+.fi
+
+.SS "#define __LIBC_IN6_FIRST_8_ZERO( a)"
+\fBValue:\fP
 .nf
     (__LIBC_IN6_FIRST_4_ZERO(a) && \\
      (a)\->s6_addr[4] == 0 && (a)\->s6_addr[5] == 0 && \\
      (a)\->s6_addr[6] == 0 && (a)\->s6_addr[7] == 0)
+.PP
 .fi
 
 .PP
 Test if first 8 bytes are 0\&. 
 .PP
 Definition at line \fB126\fP of file \fBin\&.h\fP\&.
-.SS "#define IN6_IS_ADDR_LINKLOCAL(a)"
-\fBValue:\fP.PP
+.nf
+126 #define __LIBC_IN6_FIRST_8_ZERO(a) \\
+127     (__LIBC_IN6_FIRST_4_ZERO(a) && \\
+128      (a)\->s6_addr[4] == 0 && (a)\->s6_addr[5] == 0 && \\
+129      (a)\->s6_addr[6] == 0 && (a)\->s6_addr[7] == 0)
+.PP
+.fi
+
+.SS "#define IN6_IS_ADDR_LINKLOCAL( a)"
+\fBValue:\fP
 .nf
     ((a)\->s6_addr[0] == 0xfe && \\
      ((a)\->s6_addr[1] & 0xc0) == 0x80)
+.PP
 .fi
 
 .PP
 Test whether an IPv6 address is link-local unicast\&. 
 .PP
 Definition at line \fB162\fP of file \fBin\&.h\fP\&.
-.SS "#define IN6_IS_ADDR_LOOPBACK(a)"
-\fBValue:\fP.PP
+.nf
+162 #define IN6_IS_ADDR_LINKLOCAL(a) \\
+163     ((a)\->s6_addr[0] == 0xfe && \\
+164      ((a)\->s6_addr[1] & 0xc0) == 0x80)
+.PP
+.fi
+
+.SS "#define IN6_IS_ADDR_LOOPBACK( a)"
+\fBValue:\fP
 .nf
     (__LIBC_IN6_FIRST_8_ZERO(a) && \\
      (a)\->s6_addr[8] == 0 && (a)\->s6_addr[9] == 0 && \\
      (a)\->s6_addr[10] == 0 && (a)\->s6_addr[11] == 0 && \\
      (a)\->s6_addr[12] == 0 && (a)\->s6_addr[13] == 0 && \\
      (a)\->s6_addr[14] == 0 && (a)\->s6_addr[15] == 1)
+.PP
 .fi
 
 .PP
-Test whether an IPv6 address is loopback (::1) 
+Test whether an IPv6 address is loopback (::1)\&. 
 .PP
 Definition at line \fB150\fP of file \fBin\&.h\fP\&.
-.SS "#define IN6_IS_ADDR_MC_GLOBAL(a)"
-\fBValue:\fP.PP
+.nf
+150 #define IN6_IS_ADDR_LOOPBACK(a) \\
+151     (__LIBC_IN6_FIRST_8_ZERO(a) && \\
+152      (a)\->s6_addr[8] == 0 && (a)\->s6_addr[9] == 0 && \\
+153      (a)\->s6_addr[10] == 0 && (a)\->s6_addr[11] == 0 && \\
+154      (a)\->s6_addr[12] == 0 && (a)\->s6_addr[13] == 0 && \\
+155      (a)\->s6_addr[14] == 0 && (a)\->s6_addr[15] == 1)
+.PP
+.fi
+
+.SS "#define IN6_IS_ADDR_MC_GLOBAL( a)"
+\fBValue:\fP
 .nf
     (IN6_IS_ADDR_MULTICAST(a) && \\
      ((a)\->s6_addr[1] & 0x0f) == 0x0e)
+.PP
 .fi
 
 .PP
 Test whether an IPv6 address is global multicast\&. 
 .PP
 Definition at line \fB206\fP of file \fBin\&.h\fP\&.
-.SS "#define IN6_IS_ADDR_MC_LINKLOCAL(a)"
-\fBValue:\fP.PP
+.nf
+206 #define IN6_IS_ADDR_MC_GLOBAL(a) \\
+207     (IN6_IS_ADDR_MULTICAST(a) && \\
+208      ((a)\->s6_addr[1] & 0x0f) == 0x0e)
+.PP
+.fi
+
+.SS "#define IN6_IS_ADDR_MC_LINKLOCAL( a)"
+\fBValue:\fP
 .nf
     (IN6_IS_ADDR_MULTICAST(a) && \\
      ((a)\->s6_addr[1] & 0x0f) == 0x02)
+.PP
 .fi
 
 .PP
 Test whether an IPv6 address is link-local multicast\&. 
 .PP
 Definition at line \fB191\fP of file \fBin\&.h\fP\&.
-.SS "#define IN6_IS_ADDR_MC_NODELOCAL(a)"
-\fBValue:\fP.PP
+.nf
+191 #define IN6_IS_ADDR_MC_LINKLOCAL(a) \\
+192     (IN6_IS_ADDR_MULTICAST(a) && \\
+193      ((a)\->s6_addr[1] & 0x0f) == 0x02)
+.PP
+.fi
+
+.SS "#define IN6_IS_ADDR_MC_NODELOCAL( a)"
+\fBValue:\fP
 .nf
     (IN6_IS_ADDR_MULTICAST(a) && \\
      ((a)\->s6_addr[1] & 0x0f) == 0x01)
+.PP
 .fi
 
 .PP
 Test whether an IPv6 address is node-local multicast\&. 
 .PP
 Definition at line \fB186\fP of file \fBin\&.h\fP\&.
-.SS "#define IN6_IS_ADDR_MC_ORGLOCAL(a)"
-\fBValue:\fP.PP
+.nf
+186 #define IN6_IS_ADDR_MC_NODELOCAL(a) \\
+187     (IN6_IS_ADDR_MULTICAST(a) && \\
+188      ((a)\->s6_addr[1] & 0x0f) == 0x01)
+.PP
+.fi
+
+.SS "#define IN6_IS_ADDR_MC_ORGLOCAL( a)"
+\fBValue:\fP
 .nf
     (IN6_IS_ADDR_MULTICAST(a) && \\
      ((a)\->s6_addr[1] & 0x0f) == 0x08)
+.PP
 .fi
 
 .PP
 Test whether an IPv6 address is organization-local multicast\&. 
 .PP
 Definition at line \fB201\fP of file \fBin\&.h\fP\&.
-.SS "#define IN6_IS_ADDR_MC_SITELOCAL(a)"
-\fBValue:\fP.PP
+.nf
+201 #define IN6_IS_ADDR_MC_ORGLOCAL(a) \\
+202     (IN6_IS_ADDR_MULTICAST(a) && \\
+203      ((a)\->s6_addr[1] & 0x0f) == 0x08)
+.PP
+.fi
+
+.SS "#define IN6_IS_ADDR_MC_SITELOCAL( a)"
+\fBValue:\fP
 .nf
     (IN6_IS_ADDR_MULTICAST(a) && \\
      ((a)\->s6_addr[1] & 0x0f) == 0x05)
+.PP
 .fi
 
 .PP
 Test whether an IPv6 address is site-local multicast\&. 
 .PP
 Definition at line \fB196\fP of file \fBin\&.h\fP\&.
-.SS "#define IN6_IS_ADDR_MULTICAST(a)       ((a)\->s6_addr[0] == 0xff)"
+.nf
+196 #define IN6_IS_ADDR_MC_SITELOCAL(a) \\
+197     (IN6_IS_ADDR_MULTICAST(a) && \\
+198      ((a)\->s6_addr[1] & 0x0f) == 0x05)
+.PP
+.fi
+
+.SS "#define IN6_IS_ADDR_MULTICAST( a)"
+\fBValue:\fP
+.nf
+    ((a)\->s6_addr[0] == 0xff)
+.PP
+.fi
 
 .PP
 Test whether an IPv6 address is multicast\&. 
 .PP
 Definition at line \fB158\fP of file \fBin\&.h\fP\&.
-.SS "#define IN6_IS_ADDR_SITELOCAL(a)"
-\fBValue:\fP.PP
+.nf
+158 #define IN6_IS_ADDR_MULTICAST(a) \\
+159     ((a)\->s6_addr[0] == 0xff)
+.PP
+.fi
+
+.SS "#define IN6_IS_ADDR_SITELOCAL( a)"
+\fBValue:\fP
 .nf
     ((a)\->s6_addr[0] == 0xfe && \\
      ((a)\->s6_addr[1] & 0xc0) == 0xc0)
+.PP
 .fi
 
 .PP
 Test whether an IPv6 address is site-local unicast\&. 
 .PP
 Definition at line \fB167\fP of file \fBin\&.h\fP\&.
-.SS "#define IN6_IS_ADDR_UNSPECIFIED(a)"
-\fBValue:\fP.PP
+.nf
+167 #define IN6_IS_ADDR_SITELOCAL(a) \\
+168     ((a)\->s6_addr[0] == 0xfe && \\
+169      ((a)\->s6_addr[1] & 0xc0) == 0xc0)
+.PP
+.fi
+
+.SS "#define IN6_IS_ADDR_UNSPECIFIED( a)"
+\fBValue:\fP
 .nf
     (__LIBC_IN6_FIRST_8_ZERO(a) && \\
      (a)\->s6_addr[8] == 0 && (a)\->s6_addr[9] == 0 && \\
      (a)\->s6_addr[10] == 0 && (a)\->s6_addr[11] == 0 && \\
      (a)\->s6_addr[12] == 0 && (a)\->s6_addr[13] == 0 && \\
      (a)\->s6_addr[14] == 0 && (a)\->s6_addr[15] == 0)
+.PP
 .fi
 
 .PP
-Test whether an IPv6 address is unspecified (::) 
+Test whether an IPv6 address is unspecified (::)\&. 
 .PP
 Definition at line \fB142\fP of file \fBin\&.h\fP\&.
-.SS "#define IN6_IS_ADDR_V4COMPAT(a)"
-\fBValue:\fP.PP
+.nf
+142 #define IN6_IS_ADDR_UNSPECIFIED(a) \\
+143     (__LIBC_IN6_FIRST_8_ZERO(a) && \\
+144      (a)\->s6_addr[8] == 0 && (a)\->s6_addr[9] == 0 && \\
+145      (a)\->s6_addr[10] == 0 && (a)\->s6_addr[11] == 0 && \\
+146      (a)\->s6_addr[12] == 0 && (a)\->s6_addr[13] == 0 && \\
+147      (a)\->s6_addr[14] == 0 && (a)\->s6_addr[15] == 0)
+.PP
+.fi
+
+.SS "#define IN6_IS_ADDR_V4COMPAT( a)"
+\fBValue:\fP
 .nf
     (__LIBC_IN6_FIRST_12_ZERO(a) && \\
      !((a)\->s6_addr[12] == 0 && (a)\->s6_addr[13] == 0 && \\
        (a)\->s6_addr[14] == 0 && (a)\->s6_addr[15] == 0) && \\
      !((a)\->s6_addr[12] == 0 && (a)\->s6_addr[13] == 0 && \\
        (a)\->s6_addr[14] == 0 && (a)\->s6_addr[15] == 1))
+.PP
 .fi
 
 .PP
 Test whether an IPv6 address is IPv4-compatible\&. 
 .PP
 Definition at line \fB178\fP of file \fBin\&.h\fP\&.
-.SS "#define IN6_IS_ADDR_V4MAPPED(a)"
-\fBValue:\fP.PP
+.nf
+178 #define IN6_IS_ADDR_V4COMPAT(a) \\
+179     (__LIBC_IN6_FIRST_12_ZERO(a) && \\
+180      !((a)\->s6_addr[12] == 0 && (a)\->s6_addr[13] == 0 && \\
+181        (a)\->s6_addr[14] == 0 && (a)\->s6_addr[15] == 0) && \\
+182      !((a)\->s6_addr[12] == 0 && (a)\->s6_addr[13] == 0 && \\
+183        (a)\->s6_addr[14] == 0 && (a)\->s6_addr[15] == 1))
+.PP
+.fi
+
+.SS "#define IN6_IS_ADDR_V4MAPPED( a)"
+\fBValue:\fP
 .nf
     (__LIBC_IN6_FIRST_10_ZERO(a) && \\
      (a)\->s6_addr[10] == 0xff && \\
      (a)\->s6_addr[11] == 0xff)
+.PP
 .fi
 
 .PP
 Test whether an IPv6 address is IPv4-mapped\&. 
 .PP
 Definition at line \fB172\fP of file \fBin\&.h\fP\&.
+.nf
+172 #define IN6_IS_ADDR_V4MAPPED(a) \\
+173     (__LIBC_IN6_FIRST_10_ZERO(a) && \\
+174      (a)\->s6_addr[10] == 0xff && \\
+175      (a)\->s6_addr[11] == 0xff)
+.PP
+.fi
+
 .SS "#define IN6ADDR_ANY_INIT   {{ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }}"
 
 .PP
@@ -576,7 +718,7 @@ platform specidic)
 Definition at line \fB118\fP of file \fBin\&.h\fP\&.
 .SH "Typedef Documentation"
 .PP 
-.SS "\fBin_addr_t\fP"
+.SS "typedef uint32_t \fBin_addr_t\fP"
 
 .PP
 IPv4 address, stored in network byte order\&. 

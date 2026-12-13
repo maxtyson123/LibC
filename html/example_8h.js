@@ -2,7 +2,7 @@ var example_8h =
 [
     [ "_platform_mcontext", "struct__platform__mcontext.html", null ],
     [ "_struct_platform_locale", "struct__struct__platform__locale.html", null ],
-    [ "_platform_locale", "example_8h.html#a0c36e2d1c643e0a1c398628fd9601e5e", null ],
+    [ "_platform_locale", "example_8h.html#ab076e29432887ce79576d178d2d7da3c", null ],
     [ "_platform_close", "example_8h.html#a3b75d86668922072a81913767577baa9", null ],
     [ "_platform_execve", "example_8h.html#a1b534969e39e821c138d9ea2a4a63710", null ],
     [ "_platform_exit", "example_8h.html#ae1b63037a88382380096b2887a67ca33", null ],

@@ -7,11 +7,11 @@ src/_platforms/example.c \- Example implementations of functions that are specif
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <errno\&.h>\fP
+\fR#include <errno\&.h>\fP
 .br
-\fC#include <sys/stat\&.h>\fP
+\fR#include <sys/stat\&.h>\fP
 .br
-\fC#include <_platforms/example\&.h>\fP
+\fR#include <_platforms/example\&.h>\fP
 .br
 
 .SS "Functions"
@@ -144,11 +144,12 @@ Stub implementation: Return -1 but no errno
 .PP
 
 .PP
-Definition at line \fB110\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB110\fP of file \fBexample\&.c\fP\&.
 .nf
 110                               {
 111     return \-1;
 112 }
+.PP
 .fi
 
 .SS "int _platform_execve (char * name, char ** argv, char ** env)"
@@ -177,12 +178,13 @@ Won't return on success otherwise -1 on error
 .PP
 
 .PP
-Definition at line \fB39\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB39\fP of file \fBexample\&.c\fP\&.
 .nf
 39                                                           {
 40     errno = ENOMEM;
 41     return \-1;
 42 }
+.PP
 .fi
 
 .PP
@@ -209,7 +211,7 @@ Nothing, error code if failed to close
 .PP
 
 .PP
-Definition at line \fB22\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB22\fP of file \fBexample\&.c\fP\&.
 .nf
 22                              {
 23 
@@ -218,9 +220,10 @@ Definition at line \fB22\fP of file \fBexample\&.c\fP\&..PP
 26         asm("nop");
 27 
 28 }
+.PP
 .fi
 
-.SS "int _platform_fork (void)"
+.SS "int _platform_fork (void )"
 
 .PP
 Create a copy of this process\&. 
@@ -237,12 +240,13 @@ Stub implementation: Will error - resource unavailable
 .PP
 
 .PP
-Definition at line \fB50\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB50\fP of file \fBexample\&.c\fP\&.
 .nf
 50                          {
 51     errno = EAGAIN;
 52     return \-1;
 53 }
+.PP
 .fi
 
 .PP
@@ -271,17 +275,18 @@ Stub implementation: Always return character device
 .PP
 
 .PP
-Definition at line \fB122\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB122\fP of file \fBexample\&.c\fP\&.
 .nf
 122                                                {
 123     st\->st_mode = S_IFCHR;
 124     return 0;
 125 }
+.PP
 .fi
 
 .PP
 References \fBS_IFCHR\fP, and \fBstat::st_mode\fP\&.
-.SS "int _platform_getpid (void)"
+.SS "int _platform_getpid (void )"
 
 .PP
 Get the ID of the executing process\&. 
@@ -298,12 +303,13 @@ The ID
 .PP
 
 .PP
-Definition at line \fB61\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB61\fP of file \fBexample\&.c\fP\&.
 .nf
 61                            {
 62 
 63     return 1;
 64 }
+.PP
 .fi
 
 .PP
@@ -330,11 +336,12 @@ Stub implementation: Always return true
 .PP
 
 .PP
-Definition at line \fB134\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB134\fP of file \fBexample\&.c\fP\&.
 .nf
 134                                {
 135     return 1;
 136 }
+.PP
 .fi
 
 .SS "int _platform_kill (int pid, int sig)"
@@ -361,12 +368,13 @@ Stub implementation: Always return error invalid argument
 .PP
 
 .PP
-Definition at line \fB74\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB74\fP of file \fBexample\&.c\fP\&.
 .nf
 74                                      {
 75     errno = EINVAL;
 76     return \-1;
 77 }
+.PP
 .fi
 
 .PP
@@ -397,12 +405,13 @@ Stub implementation: Always return error too many links
 .PP
 
 .PP
-Definition at line \fB146\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB146\fP of file \fBexample\&.c\fP\&.
 .nf
 146                                          {
 147     errno = EMLINK;
 148     return \-1;
 149 }
+.PP
 .fi
 
 .PP
@@ -433,11 +442,12 @@ The new offset or -1 on error
 .PP
 
 .PP
-Definition at line \fB160\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB160\fP of file \fBexample\&.c\fP\&.
 .nf
 160                                                 {
 161     return 0;
 162 }
+.PP
 .fi
 
 .SS "int _platform_open (const char * name, int flags, int mode)"
@@ -466,13 +476,14 @@ The file descriptor or -1 on error
 .PP
 
 .PP
-Definition at line \fB173\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB173\fP of file \fBexample\&.c\fP\&.
 .nf
 173                                                           {
 174 
 175     errno = ENOENT;
 176     return \-1;
 177 }
+.PP
 .fi
 
 .PP
@@ -503,11 +514,12 @@ The number of bytes read or -1 on error
 .PP
 
 .PP
-Definition at line \fB188\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB188\fP of file \fBexample\&.c\fP\&.
 .nf
 188                                                  {
 189     return 0;
 190 }
+.PP
 .fi
 
 .SS "void * _platform_sbrk (int incr)"
@@ -532,7 +544,7 @@ The previous end of data space or -1 on error
 .PP
 
 .PP
-Definition at line \fB241\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB241\fP of file \fBexample\&.c\fP\&.
 .nf
 241                                {
 242 
@@ -540,6 +552,7 @@ Definition at line \fB241\fP of file \fBexample\&.c\fP\&..PP
 244     return (void*)\-1;
 245 
 246 }
+.PP
 .fi
 
 .PP
@@ -568,7 +581,7 @@ Stub implementation: Always return character device
 .PP
 
 .PP
-Definition at line \fB200\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB200\fP of file \fBexample\&.c\fP\&.
 .nf
 200                                                 {
 201 
@@ -576,6 +589,7 @@ Definition at line \fB200\fP of file \fBexample\&.c\fP\&..PP
 203     return 0;
 204 
 205 }
+.PP
 .fi
 
 .PP
@@ -602,12 +616,13 @@ The clock ticks or -1 on error
 .PP
 
 .PP
-Definition at line \fB86\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB86\fP of file \fBexample\&.c\fP\&.
 .nf
 86                                      {
 87     errno = EINVAL;
 88     return \-1;
 89 }
+.PP
 .fi
 
 .PP
@@ -634,7 +649,7 @@ Stub implementation: Always return error no such file or directory
 .PP
 
 .PP
-Definition at line \fB214\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB214\fP of file \fBexample\&.c\fP\&.
 .nf
 214                                  {
 215 
@@ -642,6 +657,7 @@ Definition at line \fB214\fP of file \fBexample\&.c\fP\&..PP
 217     return \-1;
 218 
 219 }
+.PP
 .fi
 
 .PP
@@ -668,12 +684,13 @@ The PID of the child that changed state or -1 on error
 .PP
 
 .PP
-Definition at line \fB98\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB98\fP of file \fBexample\&.c\fP\&.
 .nf
 98                                 {
 99     errno = ECHILD;
 100     return \-1;
 101 }
+.PP
 .fi
 
 .PP
@@ -704,11 +721,12 @@ The number of bytes written or -1 on error
 .PP
 
 .PP
-Definition at line \fB230\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB230\fP of file \fBexample\&.c\fP\&.
 .nf
 230                                                   {
 231     return len;
 232 }
+.PP
 .fi
 
 .SH "Variable Documentation"
@@ -718,9 +736,10 @@ Definition at line \fB230\fP of file \fBexample\&.c\fP\&..PP
 .PP
 Platform specific storage for the environment variables\&. 
 .PP
-Definition at line \fB248\fP of file \fBexample\&.c\fP\&..PP
+Definition at line \fB248\fP of file \fBexample\&.c\fP\&.
 .nf
 248 { 0 };
+.PP
 .fi
 
 .SS "char** environ = \fB__env\fP"

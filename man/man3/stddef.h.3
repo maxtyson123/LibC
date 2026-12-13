@@ -7,7 +7,7 @@ include/stddef.h \- Defines fundamental types and macros required by the C langu
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <libc_common\&.h>\fP
+\fR#include <libc_common\&.h>\fP
 .br
 
 .SS "Macros"
@@ -18,7 +18,7 @@ include/stddef.h \- Defines fundamental types and macros required by the C langu
 .br
 .RI "Null pointer constant\&. "
 .ti -1c
-.RI "#define \fBoffsetof\fP(type,  member)   ((size_t)( (char *)&(((type *)0)\->member) \- (char *)0 ))"
+.RI "#define \fBoffsetof\fP(type,  member)"
 .br
 .RI "Offest in bytes of a member from the start of the struct\&. "
 .in -1c
@@ -34,6 +34,7 @@ include/stddef.h \- Defines fundamental types and macros required by the C langu
 .ti -1c
 .RI "typedef __SIZE_TYPE__ \fBsize_t\fP"
 .br
+.RI "Largest size this system can store\&. "
 .in -1c
 .SH "Detailed Description"
 .PP 
@@ -67,7 +68,12 @@ Definition in file \fBstddef\&.h\fP\&.
 Null pointer constant\&. 
 .PP
 Definition at line \fB21\fP of file \fBstddef\&.h\fP\&.
-.SS "#define offsetof(type, member)   ((size_t)( (char *)&(((type *)0)\->member) \- (char *)0 ))"
+.SS "#define offsetof( type,  member)"
+\fBValue:\fP
+.nf
+((size_t)( (char *)&(((type *)0)\->member) \- (char *)0 ))
+.PP
+.fi
 
 .PP
 Offest in bytes of a member from the start of the struct\&. 
@@ -79,8 +85,10 @@ Definition at line \fB24\fP of file \fBstddef\&.h\fP\&.
 
 .PP
 Definition at line \fB26\fP of file \fBstddef\&.h\fP\&.
-.SS "typedef __SIZE_TYPE__ size_t"
+.SS "typedef __SIZE_TYPE__ \fBsize_t\fP"
 
+.PP
+Largest size this system can store\&. 
 .PP
 Definition at line \fB28\fP of file \fBstddef\&.h\fP\&.
 .SS "typedef __WCHAR_TYPE__ wchar_t"

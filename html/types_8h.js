@@ -18,7 +18,6 @@ var types_8h =
     [ "pthread_key_t", "types_8h.html#a8fd226393057ab7a8b17ac1c8b061911", null ],
     [ "pthread_once_t", "types_8h.html#a9584d2baf917d0c8ab746ca54abebd43", null ],
     [ "pthread_t", "types_8h.html#a5a968e6376296a133fae83572d4b2efc", null ],
-    [ "size_t", "types_8h.html#aa9d55e2f20e580b7445617d0d12fff6e", null ],
     [ "suseconds_t", "types_8h.html#a9689b50d0507478638692894336b075a", null ],
     [ "time_t", "types_8h.html#a7f5991675a84025dc7c24754a9b257c0", null ],
     [ "timer_t", "types_8h.html#a9dd0dacc783676cb738527412a5af622", null ],

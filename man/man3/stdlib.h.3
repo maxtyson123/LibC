@@ -7,11 +7,11 @@ include/stdlib.h \- Defines fundamental functions that arent related to I/O, str
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <libc_common\&.h>\fP
+\fR#include <libc_common\&.h>\fP
 .br
-\fC#include <stddef\&.h>\fP
+\fR#include <stddef\&.h>\fP
 .br
-\fC#include <sys/wait\&.h>\fP
+\fR#include <sys/wait\&.h>\fP
 .br
 
 .SS "Classes"
@@ -34,17 +34,20 @@ include/stdlib.h \- Defines fundamental functions that arent related to I/O, str
 
 .in +1c
 .ti -1c
+.RI "#define \fBLIBC_STDLIB_H\fP"
+.br
+.ti -1c
 .RI "#define \fBEXIT_FAILURE\fP   1"
 .br
-.RI "Unsuccessful termination for exit() "
+.RI "Unsuccessful termination for exit()\&. "
 .ti -1c
 .RI "#define \fBEXIT_SUCCESS\fP   0"
 .br
-.RI "Successful termination for exit() "
+.RI "Successful termination for exit()\&. "
 .ti -1c
 .RI "#define \fBRAND_MAX\fP   0xFFFFFFFF"
 .br
-.RI "Maximum value returned by rand() "
+.RI "Maximum value returned by rand()\&. "
 .ti -1c
 .RI "#define \fBMB_CUR_MAX\fP   (__mb_cur_max())"
 .br
@@ -82,7 +85,7 @@ include/stdlib.h \- Defines fundamental functions that arent related to I/O, str
 
 .in +1c
 .ti -1c
-.RI "size_t \fB__mb_cur_max\fP (void)"
+.RI "\fBsize_t\fP \fB__mb_cur_max\fP (void)"
 .br
 .ti -1c
 .RI "_Noreturn void \fB_Exit\fP (int)"
@@ -103,25 +106,25 @@ include/stdlib.h \- Defines fundamental functions that arent related to I/O, str
 .RI "int \fBat_quick_exit\fP (exit_func_t)"
 .br
 .ti -1c
-.RI "void * \fBmalloc\fP (size_t)"
+.RI "void * \fBmalloc\fP (\fBsize_t\fP)"
 .br
 .ti -1c
-.RI "void * \fBcalloc\fP (size_t, size_t)"
+.RI "void * \fBcalloc\fP (\fBsize_t\fP, \fBsize_t\fP)"
 .br
 .ti -1c
-.RI "void * \fBrealloc\fP (void *, size_t)"
+.RI "void * \fBrealloc\fP (void *, \fBsize_t\fP)"
 .br
 .ti -1c
-.RI "void * \fBreallocarray\fP (void *, size_t, size_t)"
+.RI "void * \fBreallocarray\fP (void *, \fBsize_t\fP, \fBsize_t\fP)"
 .br
 .ti -1c
 .RI "void \fBfree\fP (void *)"
 .br
 .ti -1c
-.RI "void * \fBaligned_alloc\fP (size_t, size_t)"
+.RI "void * \fBaligned_alloc\fP (\fBsize_t\fP, \fBsize_t\fP)"
 .br
 .ti -1c
-.RI "int \fBposix_memalign\fP (void **, size_t, size_t)"
+.RI "int \fBposix_memalign\fP (void **, \fBsize_t\fP, \fBsize_t\fP)"
 .br
 .ti -1c
 .RI "char * \fBgetenv\fP (const char *)"
@@ -190,13 +193,13 @@ include/stdlib.h \- Defines fundamental functions that arent related to I/O, str
 .RI "\fBlldiv_t\fP \fBlldiv\fP (long long, long long)"
 .br
 .ti -1c
-.RI "void * \fBbsearch\fP (const void *, const void *, size_t, size_t, bs_func_t)"
+.RI "void * \fBbsearch\fP (const void *, const void *, \fBsize_t\fP, \fBsize_t\fP, bs_func_t)"
 .br
 .ti -1c
-.RI "void \fBqsort\fP (void *, size_t, size_t, qsort_func_t)"
+.RI "void \fBqsort\fP (void *, \fBsize_t\fP, \fBsize_t\fP, qsort_func_t)"
 .br
 .ti -1c
-.RI "void \fBqsort_r\fP (void *, size_t, size_t, qsort_r_func_t, void *)"
+.RI "void \fBqsort_r\fP (void *, \fBsize_t\fP, \fBsize_t\fP, qsort_r_func_t, void *)"
 .br
 .ti -1c
 .RI "int \fBrand\fP (void)"
@@ -238,19 +241,19 @@ include/stdlib.h \- Defines fundamental functions that arent related to I/O, str
 .RI "void \fBlcong48\fP (unsigned short[7])"
 .br
 .ti -1c
-.RI "int \fBmblen\fP (const char *, size_t)"
+.RI "int \fBmblen\fP (const char *, \fBsize_t\fP)"
 .br
 .ti -1c
-.RI "int \fBmbtowc\fP (wchar_t *restrict, const char *restrict, size_t)"
+.RI "int \fBmbtowc\fP (wchar_t *restrict, const char *restrict, \fBsize_t\fP)"
 .br
 .ti -1c
-.RI "size_t \fBmbstowcs\fP (wchar_t *restrict, const char *restrict, size_t)"
+.RI "\fBsize_t\fP \fBmbstowcs\fP (wchar_t *restrict, const char *restrict, \fBsize_t\fP)"
 .br
 .ti -1c
 .RI "int \fBwctomb\fP (char *, wchar_t)"
 .br
 .ti -1c
-.RI "size_t \fBwcstombs\fP (char *restrict, const wchar_t *restrict, size_t)"
+.RI "\fBsize_t\fP \fBwcstombs\fP (char *restrict, const wchar_t *restrict, \fBsize_t\fP)"
 .br
 .ti -1c
 .RI "char * \fBmkdtemp\fP (char *)"
@@ -274,10 +277,10 @@ include/stdlib.h \- Defines fundamental functions that arent related to I/O, str
 .RI "char * \fBptsname\fP (int)"
 .br
 .ti -1c
-.RI "int \fBptsname_r\fP (int, char *, size_t)"
+.RI "int \fBptsname_r\fP (int, char *, \fBsize_t\fP)"
 .br
 .ti -1c
-.RI "char * \fBinitstate\fP (unsigned, char *, size_t)"
+.RI "char * \fBinitstate\fP (unsigned, char *, \fBsize_t\fP)"
 .br
 .ti -1c
 .RI "char * \fBsetstate\fP (char *)"
@@ -330,15 +333,19 @@ Definition in file \fBstdlib\&.h\fP\&.
 .SS "#define EXIT_FAILURE   1"
 
 .PP
-Unsuccessful termination for exit() 
+Unsuccessful termination for exit()\&. 
 .PP
 Definition at line \fB22\fP of file \fBstdlib\&.h\fP\&.
 .SS "#define EXIT_SUCCESS   0"
 
 .PP
-Successful termination for exit() 
+Successful termination for exit()\&. 
 .PP
 Definition at line \fB23\fP of file \fBstdlib\&.h\fP\&.
+.SS "#define LIBC_STDLIB_H"
+
+.PP
+Definition at line \fB18\fP of file \fBstdlib\&.h\fP\&.
 .SS "#define MB_CUR_MAX   (__mb_cur_max())"
 
 .PP
@@ -348,7 +355,7 @@ Definition at line \fB26\fP of file \fBstdlib\&.h\fP\&.
 .SS "#define RAND_MAX   0xFFFFFFFF"
 
 .PP
-Maximum value returned by rand() 
+Maximum value returned by rand()\&. 
 .PP
 Definition at line \fB25\fP of file \fBstdlib\&.h\fP\&.
 .SH "Typedef Documentation"

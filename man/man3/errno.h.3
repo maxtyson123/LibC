@@ -7,7 +7,7 @@ include/errno.h \- Defines the standard error codes that report why a call fails
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <libc_common\&.h>\fP
+\fR#include <libc_common\&.h>\fP
 .br
 
 .SS "Macros"
@@ -59,7 +59,7 @@ include/errno.h \- Defines the standard error codes that report why a call fails
 .ti -1c
 .RI "#define \fBEAGAIN\fP   11"
 .br
-.RI "Resource temporary unavailable (try again) "
+.RI "Resource temporary unavailable (try again)\&. "
 .ti -1c
 .RI "#define \fBENOMEM\fP   12"
 .br
@@ -151,7 +151,7 @@ include/errno.h \- Defines the standard error codes that report why a call fails
 .ti -1c
 .RI "#define \fBERANGE\fP   34"
 .br
-.RI "Maths operation outside of range (over/underflow for type) "
+.RI "Maths operation outside of range (over/underflow for type)\&. "
 .ti -1c
 .RI "#define \fBENOMSG\fP   35"
 .br
@@ -215,7 +215,7 @@ include/errno.h \- Defines the standard error codes that report why a call fails
 .ti -1c
 .RI "#define \fBELOOP\fP   92"
 .br
-.RI "Too many links encountered (resulting in a loop) "
+.RI "Too many links encountered (resulting in a loop)\&. "
 .ti -1c
 .RI "#define \fBEOPNOTSUPP\fP   95"
 .br
@@ -357,7 +357,7 @@ include/errno.h \- Defines the standard error codes that report why a call fails
 .br
 .RI "Operation cannot be performed immediately\&. "
 .ti -1c
-.RI "#define \fBRETURN_ERR\fP(e)   do { errno = (e); return \-1; } while (0)"
+.RI "#define \fBRETURN_ERR\fP(e)"
 .br
 .in -1c
 .SS "Functions"
@@ -433,9 +433,11 @@ Definition at line \fB89\fP of file \fBerrno\&.h\fP\&.
 .SS "#define EAGAIN   11"
 
 .PP
-Resource temporary unavailable (try again) 
+Resource temporary unavailable (try again)\&. 
 .PP
 Definition at line \fB32\fP of file \fBerrno\&.h\fP\&.
+.PP
+Referenced by \fB_platform_fork()\fP\&.
 .SS "#define EALREADY   120"
 
 .PP
@@ -472,6 +474,8 @@ Definition at line \fB121\fP of file \fBerrno\&.h\fP\&.
 Child process doesnt exist\&. 
 .PP
 Definition at line \fB31\fP of file \fBerrno\&.h\fP\&.
+.PP
+Referenced by \fB_platform_wait()\fP\&.
 .SS "#define ECONNABORTED   113"
 
 .PP
@@ -580,6 +584,8 @@ Definition at line \fB25\fP of file \fBerrno\&.h\fP\&.
 One of the passed arguments is invalid\&. 
 .PP
 Definition at line \fB43\fP of file \fBerrno\&.h\fP\&.
+.PP
+Referenced by \fB_platform_kill()\fP, \fB_platform_times()\fP, \fBkill()\fP, \fBkillpg()\fP, and \fBraise()\fP\&.
 .SS "#define EIO   5"
 
 .PP
@@ -601,7 +607,7 @@ Definition at line \fB42\fP of file \fBerrno\&.h\fP\&.
 .SS "#define ELOOP   92"
 
 .PP
-Too many links encountered (resulting in a loop) 
+Too many links encountered (resulting in a loop)\&. 
 .PP
 Definition at line \fB82\fP of file \fBerrno\&.h\fP\&.
 .SS "#define EMFILE   24"
@@ -616,6 +622,8 @@ Definition at line \fB45\fP of file \fBerrno\&.h\fP\&.
 Too many hardlinks\&. 
 .PP
 Definition at line \fB52\fP of file \fBerrno\&.h\fP\&.
+.PP
+Referenced by \fB_platform_link()\fP\&.
 .SS "#define EMSGSIZE   122"
 
 .PP
@@ -676,6 +684,8 @@ Definition at line \fB40\fP of file \fBerrno\&.h\fP\&.
 File/Dir doesnt exist\&. 
 .PP
 Definition at line \fB23\fP of file \fBerrno\&.h\fP\&.
+.PP
+Referenced by \fB_platform_open()\fP, and \fB_platform_unlink()\fP\&.
 .SS "#define ENOEXEC   8"
 
 .PP
@@ -700,6 +710,8 @@ Definition at line \fB69\fP of file \fBerrno\&.h\fP\&.
 Not enough memory to perform the requested operation\&. 
 .PP
 Definition at line \fB33\fP of file \fBerrno\&.h\fP\&.
+.PP
+Referenced by \fB_platform_execve()\fP, and \fB_platform_sbrk()\fP\&.
 .SS "#define ENOMSG   35"
 
 .PP
@@ -847,7 +859,7 @@ Definition at line \fB90\fP of file \fBerrno\&.h\fP\&.
 .SS "#define ERANGE   34"
 
 .PP
-Maths operation outside of range (over/underflow for type) 
+Maths operation outside of range (over/underflow for type)\&. 
 .PP
 Definition at line \fB55\fP of file \fBerrno\&.h\fP\&.
 .SS "#define EROFS   30"
@@ -914,25 +926,31 @@ Definition at line \fB125\fP of file \fBerrno\&.h\fP\&.
 Operation crosses multiple filesystems which is not allowed\&. 
 .PP
 Definition at line \fB39\fP of file \fBerrno\&.h\fP\&.
-.SS "#define RETURN_ERR(e)   do { errno = (e); return \-1; } while (0)"
+.SS "#define RETURN_ERR( e)"
+\fBValue:\fP
+.nf
+do { errno = (e); return \-1; } while (0)
+.PP
+.fi
 
 .PP
 Definition at line \fB127\fP of file \fBerrno\&.h\fP\&.
 .SH "Function Documentation"
 .PP 
-.SS "int * __errno_location (void)\fC [extern]\fP"
+.SS "int * __errno_location (void )\fR [extern]\fP"
 
 .PP
-Definition at line \fB15\fP of file \fBerrno\&.c\fP\&..PP
+Definition at line \fB15\fP of file \fBerrno\&.c\fP\&.
 .nf
 15                             {
 16  return &__errno_storage;
 17 }
+.PP
 .fi
 
 .SH "Variable Documentation"
 .PP 
-.SS "CPP_START int __errno\fC [extern]\fP"
+.SS "CPP_START int __errno\fR [extern]\fP"
 
 .PP
 Definition at line \fB12\fP of file \fBerrno\&.c\fP\&.

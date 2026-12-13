@@ -7,13 +7,13 @@ include/fcntl.h \- Provides support for file control operations, opening and cha
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <libc_common\&.h>\fP
+\fR#include <libc_common\&.h>\fP
 .br
-\fC#include <sys/types\&.h>\fP
+\fR#include <sys/types\&.h>\fP
 .br
-\fC#include <sys/stat\&.h>\fP
+\fR#include <sys/stat\&.h>\fP
 .br
-\fC#include <stdio\&.h>\fP
+\fR#include <stdio\&.h>\fP
 .br
 
 .SS "Classes"
@@ -31,6 +31,9 @@ include/fcntl.h \- Provides support for file control operations, opening and cha
 .SS "Macros"
 
 .in +1c
+.ti -1c
+.RI "#define \fBLIBC_FCNTL_H\fP"
+.br
 .ti -1c
 .RI "#define \fBF_DUPFD\fP   0"
 .br
@@ -90,7 +93,7 @@ include/fcntl.h \- Provides support for file control operations, opening and cha
 .ti -1c
 .RI "#define \fBF_GETOWN_EX\fP   14"
 .br
-.RI "Get process or process group ID to receive SIGURG signals, via pid_t type\&. "
+.RI "Get process or process group ID to receive SIGURG signals, via \fBpid_t\fP type\&. "
 .ti -1c
 .RI "#define \fBF_SETOWN\fP   15"
 .br
@@ -98,11 +101,11 @@ include/fcntl.h \- Provides support for file control operations, opening and cha
 .ti -1c
 .RI "#define \fBF_SETOWN_EX\fP   16"
 .br
-.RI "Set process or process group ID to receive SIGURG signals, via pid_t type\&. "
+.RI "Set process or process group ID to receive SIGURG signals, via \fBpid_t\fP type\&. "
 .ti -1c
 .RI "#define \fBFD_CLOEXEC\fP   1"
 .br
-.RI "Close the file descriptor upon execution of an exec family function and in the new process image created by posix_spawn() or posix_spawnp() "
+.RI "Close the file descriptor upon execution of an exec family function and in the new process image created by posix_spawn() or posix_spawnp()\&. "
 .ti -1c
 .RI "#define \fBFD_CLOFORK\fP   2"
 .br
@@ -162,7 +165,7 @@ include/fcntl.h \- Provides support for file control operations, opening and cha
 .ti -1c
 .RI "#define \fBO_TTY_INIT\fP   (1 << 8)"
 .br
-.RI "Set the termios structure terminal parameters to a state that provides conforming behavior (can be zero, so need not be bitwise-distinct) "
+.RI "Set the termios structure terminal parameters to a state that provides conforming behavior (can be zero, so need not be bitwise-distinct)\&. "
 .ti -1c
 .RI "#define \fBO_APPEND\fP   (1 << 0)"
 .br
@@ -256,7 +259,7 @@ include/fcntl.h \- Provides support for file control operations, opening and cha
 
 .in +1c
 .ti -1c
-.RI "typedef struct \fBf_owner_ex\fP \fBf_owner_ex\fP"
+.RI "typedef struct f_owner_ex \fBf_owner_ex\fP"
 .br
 .RI "Public alias for \fBf_owner_ex\fP\&. "
 .ti -1c
@@ -291,6 +294,7 @@ include/fcntl.h \- Provides support for file control operations, opening and cha
 Provides support for file control operations, opening and changing files\&. 
 
 Standard input and output\&.
+
 .PP
 \fBSee also\fP
 .RS 4
@@ -402,7 +406,7 @@ Definition at line \fB66\fP of file \fBfcntl\&.h\fP\&.
 .SS "#define F_GETOWN_EX   14"
 
 .PP
-Get process or process group ID to receive SIGURG signals, via pid_t type\&. 
+Get process or process group ID to receive SIGURG signals, via \fBpid_t\fP type\&. 
 .PP
 Definition at line \fB67\fP of file \fBfcntl\&.h\fP\&.
 .SS "#define F_OFD_GETLK   10"
@@ -474,7 +478,7 @@ Definition at line \fB68\fP of file \fBfcntl\&.h\fP\&.
 .SS "#define F_SETOWN_EX   16"
 
 .PP
-Set process or process group ID to receive SIGURG signals, via pid_t type\&. 
+Set process or process group ID to receive SIGURG signals, via \fBpid_t\fP type\&. 
 .PP
 Definition at line \fB69\fP of file \fBfcntl\&.h\fP\&.
 .SS "#define F_UNLCK   1"
@@ -492,7 +496,7 @@ Definition at line \fB78\fP of file \fBfcntl\&.h\fP\&.
 .SS "#define FD_CLOEXEC   1"
 
 .PP
-Close the file descriptor upon execution of an exec family function and in the new process image created by posix_spawn() or posix_spawnp() 
+Close the file descriptor upon execution of an exec family function and in the new process image created by posix_spawn() or posix_spawnp()\&. 
 .PP
 Definition at line \fB72\fP of file \fBfcntl\&.h\fP\&.
 .SS "#define FD_CLOFORK   2"
@@ -501,6 +505,10 @@ Definition at line \fB72\fP of file \fBfcntl\&.h\fP\&.
 Close the file descriptor in any child process created from a process that has the file descriptor open; that is, the child shall not inherit the file descriptor\&. 
 .PP
 Definition at line \fB73\fP of file \fBfcntl\&.h\fP\&.
+.SS "#define LIBC_FCNTL_H"
+
+.PP
+Definition at line \fB17\fP of file \fBfcntl\&.h\fP\&.
 .SS "#define O_ACCMODE   ((1 << 4) | \fBO_SEARCH\fP)"
 
 .PP
@@ -612,7 +620,7 @@ Definition at line \fB92\fP of file \fBfcntl\&.h\fP\&.
 .SS "#define O_TTY_INIT   (1 << 8)"
 
 .PP
-Set the termios structure terminal parameters to a state that provides conforming behavior (can be zero, so need not be bitwise-distinct) 
+Set the termios structure terminal parameters to a state that provides conforming behavior (can be zero, so need not be bitwise-distinct)\&. 
 .PP
 Definition at line \fB93\fP of file \fBfcntl\&.h\fP\&.
 .SS "#define O_WRONLY   (1 << 9)"

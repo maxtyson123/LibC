@@ -7,7 +7,7 @@ var stdlib_8h =
     [ "EXIT_SUCCESS", "stdlib_8h.html#a687984f47d8cce148d1b914d2b79612a", null ],
     [ "MB_CUR_MAX", "stdlib_8h.html#a5455b7a60d7e3087ec55dfe37a088bd1", null ],
     [ "RAND_MAX", "stdlib_8h.html#a690f251553b39fd4f31894826141b61a", null ],
-    [ "div_t", "stdlib_8h.html#a5500c64d40d227603237f92ff22da88c", null ],
-    [ "ldiv_t", "stdlib_8h.html#ad44f01bd6b0f8584760645d18c9fbb9a", null ],
-    [ "lldiv_t", "stdlib_8h.html#ac3e4182ecf00f5533bd8eef4fc09f3e9", null ]
+    [ "div_t", "stdlib_8h.html#a94bdde27d392f7e87465ce6e88a00d8e", null ],
+    [ "ldiv_t", "stdlib_8h.html#ac6544d94f1bccb67f33001154ddae3e4", null ],
+    [ "lldiv_t", "stdlib_8h.html#a8172e1949cc8c3d69dd274a93b46a851", null ]
 ];

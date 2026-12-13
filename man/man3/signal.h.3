@@ -7,11 +7,11 @@ include/signal.h \- Defines functions to handle async events in a proc\&.
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <libc_common\&.h>\fP
+\fR#include <libc_common\&.h>\fP
 .br
-\fC#include <platform\&.h>\fP
+\fR#include <platform\&.h>\fP
 .br
-\fC#include <sys/types\&.h>\fP
+\fR#include <sys/types\&.h>\fP
 .br
 
 .SS "Classes"
@@ -76,7 +76,7 @@ include/signal.h \- Defines functions to handle async events in a proc\&.
 .ti -1c
 .RI "#define \fBSIGRTMIN\fP   32"
 .br
-.RI "Lowest possible signal value (0-31 are reserved) "
+.RI "Lowest possible signal value (0-31 are reserved)\&. "
 .ti -1c
 .RI "#define \fBSIGRTMAX\fP   (\fB_NSIG\fP \- 1)"
 .br
@@ -84,7 +84,7 @@ include/signal.h \- Defines functions to handle async events in a proc\&.
 .ti -1c
 .RI "#define \fBSIG2STR_MAX\fP   32"
 .br
-.RI "The size of the buffer required to hold a string returned by sig2str() "
+.RI "The size of the buffer required to hold a string returned by sig2str()\&. "
 .ti -1c
 .RI "#define \fBSIGHUP\fP   1"
 .br
@@ -120,7 +120,7 @@ include/signal.h \- Defines functions to handle async events in a proc\&.
 .ti -1c
 .RI "#define \fBSIGKILL\fP   9"
 .br
-.RI "Kill (cannot be caught or ignored) "
+.RI "Kill (cannot be caught or ignored)\&. "
 .ti -1c
 .RI "#define \fBSIGUSR1\fP   10"
 .br
@@ -156,7 +156,7 @@ include/signal.h \- Defines functions to handle async events in a proc\&.
 .ti -1c
 .RI "#define \fBSIGSTOP\fP   19"
 .br
-.RI "Stop executing (cannot be caught or ignored) "
+.RI "Stop executing (cannot be caught or ignored)\&. "
 .ti -1c
 .RI "#define \fBSIGTSTP\fP   20"
 .br
@@ -372,11 +372,11 @@ include/signal.h \- Defines functions to handle async events in a proc\&.
 .ti -1c
 .RI "#define \fBSI_USER\fP   1"
 .br
-.RI "Sent by \fBkill()\fP "
+.RI "Sent by \fBkill()\fP\&. "
 .ti -1c
 .RI "#define \fBSI_QUEUE\fP   2"
 .br
-.RI "Sent by sigqueue() "
+.RI "Sent by sigqueue()\&. "
 .ti -1c
 .RI "#define \fBSI_TIMER\fP   3"
 .br
@@ -409,12 +409,12 @@ include/signal.h \- Defines functions to handle async events in a proc\&.
 .RI "typedef struct \fB_siginfo\fP \fBsiginfo_t\fP"
 .br
 .ti -1c
-.RI "typedef void(* \fBsigaction_handler_t\fP) (int, \fBsiginfo_t\fP *, void *)"
+.RI "typedef void(* \fBsigaction_handler_t\fP) (int, siginfo_t *, void *)"
 .br
 .ti -1c
 .RI "typedef struct \fB_platform_mcontext\fP \fBmcontext_t\fP"
 .br
-.RI "Platform specific representation of the CPU context state (registers) "
+.RI "Platform specific representation of the CPU context state (registers)\&. "
 .ti -1c
 .RI "typedef struct \fB_stack\fP \fBstack_t\fP"
 .br
@@ -450,7 +450,7 @@ include/signal.h \- Defines functions to handle async events in a proc\&.
 .RI "sighandler_t \fBsignal\fP (int signum, sighandler_t handler)"
 .br
 .ti -1c
-.RI "int \fBsigaction\fP (int, const struct \fBsigaction\fP *restrict, struct \fBsigaction\fP *restrict)"
+.RI "int \fBsigaction\fP (int, const struct sigaction *restrict, struct sigaction *restrict)"
 .br
 .ti -1c
 .RI "int \fBsigprocmask\fP (int, const sigset_t *restrict, sigset_t *restrict)"
@@ -483,10 +483,10 @@ include/signal.h \- Defines functions to handle async events in a proc\&.
 .RI "int \fBsigwait\fP (const sigset_t *restrict, int *restrict)"
 .br
 .ti -1c
-.RI "int \fBsigwaitinfo\fP (const sigset_t *restrict, \fBsiginfo_t\fP *restrict)"
+.RI "int \fBsigwaitinfo\fP (const sigset_t *restrict, siginfo_t *restrict)"
 .br
 .ti -1c
-.RI "int \fBsigtimedwait\fP (const sigset_t *restrict, \fBsiginfo_t\fP *restrict, const struct \fBtimespec\fP *restrict)"
+.RI "int \fBsigtimedwait\fP (const sigset_t *restrict, siginfo_t *restrict, const struct \fBtimespec\fP *restrict)"
 .br
 .ti -1c
 .RI "int \fBsigaltstack\fP (const \fBstack_t\fP *restrict, \fBstack_t\fP *restrict)"
@@ -495,7 +495,7 @@ include/signal.h \- Defines functions to handle async events in a proc\&.
 .RI "void \fBpsignal\fP (int, const char *)"
 .br
 .ti -1c
-.RI "void \fBpsiginfo\fP (const \fBsiginfo_t\fP *, const char *)"
+.RI "void \fBpsiginfo\fP (const siginfo_t *, const char *)"
 .br
 .ti -1c
 .RI "int \fBsig2str\fP (int, char *)"
@@ -536,6 +536,8 @@ Definition in file \fBsignal\&.h\fP\&.
 How many signals this LibC supports\&. 
 .PP
 Definition at line \fB65\fP of file \fBsignal\&.h\fP\&.
+.PP
+Referenced by \fBkill()\fP, and \fBraise()\fP\&.
 .SS "#define BUS_ADRALN   1"
 
 .PP
@@ -761,7 +763,7 @@ Definition at line \fB238\fP of file \fBsignal\&.h\fP\&.
 .SS "#define SI_QUEUE   2"
 
 .PP
-Sent by sigqueue() 
+Sent by sigqueue()\&. 
 .PP
 Definition at line \fB235\fP of file \fBsignal\&.h\fP\&.
 .SS "#define SI_TIMER   3"
@@ -773,13 +775,13 @@ Definition at line \fB236\fP of file \fBsignal\&.h\fP\&.
 .SS "#define SI_USER   1"
 
 .PP
-Sent by \fBkill()\fP 
+Sent by \fBkill()\fP\&. 
 .PP
 Definition at line \fB234\fP of file \fBsignal\&.h\fP\&.
 .SS "#define SIG2STR_MAX   32"
 
 .PP
-The size of the buffer required to hold a string returned by sig2str() 
+The size of the buffer required to hold a string returned by sig2str()\&. 
 .PP
 Definition at line \fB68\fP of file \fBsignal\&.h\fP\&.
 .SS "#define SIG_BLOCK   1"
@@ -893,7 +895,7 @@ Definition at line \fB71\fP of file \fBsignal\&.h\fP\&.
 .SS "#define SIGKILL   9"
 
 .PP
-Kill (cannot be caught or ignored) 
+Kill (cannot be caught or ignored)\&. 
 .PP
 Definition at line \fB78\fP of file \fBsignal\&.h\fP\&.
 .SS "#define SIGPIPE   13"
@@ -923,7 +925,7 @@ Definition at line \fB67\fP of file \fBsignal\&.h\fP\&.
 .SS "#define SIGRTMIN   32"
 
 .PP
-Lowest possible signal value (0-31 are reserved) 
+Lowest possible signal value (0-31 are reserved)\&. 
 .PP
 Definition at line \fB66\fP of file \fBsignal\&.h\fP\&.
 .SS "#define SIGSEGV   11"
@@ -941,7 +943,7 @@ Definition at line \fB156\fP of file \fBsignal\&.h\fP\&.
 .SS "#define SIGSTOP   19"
 
 .PP
-Stop executing (cannot be caught or ignored) 
+Stop executing (cannot be caught or ignored)\&. 
 .PP
 Definition at line \fB88\fP of file \fBsignal\&.h\fP\&.
 .SS "#define SIGSYS   31"
@@ -1051,14 +1053,14 @@ Definition at line \fB223\fP of file \fBsignal\&.h\fP\&.
 .SS "typedef struct \fB_platform_mcontext\fP \fBmcontext_t\fP"
 
 .PP
-Platform specific representation of the CPU context state (registers) 
+Platform specific representation of the CPU context state (registers)\&. 
 .PP
 Definition at line \fB159\fP of file \fBsignal\&.h\fP\&.
 .SS "typedef int sig_atomic_t"
 
 .PP
 Definition at line \fB25\fP of file \fBsignal\&.h\fP\&.
-.SS "typedef void(* sigaction_handler_t) (int, \fBsiginfo_t\fP *, void *)"
+.SS "typedef void(* sigaction_handler_t) (int, siginfo_t *, void *)"
 
 .PP
 Definition at line \fB121\fP of file \fBsignal\&.h\fP\&.
@@ -1074,7 +1076,7 @@ Definition at line \fB33\fP of file \fBsignal\&.h\fP\&.
 
 .PP
 Definition at line \fB26\fP of file \fBsignal\&.h\fP\&.
-.SS "\fBucontext_t\fP"
+.SS "typedef struct \fB_ucontext\fP \fBucontext_t\fP"
 
 .PP
 Public alais of \fB_siginfo\fP\&. Public alais of \fB_ucontext\fP\&. 
@@ -1099,7 +1101,7 @@ Send a sig to a process\&.
 .PP
 
 .PP
-Definition at line \fB21\fP of file \fBsignal\&.c\fP\&..PP
+Definition at line \fB21\fP of file \fBsignal\&.c\fP\&.
 .nf
 22 {
 23 
@@ -1110,6 +1112,7 @@ Definition at line \fB21\fP of file \fBsignal\&.c\fP\&..PP
 28     // Send the kill sig (platform specific)
 29     return _platform_kill(pid,sig);
 30 }
+.PP
 .fi
 
 .PP
@@ -1135,7 +1138,7 @@ Send a sig to a process group\&.
 .PP
 
 .PP
-Definition at line \fB39\fP of file \fBsignal\&.c\fP\&..PP
+Definition at line \fB39\fP of file \fBsignal\&.c\fP\&.
 .nf
 40 {
 41 
@@ -1147,6 +1150,7 @@ Definition at line \fB39\fP of file \fBsignal\&.c\fP\&..PP
 47     return kill(\-pgid,sig);
 48 
 49 }
+.PP
 .fi
 
 .PP
@@ -1170,7 +1174,7 @@ Send a sig to a thread\&.
 .PP
 
 .PP
-Definition at line \fB58\fP of file \fBsignal\&.c\fP\&..PP
+Definition at line \fB58\fP of file \fBsignal\&.c\fP\&.
 .nf
 58                                            {
 59 
@@ -1178,6 +1182,7 @@ Definition at line \fB58\fP of file \fBsignal\&.c\fP\&..PP
 61     return \-1;
 62 
 63 }
+.PP
 .fi
 
 .SS "int raise (int sig)"
@@ -1192,7 +1197,7 @@ Send a sig to the executing process\&.
 .PP
 
 .PP
-Definition at line \fB70\fP of file \fBsignal\&.c\fP\&..PP
+Definition at line \fB70\fP of file \fBsignal\&.c\fP\&.
 .nf
 70                   {
 71 
@@ -1203,6 +1208,7 @@ Definition at line \fB70\fP of file \fBsignal\&.c\fP\&..PP
 76     return kill(_platform_getpid(), sig);
 77 
 78 }
+.PP
 .fi
 
 .PP

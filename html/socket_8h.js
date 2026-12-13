@@ -56,10 +56,10 @@ var socket_8h =
     [ "SOCK_STREAM", "socket_8h.html#a249394484f9410a2e3f8eba24657feb9", null ],
     [ "SOL_SOCKET", "socket_8h.html#a92d045f6ee2f343d6b28830a9fec082e", null ],
     [ "SOMAXCONN", "socket_8h.html#a048a394e60b5bb89b8c3d8f9d2c4be38", null ],
-    [ "cmsghdr", "socket_8h.html#aec51141e8ce3bd08e5a735a1fda75fa9", null ],
-    [ "linger", "socket_8h.html#a1e2968d2bbde768fccfce1fc07e7be12", null ],
-    [ "msghdr", "socket_8h.html#a4601e28ccdfd9ab05aa0bc3f87afe6fa", null ],
-    [ "sa_family_t", "socket_8h.html#a0ab85ad997a18f2fcd70d3f3a372755e", null ],
-    [ "sockaddr", "socket_8h.html#a502d98d83f992164997402998d8bb38a", null ],
-    [ "sockaddr_storage", "socket_8h.html#a7775e68737dce935f8e36bc5aabfb7ac", null ]
+    [ "cmsghdr", "socket_8h.html#afefff238da2bca8d8d53ee36595e1d23", null ],
+    [ "linger", "socket_8h.html#afbb5400723363273a8578d2d9324f3b1", null ],
+    [ "msghdr", "socket_8h.html#a60975993d32f3b88a06d52c98f1168c2", null ],
+    [ "sa_family_t", "socket_8h.html#a5ff76cc7fc59a18f91ce54a3cb2adec1", null ],
+    [ "sockaddr", "socket_8h.html#ab588d0822f0350b63744113784dc897c", null ],
+    [ "sockaddr_storage", "socket_8h.html#a4e2f96c3d655920116a1044b48162141", null ]
 ];

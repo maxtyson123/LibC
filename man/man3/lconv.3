@@ -8,7 +8,7 @@ lconv \- Defines local specfic formating for numbers and money\&.
 .br
 .PP
 .PP
-\fC#include <locale\&.h>\fP
+\fR#include <locale\&.h>\fP
 .SS "Public Attributes"
 
 .in +1c
@@ -27,7 +27,7 @@ lconv \- Defines local specfic formating for numbers and money\&.
 .ti -1c
 .RI "char * \fBcurrency_symbol\fP"
 .br
-.RI "Local currency symbol (ie '$') "
+.RI "Local currency symbol (ie '$')\&. "
 .ti -1c
 .RI "char * \fBint_curr_symbol\fP"
 .br
@@ -63,35 +63,35 @@ lconv \- Defines local specfic formating for numbers and money\&.
 .ti -1c
 .RI "char \fBp_cs_precedes\fP"
 .br
-.RI "Where to place the currency symbol for a positive value (after = 0, before = 1) "
+.RI "Where to place the currency symbol for a positive value (after = 0, before = 1)\&. "
 .ti -1c
 .RI "char \fBn_cs_precedes\fP"
 .br
-.RI "Where to place the currency symbol for a negative value (after = 0, before = 1) "
+.RI "Where to place the currency symbol for a negative value (after = 0, before = 1)\&. "
 .ti -1c
 .RI "char \fBp_sep_by_space\fP"
 .br
-.RI "Whether to add a space between a positive value and the symbol (boolean) "
+.RI "Whether to add a space between a positive value and the symbol (boolean)\&. "
 .ti -1c
 .RI "char \fBn_sep_by_space\fP"
 .br
-.RI "Whether to add a space between a negative value and the symbol (boolean) "
+.RI "Whether to add a space between a negative value and the symbol (boolean)\&. "
 .ti -1c
 .RI "char \fBint_p_cs_precedes\fP"
 .br
-.RI "Where to place the currency symbol for a positive international value (after = 0, before = 1) "
+.RI "Where to place the currency symbol for a positive international value (after = 0, before = 1)\&. "
 .ti -1c
 .RI "char \fBint_n_cs_precedes\fP"
 .br
-.RI "Where to place the currency symbol for a negative international value (after = 0, before = 1) "
+.RI "Where to place the currency symbol for a negative international value (after = 0, before = 1)\&. "
 .ti -1c
 .RI "char \fBint_p_sep_by_space\fP"
 .br
-.RI "Whether to add a space between a positive international value and the symbol (boolean) "
+.RI "Whether to add a space between a positive international value and the symbol (boolean)\&. "
 .ti -1c
 .RI "char \fBint_n_sep_by_space\fP"
 .br
-.RI "Whether to add a space between a negative international value and the symbol (boolean) "
+.RI "Whether to add a space between a negative international value and the symbol (boolean)\&. "
 .ti -1c
 .RI "char \fBp_sign_posn\fP"
 .br
@@ -119,7 +119,7 @@ Definition at line \fB38\fP of file \fBlocale\&.h\fP\&.
 .SS "char* lconv::currency_symbol"
 
 .PP
-Local currency symbol (ie '$') 
+Local currency symbol (ie '$')\&. 
 .PP
 Definition at line \fB44\fP of file \fBlocale\&.h\fP\&.
 .SS "char* lconv::decimal_point"
@@ -155,13 +155,13 @@ Definition at line \fB52\fP of file \fBlocale\&.h\fP\&.
 .SS "char lconv::int_n_cs_precedes"
 
 .PP
-Where to place the currency symbol for a negative international value (after = 0, before = 1) 
+Where to place the currency symbol for a negative international value (after = 0, before = 1)\&. 
 .PP
 Definition at line \fB63\fP of file \fBlocale\&.h\fP\&.
 .SS "char lconv::int_n_sep_by_space"
 
 .PP
-Whether to add a space between a negative international value and the symbol (boolean) 
+Whether to add a space between a negative international value and the symbol (boolean)\&. 
 .PP
 Definition at line \fB65\fP of file \fBlocale\&.h\fP\&.
 .SS "char lconv::int_n_sign_posn"
@@ -180,13 +180,13 @@ Definition at line \fB71\fP of file \fBlocale\&.h\fP\&.
 .SS "char lconv::int_p_cs_precedes"
 
 .PP
-Where to place the currency symbol for a positive international value (after = 0, before = 1) 
+Where to place the currency symbol for a positive international value (after = 0, before = 1)\&. 
 .PP
 Definition at line \fB62\fP of file \fBlocale\&.h\fP\&.
 .SS "char lconv::int_p_sep_by_space"
 
 .PP
-Whether to add a space between a positive international value and the symbol (boolean) 
+Whether to add a space between a positive international value and the symbol (boolean)\&. 
 .PP
 Definition at line \fB64\fP of file \fBlocale\&.h\fP\&.
 .SS "char lconv::int_p_sign_posn"
@@ -223,13 +223,13 @@ Definition at line \fB48\fP of file \fBlocale\&.h\fP\&.
 .SS "char lconv::n_cs_precedes"
 
 .PP
-Where to place the currency symbol for a negative value (after = 0, before = 1) 
+Where to place the currency symbol for a negative value (after = 0, before = 1)\&. 
 .PP
 Definition at line \fB58\fP of file \fBlocale\&.h\fP\&.
 .SS "char lconv::n_sep_by_space"
 
 .PP
-Whether to add a space between a negative value and the symbol (boolean) 
+Whether to add a space between a negative value and the symbol (boolean)\&. 
 .PP
 Definition at line \fB60\fP of file \fBlocale\&.h\fP\&.
 .SS "char lconv::n_sign_posn"
@@ -254,13 +254,13 @@ Definition at line \fB55\fP of file \fBlocale\&.h\fP\&.
 .SS "char lconv::p_cs_precedes"
 
 .PP
-Where to place the currency symbol for a positive value (after = 0, before = 1) 
+Where to place the currency symbol for a positive value (after = 0, before = 1)\&. 
 .PP
 Definition at line \fB57\fP of file \fBlocale\&.h\fP\&.
 .SS "char lconv::p_sep_by_space"
 
 .PP
-Whether to add a space between a positive value and the symbol (boolean) 
+Whether to add a space between a positive value and the symbol (boolean)\&. 
 .PP
 Definition at line \fB59\fP of file \fBlocale\&.h\fP\&.
 .SS "char lconv::p_sign_posn"

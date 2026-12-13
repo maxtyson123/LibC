@@ -7,13 +7,13 @@ include/time.h \- Defines the time types and functions\&.
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <libc_common\&.h>\fP
+\fR#include <libc_common\&.h>\fP
 .br
-\fC#include <locale\&.h>\fP
+\fR#include <locale\&.h>\fP
 .br
-\fC#include <sys/types\&.h>\fP
+\fR#include <sys/types\&.h>\fP
 .br
-\fC#include <signal\&.h>\fP
+\fR#include <signal\&.h>\fP
 .br
 
 .SS "Classes"
@@ -118,10 +118,10 @@ include/time.h \- Defines the time types and functions\&.
 .RI "int \fBnanosleep\fP (const struct \fBtimespec\fP *, struct \fBtimespec\fP *)"
 .br
 .ti -1c
-.RI "size_t \fBstrftime\fP (char *restrict, size_t, const char *restrict, const struct \fBtm\fP *restrict)"
+.RI "\fBsize_t\fP \fBstrftime\fP (char *restrict, \fBsize_t\fP, const char *restrict, const struct \fBtm\fP *restrict)"
 .br
 .ti -1c
-.RI "size_t \fBstrftime_l\fP (char *restrict, size_t, const char *restrict, const struct \fBtm\fP *restrict, \fBlocale_t\fP)"
+.RI "\fBsize_t\fP \fBstrftime_l\fP (char *restrict, \fBsize_t\fP, const char *restrict, const struct \fBtm\fP *restrict, \fBlocale_t\fP)"
 .br
 .ti -1c
 .RI "char * \fBstrptime\fP (const char *restrict, const char *restrict, struct \fBtm\fP *restrict)"

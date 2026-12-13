@@ -7,7 +7,7 @@ include/stdint.h \- Defines sets of integer types having specified widths\&.
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <libc_common\&.h>\fP
+\fR#include <libc_common\&.h>\fP
 .br
 
 .SS "Macros"
@@ -32,7 +32,7 @@ include/stdint.h \- Defines sets of integer types having specified widths\&.
 .RI "#define \fBINT_FAST8_MIN\fP   (\-INT_FAST8_MAX \- 1)"
 .br
 .ti -1c
-.RI "#define \fBINT8_C\fP(c)   __INT8_C(c)"
+.RI "#define \fBINT8_C\fP(c)"
 .br
 .ti -1c
 .RI "#define \fBUINT8_MAX\fP   __UINT8_MAX__"
@@ -44,7 +44,7 @@ include/stdint.h \- Defines sets of integer types having specified widths\&.
 .RI "#define \fBUINT_FAST8_MAX\fP   __UINT_FAST8_MAX__"
 .br
 .ti -1c
-.RI "#define \fBUINT8_C\fP(c)   __UINT8_C(c)"
+.RI "#define \fBUINT8_C\fP(c)"
 .br
 .ti -1c
 .RI "#define \fBINT16_MAX\fP   __INT16_MAX__"
@@ -65,7 +65,7 @@ include/stdint.h \- Defines sets of integer types having specified widths\&.
 .RI "#define \fBINT_FAST16_MIN\fP   (\-INT_FAST16_MAX \- 1)"
 .br
 .ti -1c
-.RI "#define \fBINT16_C\fP(c)   __INT16_C(c)"
+.RI "#define \fBINT16_C\fP(c)"
 .br
 .ti -1c
 .RI "#define \fBUINT16_MAX\fP   __UINT16_MAX__"
@@ -77,7 +77,7 @@ include/stdint.h \- Defines sets of integer types having specified widths\&.
 .RI "#define \fBUINT_FAST16_MAX\fP   __UINT_FAST16_MAX__"
 .br
 .ti -1c
-.RI "#define \fBUINT16_C\fP(c)   __UINT16_C(c)"
+.RI "#define \fBUINT16_C\fP(c)"
 .br
 .ti -1c
 .RI "#define \fBINT32_MAX\fP   __INT32_MAX__"
@@ -98,7 +98,7 @@ include/stdint.h \- Defines sets of integer types having specified widths\&.
 .RI "#define \fBINT_FAST32_MIN\fP   (\-INT_FAST32_MAX \- 1)"
 .br
 .ti -1c
-.RI "#define \fBINT32_C\fP(c)   __INT32_C(c)"
+.RI "#define \fBINT32_C\fP(c)"
 .br
 .ti -1c
 .RI "#define \fBUINT32_MAX\fP   __UINT32_MAX__"
@@ -110,7 +110,7 @@ include/stdint.h \- Defines sets of integer types having specified widths\&.
 .RI "#define \fBUINT_FAST32_MAX\fP   __UINT_FAST32_MAX__"
 .br
 .ti -1c
-.RI "#define \fBUINT32_C\fP(c)   __UINT32_C(c)"
+.RI "#define \fBUINT32_C\fP(c)"
 .br
 .ti -1c
 .RI "#define \fBINT64_MAX\fP   __INT64_MAX__"
@@ -131,7 +131,7 @@ include/stdint.h \- Defines sets of integer types having specified widths\&.
 .RI "#define \fBINT_FAST64_MIN\fP   (\-INT_FAST64_MAX \- 1)"
 .br
 .ti -1c
-.RI "#define \fBINT64_C\fP(c)   __INT64_C(c)"
+.RI "#define \fBINT64_C\fP(c)"
 .br
 .ti -1c
 .RI "#define \fBUINT64_MAX\fP   __UINT64_MAX__"
@@ -143,7 +143,7 @@ include/stdint.h \- Defines sets of integer types having specified widths\&.
 .RI "#define \fBUINT_FAST64_MAX\fP   __UINT_FAST64_MAX__"
 .br
 .ti -1c
-.RI "#define \fBUINT64_C\fP(c)   __UINT64_C(c)"
+.RI "#define \fBUINT64_C\fP(c)"
 .br
 .ti -1c
 .RI "#define \fBINTPTR_MAX\fP   __INTPTR_MAX__"
@@ -161,13 +161,13 @@ include/stdint.h \- Defines sets of integer types having specified widths\&.
 .RI "#define \fBINTMAX_MIN\fP   (\-INTMAX_MAX \- 1)"
 .br
 .ti -1c
-.RI "#define \fBINTMAX_C\fP(c)   __INTMAX_C(c)"
+.RI "#define \fBINTMAX_C\fP(c)"
 .br
 .ti -1c
 .RI "#define \fBUINTMAX_MAX\fP   __UINTMAX_MAX__"
 .br
 .ti -1c
-.RI "#define \fBUINTMAX_C\fP(c)   __UINTMAX_C(c)"
+.RI "#define \fBUINTMAX_C\fP(c)"
 .br
 .ti -1c
 .RI "#define \fBSIZE_MAX\fP   __SIZE_MAX__"
@@ -291,7 +291,12 @@ Max Tyson
 Definition in file \fBstdint\&.h\fP\&.
 .SH "Macro Definition Documentation"
 .PP 
-.SS "#define INT16_C(c)   __INT16_C(c)"
+.SS "#define INT16_C( c)"
+\fBValue:\fP
+.nf
+__INT16_C(c)
+.PP
+.fi
 
 .PP
 Definition at line \fB49\fP of file \fBstdint\&.h\fP\&.
@@ -303,7 +308,12 @@ Definition at line \fB43\fP of file \fBstdint\&.h\fP\&.
 
 .PP
 Definition at line \fB44\fP of file \fBstdint\&.h\fP\&.
-.SS "#define INT32_C(c)   __INT32_C(c)"
+.SS "#define INT32_C( c)"
+\fBValue:\fP
+.nf
+__INT32_C(c)
+.PP
+.fi
 
 .PP
 Definition at line \fB70\fP of file \fBstdint\&.h\fP\&.
@@ -315,7 +325,12 @@ Definition at line \fB64\fP of file \fBstdint\&.h\fP\&.
 
 .PP
 Definition at line \fB65\fP of file \fBstdint\&.h\fP\&.
-.SS "#define INT64_C(c)   __INT64_C(c)"
+.SS "#define INT64_C( c)"
+\fBValue:\fP
+.nf
+__INT64_C(c)
+.PP
+.fi
 
 .PP
 Definition at line \fB91\fP of file \fBstdint\&.h\fP\&.
@@ -327,7 +342,12 @@ Definition at line \fB85\fP of file \fBstdint\&.h\fP\&.
 
 .PP
 Definition at line \fB86\fP of file \fBstdint\&.h\fP\&.
-.SS "#define INT8_C(c)   __INT8_C(c)"
+.SS "#define INT8_C( c)"
+\fBValue:\fP
+.nf
+__INT8_C(c)
+.PP
+.fi
 
 .PP
 Definition at line \fB28\fP of file \fBstdint\&.h\fP\&.
@@ -403,7 +423,12 @@ Definition at line \fB24\fP of file \fBstdint\&.h\fP\&.
 
 .PP
 Definition at line \fB25\fP of file \fBstdint\&.h\fP\&.
-.SS "#define INTMAX_C(c)   __INTMAX_C(c)"
+.SS "#define INTMAX_C( c)"
+\fBValue:\fP
+.nf
+__INTMAX_C(c)
+.PP
+.fi
 
 .PP
 Definition at line \fB115\fP of file \fBstdint\&.h\fP\&.
@@ -427,7 +452,12 @@ Definition at line \fB105\fP of file \fBstdint\&.h\fP\&.
 
 .PP
 Definition at line \fB124\fP of file \fBstdint\&.h\fP\&.
-.SS "#define UINT16_C(c)   __UINT16_C(c)"
+.SS "#define UINT16_C( c)"
+\fBValue:\fP
+.nf
+__UINT16_C(c)
+.PP
+.fi
 
 .PP
 Definition at line \fB58\fP of file \fBstdint\&.h\fP\&.
@@ -435,7 +465,12 @@ Definition at line \fB58\fP of file \fBstdint\&.h\fP\&.
 
 .PP
 Definition at line \fB55\fP of file \fBstdint\&.h\fP\&.
-.SS "#define UINT32_C(c)   __UINT32_C(c)"
+.SS "#define UINT32_C( c)"
+\fBValue:\fP
+.nf
+__UINT32_C(c)
+.PP
+.fi
 
 .PP
 Definition at line \fB79\fP of file \fBstdint\&.h\fP\&.
@@ -443,7 +478,12 @@ Definition at line \fB79\fP of file \fBstdint\&.h\fP\&.
 
 .PP
 Definition at line \fB76\fP of file \fBstdint\&.h\fP\&.
-.SS "#define UINT64_C(c)   __UINT64_C(c)"
+.SS "#define UINT64_C( c)"
+\fBValue:\fP
+.nf
+__UINT64_C(c)
+.PP
+.fi
 
 .PP
 Definition at line \fB100\fP of file \fBstdint\&.h\fP\&.
@@ -451,7 +491,12 @@ Definition at line \fB100\fP of file \fBstdint\&.h\fP\&.
 
 .PP
 Definition at line \fB97\fP of file \fBstdint\&.h\fP\&.
-.SS "#define UINT8_C(c)   __UINT8_C(c)"
+.SS "#define UINT8_C( c)"
+\fBValue:\fP
+.nf
+__UINT8_C(c)
+.PP
+.fi
 
 .PP
 Definition at line \fB37\fP of file \fBstdint\&.h\fP\&.
@@ -491,7 +536,12 @@ Definition at line \fB98\fP of file \fBstdint\&.h\fP\&.
 
 .PP
 Definition at line \fB35\fP of file \fBstdint\&.h\fP\&.
-.SS "#define UINTMAX_C(c)   __UINTMAX_C(c)"
+.SS "#define UINTMAX_C( c)"
+\fBValue:\fP
+.nf
+__UINTMAX_C(c)
+.PP
+.fi
 
 .PP
 Definition at line \fB120\fP of file \fBstdint\&.h\fP\&.

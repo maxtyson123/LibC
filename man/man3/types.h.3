@@ -7,9 +7,9 @@ include/sys/types.h \- Defines the common types used throughout libc\&.
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <libc_common\&.h>\fP
+\fR#include <libc_common\&.h>\fP
 .br
-\fC#include <stdint\&.h>\fP
+\fR#include <stdint\&.h>\fP
 .br
 
 .SS "Typedefs"
@@ -42,7 +42,7 @@ include/sys/types.h \- Defines the common types used throughout libc\&.
 .ti -1c
 .RI "typedef uint32_t \fBmode_t\fP"
 .br
-.RI "File type and permissions (bitfield: type | permissions) "
+.RI "File type and permissions (bitfield: type | permissions)\&. "
 .ti -1c
 .RI "typedef int64_t \fBclock_t\fP"
 .br
@@ -74,7 +74,7 @@ include/sys/types.h \- Defines the common types used throughout libc\&.
 .ti -1c
 .RI "typedef int32_t \fBpid_t\fP"
 .br
-.RI "Process ID (negatives for groups) "
+.RI "Process ID (negatives for groups)\&. "
 .ti -1c
 .RI "typedef uint32_t \fBid_t\fP"
 .br
@@ -146,16 +146,12 @@ include/sys/types.h \- Defines the common types used throughout libc\&.
 .RI "typedef uintptr_t \fBtrace_event_set_t\fP"
 .br
 .RI "The object containing the event type\&. "
-.ti -1c
-.RI "typedef __SIZE_TYPE__ \fBsize_t\fP"
-.br
-.RI "Largest size this system can store\&. "
 .in -1c
 .SS "Functions"
 
 .in +1c
 .ti -1c
-.RI "typedef \fB__typeof__\fP ((size_t) 0 \- 1) ssize_t"
+.RI "typedef \fB__typeof__\fP ((\fBsize_t\fP) 0 \- 1) ssize_t"
 .br
 .RI "Largest signed size this system can store\&. "
 .in -1c
@@ -256,7 +252,7 @@ Definition at line \fB35\fP of file \fBtypes\&.h\fP\&.
 .SS "typedef uint32_t \fBmode_t\fP"
 
 .PP
-File type and permissions (bitfield: type | permissions) 
+File type and permissions (bitfield: type | permissions)\&. 
 .PP
 Definition at line \fB26\fP of file \fBtypes\&.h\fP\&.
 .SS "typedef uint64_t \fBnlink_t\fP"
@@ -274,7 +270,7 @@ Definition at line \fB25\fP of file \fBtypes\&.h\fP\&.
 .SS "typedef int32_t \fBpid_t\fP"
 
 .PP
-Process ID (negatives for groups) 
+Process ID (negatives for groups)\&. 
 .PP
 Definition at line \fB37\fP of file \fBtypes\&.h\fP\&.
 .SS "typedef uintptr_t \fBpthread_attr_t\fP"
@@ -337,12 +333,6 @@ Definition at line \fB55\fP of file \fBtypes\&.h\fP\&.
 Thread reference\&. 
 .PP
 Definition at line \fB42\fP of file \fBtypes\&.h\fP\&.
-.SS "typedef __SIZE_TYPE__ size_t"
-
-.PP
-Largest size this system can store\&. 
-.PP
-Definition at line \fB62\fP of file \fBtypes\&.h\fP\&.
 .SS "typedef int64_t \fBsuseconds_t\fP"
 
 .PP

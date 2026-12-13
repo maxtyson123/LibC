@@ -2,16 +2,16 @@
 .ad l
 .nh
 .SH NAME
-include/sys/stat.h \- Defines the structure of the data returned by the fstat(), lstat(), and \fBstat()\fP functions\&.  
+include/sys/stat.h \- Defines the structure of the data returned by the fstat(), lstat(), and stat() functions\&.  
 
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <libc_common\&.h>\fP
+\fR#include <libc_common\&.h>\fP
 .br
-\fC#include <sys/types\&.h>\fP
+\fR#include <sys/types\&.h>\fP
 .br
-\fC#include <time\&.h>\fP
+\fR#include <time\&.h>\fP
 .br
 
 .SS "Classes"
@@ -28,15 +28,15 @@ include/sys/stat.h \- Defines the structure of the data returned by the fstat(),
 .ti -1c
 .RI "#define \fBS_IFMT\fP   (0xF000)"
 .br
-.RI "Bitmap mask to extract the file type from a mode_t value\&. "
+.RI "Bitmap mask to extract the file type from a \fBmode_t\fP value\&. "
 .ti -1c
-.RI "#define \fB_S_IFMTE\fP(m)   ((m) & \fBS_IFMT\fP)"
+.RI "#define \fB_S_IFMTE\fP(m)"
 .br
-.RI "Extract the file type info from a given mode_t\&. "
+.RI "Extract the file type info from a given \fBmode_t\fP\&. "
 .ti -1c
 .RI "#define \fBS_IFIFO\fP   (0x1000)"
 .br
-.RI "Named pipe (first in-out) "
+.RI "Named pipe (first in-out)\&. "
 .ti -1c
 .RI "#define \fBS_IFCHR\fP   (0x2000)"
 .br
@@ -62,47 +62,47 @@ include/sys/stat.h \- Defines the structure of the data returned by the fstat(),
 .br
 .RI "IPC socket\&. "
 .ti -1c
-.RI "#define \fBS_ISFIFO\fP(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFIFO\fP)"
+.RI "#define \fBS_ISFIFO\fP(m)"
 .br
 .RI "Test for a pipe or FIFO special file\&. "
 .ti -1c
-.RI "#define \fBS_ISCHR\fP(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFCHR\fP)"
+.RI "#define \fBS_ISCHR\fP(m)"
 .br
 .RI "Test for a character special file\&. "
 .ti -1c
-.RI "#define \fBS_ISDIR\fP(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFDIR\fP)"
+.RI "#define \fBS_ISDIR\fP(m)"
 .br
 .RI "Test for a directory\&. "
 .ti -1c
-.RI "#define \fBS_ISBLK\fP(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFBLK\fP)"
+.RI "#define \fBS_ISBLK\fP(m)"
 .br
 .RI "Test for a block special file\&. "
 .ti -1c
-.RI "#define \fBS_ISREG\fP(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFREG\fP)"
+.RI "#define \fBS_ISREG\fP(m)"
 .br
 .RI "Test for a regular file\&. "
 .ti -1c
-.RI "#define \fBS_ISLNK\fP(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFLNK\fP)"
+.RI "#define \fBS_ISLNK\fP(m)"
 .br
 .RI "Test for a symbolic link\&. "
 .ti -1c
-.RI "#define \fBS_ISSOCK\fP(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFSOCK\fP)"
+.RI "#define \fBS_ISSOCK\fP(m)"
 .br
 .RI "Test for a socket\&. "
 .ti -1c
-.RI "#define \fBS_TYPEISMQ\fP(buf)   0"
+.RI "#define \fBS_TYPEISMQ\fP(buf)"
 .br
 .RI "Test for a message queue\&. "
 .ti -1c
-.RI "#define \fBS_TYPEISSEM\fP(buf)   0"
+.RI "#define \fBS_TYPEISSEM\fP(buf)"
 .br
 .RI "Test for a semaphore\&. "
 .ti -1c
-.RI "#define \fBS_TYPEISSHM\fP(buf)   0"
+.RI "#define \fBS_TYPEISSHM\fP(buf)"
 .br
 .RI "Test for a shared memory object\&.s\&. "
 .ti -1c
-.RI "#define \fBS_TYPEISTMO\fP(buf)   0"
+.RI "#define \fBS_TYPEISTMO\fP(buf)"
 .br
 .RI "Test macro for a typed memory object\&. "
 .in -1c
@@ -128,7 +128,7 @@ include/sys/stat.h \- Defines the structure of the data returned by the fstat(),
 .RI "int \fBlstat\fP (const char *restrict, struct \fBstat\fP *restrict)"
 .br
 .ti -1c
-.RI "int \fBstat\fP (const char *restrict, struct \fBstat\fP *restrict)"
+.RI "int \fBstat\fP (const char *restrict, struct stat *restrict)"
 .br
 .ti -1c
 .RI "int \fBfutimens\fP (int, const struct \fBtimespec\fP[2])"
@@ -160,7 +160,7 @@ include/sys/stat.h \- Defines the structure of the data returned by the fstat(),
 .in -1c
 .SH "Detailed Description"
 .PP 
-Defines the structure of the data returned by the fstat(), lstat(), and \fBstat()\fP functions\&. 
+Defines the structure of the data returned by the fstat(), lstat(), and stat() functions\&. 
 
 
 .PP
@@ -189,10 +189,15 @@ S_IFIFO etc are linux specific, move to platform (same for S_TYPEISMQ)
 Definition in file \fBstat\&.h\fP\&.
 .SH "Macro Definition Documentation"
 .PP 
-.SS "#define _S_IFMTE(m)   ((m) & \fBS_IFMT\fP)"
+.SS "#define _S_IFMTE( m)"
+\fBValue:\fP
+.nf
+((m) & S_IFMT)
+.PP
+.fi
 
 .PP
-Extract the file type info from a given mode_t\&. 
+Extract the file type info from a given \fBmode_t\fP\&. 
 .PP
 Definition at line \fB49\fP of file \fBstat\&.h\fP\&.
 .SS "#define S_IFBLK   (0x6000)"
@@ -207,6 +212,8 @@ Definition at line \fB54\fP of file \fBstat\&.h\fP\&.
 Character stream device\&. 
 .PP
 Definition at line \fB52\fP of file \fBstat\&.h\fP\&.
+.PP
+Referenced by \fB_platform_fstat()\fP, and \fB_platform_stat()\fP\&.
 .SS "#define S_IFDIR   (0x4000)"
 
 .PP
@@ -216,7 +223,7 @@ Definition at line \fB53\fP of file \fBstat\&.h\fP\&.
 .SS "#define S_IFIFO   (0x1000)"
 
 .PP
-Named pipe (first in-out) 
+Named pipe (first in-out)\&. 
 .PP
 Definition at line \fB51\fP of file \fBstat\&.h\fP\&.
 .SS "#define S_IFLNK   (0xA000)"
@@ -228,7 +235,7 @@ Definition at line \fB56\fP of file \fBstat\&.h\fP\&.
 .SS "#define S_IFMT   (0xF000)"
 
 .PP
-Bitmap mask to extract the file type from a mode_t value\&. 
+Bitmap mask to extract the file type from a \fBmode_t\fP value\&. 
 .PP
 Definition at line \fB48\fP of file \fBstat\&.h\fP\&.
 .SS "#define S_IFREG   (0x8000)"
@@ -243,67 +250,122 @@ Definition at line \fB55\fP of file \fBstat\&.h\fP\&.
 IPC socket\&. 
 .PP
 Definition at line \fB57\fP of file \fBstat\&.h\fP\&.
-.SS "#define S_ISBLK(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFBLK\fP)"
+.SS "#define S_ISBLK( m)"
+\fBValue:\fP
+.nf
+(_S_IFMTE(m) == S_IFBLK)
+.PP
+.fi
 
 .PP
 Test for a block special file\&. 
 .PP
 Definition at line \fB62\fP of file \fBstat\&.h\fP\&.
-.SS "#define S_ISCHR(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFCHR\fP)"
+.SS "#define S_ISCHR( m)"
+\fBValue:\fP
+.nf
+(_S_IFMTE(m) == S_IFCHR)
+.PP
+.fi
 
 .PP
 Test for a character special file\&. 
 .PP
 Definition at line \fB60\fP of file \fBstat\&.h\fP\&.
-.SS "#define S_ISDIR(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFDIR\fP)"
+.SS "#define S_ISDIR( m)"
+\fBValue:\fP
+.nf
+(_S_IFMTE(m) == S_IFDIR)
+.PP
+.fi
 
 .PP
 Test for a directory\&. 
 .PP
 Definition at line \fB61\fP of file \fBstat\&.h\fP\&.
-.SS "#define S_ISFIFO(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFIFO\fP)"
+.SS "#define S_ISFIFO( m)"
+\fBValue:\fP
+.nf
+(_S_IFMTE(m) == S_IFIFO)
+.PP
+.fi
 
 .PP
 Test for a pipe or FIFO special file\&. 
 .PP
 Definition at line \fB59\fP of file \fBstat\&.h\fP\&.
-.SS "#define S_ISLNK(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFLNK\fP)"
+.SS "#define S_ISLNK( m)"
+\fBValue:\fP
+.nf
+(_S_IFMTE(m) == S_IFLNK)
+.PP
+.fi
 
 .PP
 Test for a symbolic link\&. 
 .PP
 Definition at line \fB64\fP of file \fBstat\&.h\fP\&.
-.SS "#define S_ISREG(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFREG\fP)"
+.SS "#define S_ISREG( m)"
+\fBValue:\fP
+.nf
+(_S_IFMTE(m) == S_IFREG)
+.PP
+.fi
 
 .PP
 Test for a regular file\&. 
 .PP
 Definition at line \fB63\fP of file \fBstat\&.h\fP\&.
-.SS "#define S_ISSOCK(m)   (\fB_S_IFMTE\fP(m) == \fBS_IFSOCK\fP)"
+.SS "#define S_ISSOCK( m)"
+\fBValue:\fP
+.nf
+(_S_IFMTE(m) == S_IFSOCK)
+.PP
+.fi
 
 .PP
 Test for a socket\&. 
 .PP
 Definition at line \fB65\fP of file \fBstat\&.h\fP\&.
-.SS "#define S_TYPEISMQ(buf)   0"
+.SS "#define S_TYPEISMQ( buf)"
+\fBValue:\fP
+.nf
+0
+.PP
+.fi
 
 .PP
 Test for a message queue\&. 
 .PP
 Definition at line \fB67\fP of file \fBstat\&.h\fP\&.
-.SS "#define S_TYPEISSEM(buf)   0"
+.SS "#define S_TYPEISSEM( buf)"
+\fBValue:\fP
+.nf
+0
+.PP
+.fi
 
 .PP
 Test for a semaphore\&. 
 .PP
 Definition at line \fB68\fP of file \fBstat\&.h\fP\&.
-.SS "#define S_TYPEISSHM(buf)   0"
+.SS "#define S_TYPEISSHM( buf)"
+\fBValue:\fP
+.nf
+0
+.PP
+.fi
 
 .PP
 Test for a shared memory object\&.s\&. 
 .PP
 Definition at line \fB69\fP of file \fBstat\&.h\fP\&.
-.SS "#define S_TYPEISTMO(buf)   0"
+.SS "#define S_TYPEISTMO( buf)"
+\fBValue:\fP
+.nf
+0
+.PP
+.fi
 
 .PP
 Test macro for a typed memory object\&. 

@@ -38,8 +38,8 @@ var in_8h =
     [ "IPV6_MULTICAST_LOOP", "in_8h.html#a2e5d89b45fea8bd9ebc6bb781877adb0", null ],
     [ "IPV6_UNICAST_HOPS", "in_8h.html#a4ba4c2d2371787c5302580b03e6ad0c8", null ],
     [ "IPV6_V6ONLY", "in_8h.html#a48fb8bf5da186346125c2750265b0c65", null ],
-    [ "in_addr", "in_8h.html#a67c159fc674a667e8b0e4e9243a01917", null ],
-    [ "in_addr_t", "in_8h.html#a5e957e4a96d123e676a6c3d8d375d1ab", null ],
+    [ "in_addr", "in_8h.html#ab15079d616351c086ff83ff7ddcd50bd", null ],
+    [ "in_addr_t", "in_8h.html#a98b38134a62f24554da0ffcabde8062c", null ],
     [ "in6addr_any", "in_8h.html#af8c97553060738d9edd6bfeab13ef7c3", null ],
     [ "in6addr_loopback", "in_8h.html#a530365cf9892a8eb72d6585614327ce8", null ]
 ];

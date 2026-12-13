@@ -8,7 +8,7 @@ aiocb \- Defines an async I/O control block, the parameters that control an I/O 
 .br
 .PP
 .PP
-\fC#include <aio\&.h>\fP
+\fR#include <aio\&.h>\fP
 .SS "Public Attributes"
 
 .in +1c
@@ -25,13 +25,13 @@ aiocb \- Defines an async I/O control block, the parameters that control an I/O 
 .br
 .RI "The data buffer to write from\&. "
 .ti -1c
-.RI "size_t \fBaio_nbytes\fP"
+.RI "\fBsize_t\fP \fBaio_nbytes\fP"
 .br
 .RI "Length in bytes of the buffer\&. "
 .ti -1c
 .RI "int \fBaio_reqprio\fP"
 .br
-.RI "The priority of the operation (subtracted from the threads priority) "
+.RI "The priority of the operation (subtracted from the threads priority)\&. "
 .ti -1c
 .RI "struct \fBsigevent\fP \fBaio_sigevent\fP"
 .br
@@ -39,7 +39,7 @@ aiocb \- Defines an async I/O control block, the parameters that control an I/O 
 .ti -1c
 .RI "int \fBaio_lio_opcode\fP"
 .br
-.RI "The type of operation to preform (used only by lio_listio) "
+.RI "The type of operation to preform (used only by lio_listio)\&. "
 .in -1c
 .SH "Detailed Description"
 .PP 
@@ -63,10 +63,10 @@ Definition at line \fB24\fP of file \fBaio\&.h\fP\&.
 .SS "int aiocb::aio_lio_opcode"
 
 .PP
-The type of operation to preform (used only by lio_listio) 
+The type of operation to preform (used only by lio_listio)\&. 
 .PP
 Definition at line \fB30\fP of file \fBaio\&.h\fP\&.
-.SS "size_t aiocb::aio_nbytes"
+.SS "\fBsize_t\fP aiocb::aio_nbytes"
 
 .PP
 Length in bytes of the buffer\&. 
@@ -81,7 +81,7 @@ Definition at line \fB25\fP of file \fBaio\&.h\fP\&.
 .SS "int aiocb::aio_reqprio"
 
 .PP
-The priority of the operation (subtracted from the threads priority) 
+The priority of the operation (subtracted from the threads priority)\&. 
 .PP
 Definition at line \fB28\fP of file \fBaio\&.h\fP\&.
 .SS "struct \fBsigevent\fP aiocb::aio_sigevent"

@@ -20,10 +20,6 @@ var wait_8h =
     [ "WSTOPSIG", "wait_8h.html#aa92e07a0d3579b31e516f96335889bc7", null ],
     [ "WTERMSIG", "wait_8h.html#a4f052f78fa094f1bca94a783669bb756", null ],
     [ "WUNTRACED", "wait_8h.html#aecac6945e3b08baa2602557c684d6bfe", null ],
-    [ "idtype_t", "wait_8h.html#a0f6e7ffb9bfd4d17b665b16c3b1c2b1e", null ],
-    [ "_IDType", "wait_8h.html#adb908bb79198d5a464610bf8dd9acb78", [
-      [ "P_ALL", "wait_8h.html#adb908bb79198d5a464610bf8dd9acb78a3e3e77552a242f89c892494ef1596758", null ],
-      [ "P_PGID", "wait_8h.html#adb908bb79198d5a464610bf8dd9acb78a351482652f992f695740282f8554d156", null ],
-      [ "P_PID", "wait_8h.html#adb908bb79198d5a464610bf8dd9acb78a670c56bdd326fb6de6112e15dd6c020e", null ]
-    ] ]
+    [ "idtype_t", "wait_8h.html#a6c54c310149980ca3bbf089e66cfd240", null ],
+    [ "_IDType", "wait_8h.html#adb908bb79198d5a464610bf8dd9acb78", null ]
 ];

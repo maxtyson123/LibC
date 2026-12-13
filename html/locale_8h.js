@@ -16,12 +16,6 @@ var locale_8h =
     [ "LC_NUMERIC_MASK", "locale_8h.html#a44e5a695ca5f7909b69b8fa2f96d1219", null ],
     [ "LC_TIME", "locale_8h.html#aa652c62b53b6bf728d592bfbdc7d5852", null ],
     [ "LC_TIME_MASK", "locale_8h.html#aad9656f9d2787537136f289d977aa485", null ],
-    [ "locale_t", "locale_8h.html#a54ef5b9f1228b5c543201712de161003", null ],
-    [ "SignPosition", "locale_8h.html#ac12b0ed65a68725efe51166ba71d4739", [
-      [ "IMPLIED_WITH_PARENTHESES", "locale_8h.html#ac12b0ed65a68725efe51166ba71d4739a7f06a0fb455e2bed82dc64d51f74549a", null ],
-      [ "BEFORE_VALUE_AND_SYMBOL", "locale_8h.html#ac12b0ed65a68725efe51166ba71d4739a1366d1a8d3bc4124bc65978a23f330fd", null ],
-      [ "AFTER_VALUE_AND_SYMBOL", "locale_8h.html#ac12b0ed65a68725efe51166ba71d4739a02ec24c5b6240c6747656c49da3a8e7f", null ],
-      [ "BEFORE_VALUE", "locale_8h.html#ac12b0ed65a68725efe51166ba71d4739a8e995330a7900a05c754e5c8692f603f", null ],
-      [ "AFTER_VALUE", "locale_8h.html#ac12b0ed65a68725efe51166ba71d4739a00bca6ef1d6a76026402e41c8fba50a4", null ]
-    ] ]
+    [ "locale_t", "locale_8h.html#a16a75be88853bb7f23b4aafb5fe805ac", null ],
+    [ "SignPosition", "locale_8h.html#ac12b0ed65a68725efe51166ba71d4739", null ]
 ];

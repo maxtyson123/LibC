@@ -7,11 +7,11 @@ include/locale.h \- Defines langauge and region specific behaviour\&.
 .SH SYNOPSIS
 .br
 .PP
-\fC#include <libc_common\&.h>\fP
+\fR#include <libc_common\&.h>\fP
 .br
-\fC#include <stddef\&.h>\fP
+\fR#include <stddef\&.h>\fP
 .br
-\fC#include <platform\&.h>\fP
+\fR#include <platform\&.h>\fP
 .br
 
 .SS "Classes"
@@ -32,7 +32,7 @@ include/locale.h \- Defines langauge and region specific behaviour\&.
 .ti -1c
 .RI "#define \fBLC_COLLATE\fP   1"
 .br
-.RI "String collation rules (sorting and comparison order) "
+.RI "String collation rules (sorting and comparison order)\&. "
 .ti -1c
 .RI "#define \fBLC_CTYPE\fP   2"
 .br
@@ -48,11 +48,11 @@ include/locale.h \- Defines langauge and region specific behaviour\&.
 .ti -1c
 .RI "#define \fBLC_NUMERIC\fP   5"
 .br
-.RI "Non-monetary numeric formatting (decimal point, grouping) "
+.RI "Non-monetary numeric formatting (decimal point, grouping)\&. "
 .ti -1c
 .RI "#define \fBLC_TIME\fP   6"
 .br
-.RI "Date and time formatting (month/day names, formats) "
+.RI "Date and time formatting (month/day names, formats)\&. "
 .ti -1c
 .RI "#define \fBLC_ALL_MASK\fP   (\fBLC_COLLATE_MASK\fP | \fBLC_CTYPE_MASK\fP | \fBLC_MESSAGES_MASK\fP | \fBLC_MONETARY_MASK\fP | \fBLC_NUMERIC_MASK\fP | \fBLC_TIME_MASK\fP)"
 .br
@@ -60,7 +60,7 @@ include/locale.h \- Defines langauge and region specific behaviour\&.
 .ti -1c
 .RI "#define \fBLC_COLLATE_MASK\fP   (1 << 0)"
 .br
-.RI "String collation (sorting, comparison) "
+.RI "String collation (sorting, comparison)\&. "
 .ti -1c
 .RI "#define \fBLC_CTYPE_MASK\fP   (1 << 1)"
 .br
@@ -76,7 +76,7 @@ include/locale.h \- Defines langauge and region specific behaviour\&.
 .ti -1c
 .RI "#define \fBLC_NUMERIC_MASK\fP   (1 << 4)"
 .br
-.RI "Numeric formatting (decimal point, grouping) "
+.RI "Numeric formatting (decimal point, grouping)\&. "
 .ti -1c
 .RI "#define \fBLC_TIME_MASK\fP   (1 << 5)"
 .br
@@ -165,13 +165,13 @@ Definition at line \fB83\fP of file \fBlocale\&.h\fP\&.
 .SS "#define LC_COLLATE   1"
 
 .PP
-String collation rules (sorting and comparison order) 
+String collation rules (sorting and comparison order)\&. 
 .PP
 Definition at line \fB76\fP of file \fBlocale\&.h\fP\&.
 .SS "#define LC_COLLATE_MASK   (1 << 0)"
 
 .PP
-String collation (sorting, comparison) 
+String collation (sorting, comparison)\&. 
 .PP
 Definition at line \fB84\fP of file \fBlocale\&.h\fP\&.
 .SS "#define LC_CTYPE   2"
@@ -219,19 +219,19 @@ Definition at line \fB87\fP of file \fBlocale\&.h\fP\&.
 .SS "#define LC_NUMERIC   5"
 
 .PP
-Non-monetary numeric formatting (decimal point, grouping) 
+Non-monetary numeric formatting (decimal point, grouping)\&. 
 .PP
 Definition at line \fB80\fP of file \fBlocale\&.h\fP\&.
 .SS "#define LC_NUMERIC_MASK   (1 << 4)"
 
 .PP
-Numeric formatting (decimal point, grouping) 
+Numeric formatting (decimal point, grouping)\&. 
 .PP
 Definition at line \fB88\fP of file \fBlocale\&.h\fP\&.
 .SS "#define LC_TIME   6"
 
 .PP
-Date and time formatting (month/day names, formats) 
+Date and time formatting (month/day names, formats)\&. 
 .PP
 Definition at line \fB81\fP of file \fBlocale\&.h\fP\&.
 .SS "#define LC_TIME_MASK   (1 << 5)"
@@ -242,7 +242,7 @@ Date and time formatting\&.
 Definition at line \fB89\fP of file \fBlocale\&.h\fP\&.
 .SH "Typedef Documentation"
 .PP 
-.SS "\fBlocale_t\fP"
+.SS "typedef \fB_platform_locale\fP \fBlocale_t\fP"
 
 .PP
 Alais for the __local struct\&. 
@@ -255,7 +255,7 @@ Definition at line \fB100\fP of file \fBlocale\&.h\fP\&.
 .PP
 Defines where a sign string should be placed\&. 
 .PP
-Definition at line \fB24\fP of file \fBlocale\&.h\fP\&..PP
+Definition at line \fB24\fP of file \fBlocale\&.h\fP\&.
 .nf
 24                   {
 25 
@@ -266,6 +266,7 @@ Definition at line \fB24\fP of file \fBlocale\&.h\fP\&..PP
 30     AFTER_VALUE,
 31 
 32 };
+.PP
 .fi
 
 .SH "Author"

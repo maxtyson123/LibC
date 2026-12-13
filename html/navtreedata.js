@@ -61,10 +61,11 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "aio_8c.html",
-"globals_k.html",
-"socket_8h.html#addb0a758e6fafdd89f5b7120f84738eb",
-"wait_8h.html#a4f052f78fa094f1bca94a783669bb756"
+"globals_g.html",
+"socket_8h.html#af2d1ed6a34336a6f3df80fb518325846",
+"wait_8h.html#a9998d9f29f40413b9a96cadb0a979404"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+var SYNCONMSG = 'click to disable panel synchronization';
+var SYNCOFFMSG = 'click to enable panel synchronization';
+var LISTOFALLMEMBERS = 'List of all members';
