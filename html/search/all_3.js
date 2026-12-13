@@ -51,5 +51,6 @@ var searchData=
   ['contributing_48',['Contributing',['../index.html#autotoc_md6',1,'']]],
   ['cpio_2eh_49',['cpio.h',['../cpio_8h.html',1,'']]],
   ['crt0_2ec_50',['crt0.c',['../crt0_8c.html',1,'']]],
-  ['currency_5fsymbol_51',['currency_symbol',['../structlconv.html#af3657bb8bf2a83a868cdeb0b108ab921',1,'lconv']]]
+  ['ctype_2eh_51',['ctype.h',['../ctype_8h.html',1,'']]],
+  ['currency_5fsymbol_52',['currency_symbol',['../structlconv.html#af3657bb8bf2a83a868cdeb0b108ab921',1,'lconv']]]
 ];
