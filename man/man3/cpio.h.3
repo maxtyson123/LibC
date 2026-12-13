@@ -1,0 +1,250 @@
+.TH "include/cpio.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/cpio.h \- CPIO archive values\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBC_IRUSR\fP   0000400"
+.br
+.RI "Read by owner\&. "
+.ti -1c
+.RI "#define \fBC_IWUSR\fP   0000200"
+.br
+.RI "Write by owner\&. "
+.ti -1c
+.RI "#define \fBC_IXUSR\fP   0000100"
+.br
+.RI "Execute by owner\&. "
+.ti -1c
+.RI "#define \fBC_IRGRP\fP   0000040"
+.br
+.RI "Read by group\&. "
+.ti -1c
+.RI "#define \fBC_IWGRP\fP   0000020"
+.br
+.RI "Write by group\&. "
+.ti -1c
+.RI "#define \fBC_IXGRP\fP   0000010"
+.br
+.RI "Execute by group\&. "
+.ti -1c
+.RI "#define \fBC_IROTH\fP   0000004"
+.br
+.RI "Read by others\&. "
+.ti -1c
+.RI "#define \fBC_IWOTH\fP   0000002"
+.br
+.RI "Write by others\&. "
+.ti -1c
+.RI "#define \fBC_IXOTH\fP   0000001"
+.br
+.RI "Execute by others\&. "
+.ti -1c
+.RI "#define \fBC_ISUID\fP   0004000"
+.br
+.RI "Set user ID\&. "
+.ti -1c
+.RI "#define \fBC_ISGID\fP   0002000"
+.br
+.RI "Set group ID\&. "
+.ti -1c
+.RI "#define \fBC_ISVTX\fP   0001000"
+.br
+.RI "On directories, restricted deletion flag\&. "
+.ti -1c
+.RI "#define \fBC_ISDIR\fP   0040000"
+.br
+.RI "Directory\&. "
+.ti -1c
+.RI "#define \fBC_ISFIFO\fP   0010000"
+.br
+.RI "FIFO\&. "
+.ti -1c
+.RI "#define \fBC_ISREG\fP   0100000"
+.br
+.RI "Regular file\&. "
+.ti -1c
+.RI "#define \fBC_ISBLK\fP   0060000"
+.br
+.RI "Block special\&. "
+.ti -1c
+.RI "#define \fBC_ISCHR\fP   0020000"
+.br
+.RI "Character special\&. "
+.ti -1c
+.RI "#define \fBC_ISCTG\fP   0110000"
+.br
+.RI "Reserved\&. "
+.ti -1c
+.RI "#define \fBC_ISLNK\fP   0120000"
+.br
+.RI "Symbolic link\&. "
+.ti -1c
+.RI "#define \fBC_ISSOCK\fP   0140000"
+.br
+.RI "Socket\&. "
+.ti -1c
+.RI "#define \fBMAGIC\fP   '070707'"
+.br
+.RI "Magic\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+CPIO archive values\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+13 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBcpio\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define C_IRGRP   0000040"
+
+.PP
+Read by group\&. 
+.PP
+Definition at line \fB26\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_IROTH   0000004"
+
+.PP
+Read by others\&. 
+.PP
+Definition at line \fB35\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_IRUSR   0000400"
+
+.PP
+Read by owner\&. 
+.PP
+Definition at line \fB17\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_ISBLK   0060000"
+
+.PP
+Block special\&. 
+.PP
+Definition at line \fB62\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_ISCHR   0020000"
+
+.PP
+Character special\&. 
+.PP
+Definition at line \fB65\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_ISCTG   0110000"
+
+.PP
+Reserved\&. 
+.PP
+Definition at line \fB68\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_ISDIR   0040000"
+
+.PP
+Directory\&. 
+.PP
+Definition at line \fB53\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_ISFIFO   0010000"
+
+.PP
+FIFO\&. 
+.PP
+Definition at line \fB56\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_ISGID   0002000"
+
+.PP
+Set group ID\&. 
+.PP
+Definition at line \fB47\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_ISLNK   0120000"
+
+.PP
+Symbolic link\&. 
+.PP
+Definition at line \fB71\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_ISREG   0100000"
+
+.PP
+Regular file\&. 
+.PP
+Definition at line \fB59\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_ISSOCK   0140000"
+
+.PP
+Socket\&. 
+.PP
+Definition at line \fB74\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_ISUID   0004000"
+
+.PP
+Set user ID\&. 
+.PP
+Definition at line \fB44\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_ISVTX   0001000"
+
+.PP
+On directories, restricted deletion flag\&. 
+.PP
+Definition at line \fB50\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_IWGRP   0000020"
+
+.PP
+Write by group\&. 
+.PP
+Definition at line \fB29\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_IWOTH   0000002"
+
+.PP
+Write by others\&. 
+.PP
+Definition at line \fB38\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_IWUSR   0000200"
+
+.PP
+Write by owner\&. 
+.PP
+Definition at line \fB20\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_IXGRP   0000010"
+
+.PP
+Execute by group\&. 
+.PP
+Definition at line \fB32\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_IXOTH   0000001"
+
+.PP
+Execute by others\&. 
+.PP
+Definition at line \fB41\fP of file \fBcpio\&.h\fP\&.
+.SS "#define C_IXUSR   0000100"
+
+.PP
+Execute by owner\&. 
+.PP
+Definition at line \fB23\fP of file \fBcpio\&.h\fP\&.
+.SS "#define MAGIC   '070707'"
+
+.PP
+Magic\&. 
+.PP
+Definition at line \fB77\fP of file \fBcpio\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.
