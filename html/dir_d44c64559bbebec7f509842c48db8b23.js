@@ -6,6 +6,7 @@ var dir_d44c64559bbebec7f509842c48db8b23 =
     [ "sys", "dir_317ea3797c15f4a1d9c156bc812661ca.html", "dir_317ea3797c15f4a1d9c156bc812661ca" ],
     [ "aio.h", "aio_8h.html", "aio_8h" ],
     [ "assert.h", "assert_8h.html", null ],
+    [ "complex.h", "complex_8h.html", "complex_8h" ],
     [ "errno.h", "errno_8h.html", "errno_8h" ],
     [ "fcntl.h", "fcntl_8h.html", "fcntl_8h" ],
     [ "inttypes.h", "inttypes_8h.html", "inttypes_8h" ],

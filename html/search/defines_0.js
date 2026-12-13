@@ -11,6 +11,8 @@ var searchData=
   ['_5f_5fwstatus_5fsignal_5fbits_8',['__WSTATUS_SIGNAL_BITS',['../wait_8h.html#affd21962b612827bfb2de8e398d3128f',1,'wait.h']]],
   ['_5f_5fwstatus_5fsignal_5fmask_9',['__WSTATUS_SIGNAL_MASK',['../wait_8h.html#abaa8849030b372083f4fd07ad3ebd942',1,'wait.h']]],
   ['_5f_5fwstatus_5fstop_5fmask_10',['__WSTATUS_STOP_MASK',['../wait_8h.html#a1ec60e6b424e2ead045e300e369ab410',1,'wait.h']]],
-  ['_5fnsig_11',['_NSIG',['../signal_8h.html#a275020780cb70a8b0cba8db5accc5d19',1,'signal.h']]],
-  ['_5fs_5fifmte_12',['_S_IFMTE',['../stat_8h.html#a2c5301de929ee95d2e7039e97c9213dd',1,'stat.h']]]
+  ['_5fcomplex_5fi_11',['_Complex_I',['../complex_8h.html#ad10734686e92460e24698441d4f1c7ac',1,'complex.h']]],
+  ['_5fimaginary_5fi_12',['_Imaginary_I',['../complex_8h.html#ac7b8949f6acc091911f4aa227df1973a',1,'complex.h']]],
+  ['_5fnsig_13',['_NSIG',['../signal_8h.html#a275020780cb70a8b0cba8db5accc5d19',1,'signal.h']]],
+  ['_5fs_5fifmte_14',['_S_IFMTE',['../stat_8h.html#a2c5301de929ee95d2e7039e97c9213dd',1,'stat.h']]]
 ];

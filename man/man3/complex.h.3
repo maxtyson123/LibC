@@ -1,0 +1,337 @@
+.TH "include/complex.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/complex.h \- Complex arithmetic\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBcomplex\fP   _Complex"
+.br
+.RI "Type for a complex number\&. "
+.ti -1c
+.RI "#define \fB_Complex_I\fP   1\&.0iF"
+.br
+.RI "The imaginary number i (square root of -1)\&. "
+.ti -1c
+.RI "#define \fBimaginary\fP"
+.br
+.RI "Type for a imaginary number\&. "
+.ti -1c
+.RI "#define \fB_Imaginary_I\fP   \fB_Complex_I\fP"
+.br
+.RI "The imaginary number i (square root of -1)\&. "
+.ti -1c
+.RI "#define \fBI\fP   \fB_Complex_I\fP"
+.br
+.RI "The imaginary number i (square root of -1)\&. "
+.ti -1c
+.RI "#define \fBCMPLX\fP(x,  y)"
+.br
+.RI "Make a double complex number from real x and imaginary y\&. "
+.ti -1c
+.RI "#define \fBCMPLXF\fP(x,  y)"
+.br
+.RI "Make a float complex number from real x and imaginary y\&. "
+.ti -1c
+.RI "#define \fBCMPLXL\fP(x,  y)"
+.br
+.RI "Make a long double complex number from real x and imaginary y\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "double \fBcabs\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcabsf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcabsl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBcacos\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBcacosf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBcacosh\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBcacoshf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBcacoshl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBcacosl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcarg\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcargf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcargl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBcasin\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBcasinf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBcasinh\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBcasinhf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBcasinhl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBcasinl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBcatan\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBcatanf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBcatanh\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBcatanhf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBcatanhl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBcatanl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBccos\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBccosf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBccosh\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBccoshf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBccoshl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBccosl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBcexp\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBcexpf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBcexpl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcimag\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcimagf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcimagl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBclog\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBclogf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBclogl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBconj\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBconjf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBconjl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBcpow\fP (double \fBcomplex\fP, double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBcpowf\fP (float \fBcomplex\fP, float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBcpowl\fP (long double \fBcomplex\fP, long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBcproj\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBcprojf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBcprojl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcreal\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcrealf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcreall\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBcsin\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBcsinf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBcsinh\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBcsinhf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBcsinhl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBcsinl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBcsqrt\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBcsqrtf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBcsqrtl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBctan\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBctanf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "double \fBcomplex\fP \fBctanh\fP (double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "float \fBcomplex\fP \fBctanhf\fP (float \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBctanhl\fP (long double \fBcomplex\fP)"
+.br
+.ti -1c
+.RI "long double \fBcomplex\fP \fBctanl\fP (long double \fBcomplex\fP)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Complex arithmetic\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+13 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBcomplex\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define _Complex_I   1\&.0iF"
+
+.PP
+The imaginary number i (square root of -1)\&. 
+.PP
+Definition at line \fB20\fP of file \fBcomplex\&.h\fP\&.
+.SS "#define _Imaginary_I   \fB_Complex_I\fP"
+
+.PP
+The imaginary number i (square root of -1)\&. 
+.PP
+Definition at line \fB26\fP of file \fBcomplex\&.h\fP\&.
+.SS "#define CMPLX( x,  y)"
+\fBValue:\fP
+.nf
+((double complex)((double)(x) + (double)(y) * I))
+.PP
+.fi
+
+.PP
+Make a double complex number from real x and imaginary y\&. 
+.PP
+Definition at line \fB32\fP of file \fBcomplex\&.h\fP\&.
+.SS "#define CMPLXF( x,  y)"
+\fBValue:\fP
+.nf
+((float complex)((float)(x) + (float)(y) * I))
+.PP
+.fi
+
+.PP
+Make a float complex number from real x and imaginary y\&. 
+.PP
+Definition at line \fB35\fP of file \fBcomplex\&.h\fP\&.
+.SS "#define CMPLXL( x,  y)"
+\fBValue:\fP
+.nf
+((long double complex)((long double)(x) + (long double)(y) * I))
+.PP
+.fi
+
+.PP
+Make a long double complex number from real x and imaginary y\&. 
+.PP
+Definition at line \fB38\fP of file \fBcomplex\&.h\fP\&.
+.SS "#define complex   _Complex"
+
+.PP
+Type for a complex number\&. 
+.PP
+Definition at line \fB17\fP of file \fBcomplex\&.h\fP\&.
+.SS "#define I   \fB_Complex_I\fP"
+
+.PP
+The imaginary number i (square root of -1)\&. 
+.PP
+Definition at line \fB29\fP of file \fBcomplex\&.h\fP\&.
+.SS "#define imaginary"
+
+.PP
+Type for a imaginary number\&. 
+.PP
+Definition at line \fB23\fP of file \fBcomplex\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.
