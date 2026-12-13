@@ -10,6 +10,7 @@ var dir_d44c64559bbebec7f509842c48db8b23 =
     [ "cpio.h", "cpio_8h.html", "cpio_8h" ],
     [ "ctype.h", "ctype_8h.html", null ],
     [ "devctl.h", "devctl_8h.html", null ],
+    [ "dirent.h", "dirent_8h.html", "dirent_8h" ],
     [ "errno.h", "errno_8h.html", "errno_8h" ],
     [ "fcntl.h", "fcntl_8h.html", "fcntl_8h" ],
     [ "inttypes.h", "inttypes_8h.html", "inttypes_8h" ],

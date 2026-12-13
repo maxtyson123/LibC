@@ -1,0 +1,66 @@
+.TH "posix_dent" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+posix_dent \- Posix standard directory entry\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <dirent\&.h>\fP
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "\fBino_t\fP \fBd_ino\fP"
+.br
+.RI "File serial number\&. "
+.ti -1c
+.RI "reclen_t \fBd_reclen\fP"
+.br
+.RI "Length of this entry, including trailing padding if necessary\&. See posix_getdents()\&. "
+.ti -1c
+.RI "unsigned char \fBd_type\fP"
+.br
+.RI "File type or unknown-file-type indication\&. "
+.ti -1c
+.RI "char \fBd_name\fP []"
+.br
+.RI "Filename string of this entry\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Posix standard directory entry\&. 
+.PP
+Definition at line \fB41\fP of file \fBdirent\&.h\fP\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "\fBino_t\fP posix_dent::d_ino"
+
+.PP
+File serial number\&. 
+.PP
+Definition at line \fB43\fP of file \fBdirent\&.h\fP\&.
+.SS "char posix_dent::d_name[]"
+
+.PP
+Filename string of this entry\&. 
+.PP
+Definition at line \fB46\fP of file \fBdirent\&.h\fP\&.
+.SS "reclen_t posix_dent::d_reclen"
+
+.PP
+Length of this entry, including trailing padding if necessary\&. See posix_getdents()\&. 
+.PP
+Definition at line \fB44\fP of file \fBdirent\&.h\fP\&.
+.SS "unsigned char posix_dent::d_type"
+
+.PP
+File type or unknown-file-type indication\&. 
+.PP
+Definition at line \fB45\fP of file \fBdirent\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

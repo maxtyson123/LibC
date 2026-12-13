@@ -1,0 +1,238 @@
+.TH "include/dirent.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/dirent.h \- Format of directory entries\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <sys/types\&.h>\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "struct \fBdirent\fP"
+.br
+.RI "Directory entry\&. "
+.ti -1c
+.RI "struct \fBposix_dent\fP"
+.br
+.RI "Posix standard directory entry\&. "
+.in -1c
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBDT_UNKNOWN\fP   0"
+.br
+.RI "Unknown file type\&. "
+.ti -1c
+.RI "#define \fBDT_FIFO\fP   1"
+.br
+.RI "FIFO special\&. "
+.ti -1c
+.RI "#define \fBDT_CHR\fP   2"
+.br
+.RI "Character special\&. "
+.ti -1c
+.RI "#define \fBDT_DIR\fP   3"
+.br
+.RI "Directory\&. "
+.ti -1c
+.RI "#define \fBDT_BLK\fP   4"
+.br
+.RI "Block special\&. "
+.ti -1c
+.RI "#define \fBDT_REG\fP   5"
+.br
+.RI "Regular\&. "
+.ti -1c
+.RI "#define \fBDT_LNK\fP   6"
+.br
+.RI "Symbolic link\&. "
+.ti -1c
+.RI "#define \fBDT_SOCK\fP   7"
+.br
+.RI "Socket\&. "
+.ti -1c
+.RI "#define \fBDT_MQ\fP   8"
+.br
+.RI "Message queue\&. "
+.ti -1c
+.RI "#define \fBDT_SEM\fP   9"
+.br
+.RI "Semaphore\&. "
+.ti -1c
+.RI "#define \fBDT_SHM\fP   10"
+.br
+.RI "Shared memory object\&. "
+.ti -1c
+.RI "#define \fBDT_TMO\fP   11"
+.br
+.RI "Typed memory object\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef typedefCPP_START struct \fBDIR\fP \fBDIR\fP"
+.br
+.RI "Directory stream type representing an open directory\&. "
+.ti -1c
+.RI "typedef struct \fBdirent\fP \fBdirent_t\fP"
+.br
+.RI "Alais for the dirent struct\&. "
+.ti -1c
+.RI "typedef struct \fBposix_dent\fP \fBposix_dent_t\fP"
+.br
+.RI "Alais for the \fBposix_dent\fP struct\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBalphasort\fP (const struct \fBdirent\fP **, const struct \fBdirent\fP **)"
+.br
+.ti -1c
+.RI "int \fBclosedir\fP (\fBDIR\fP *)"
+.br
+.ti -1c
+.RI "int \fBdirfd\fP (\fBDIR\fP *)"
+.br
+.ti -1c
+.RI "\fBDIR\fP * \fBfdopendir\fP (int)"
+.br
+.ti -1c
+.RI "\fBDIR\fP * \fBopendir\fP (const char *)"
+.br
+.ti -1c
+.RI "ssize_t \fBposix_getdents\fP (int, void *, \fBsize_t\fP, int)"
+.br
+.ti -1c
+.RI "struct \fBdirent\fP * \fBreaddir\fP (\fBDIR\fP *)"
+.br
+.ti -1c
+.RI "int \fBreaddir_r\fP (\fBDIR\fP *restrict, struct \fBdirent\fP *restrict, struct \fBdirent\fP **restrict)"
+.br
+.ti -1c
+.RI "void \fBrewinddir\fP (\fBDIR\fP *)"
+.br
+.ti -1c
+.RI "int \fBscandir\fP (const char *, struct \fBdirent\fP ***, int(*)(const struct \fBdirent\fP *), int(*)(const struct \fBdirent\fP **, const struct \fBdirent\fP **))"
+.br
+.ti -1c
+.RI "void \fBseekdir\fP (\fBDIR\fP *, long)"
+.br
+.ti -1c
+.RI "long \fBtelldir\fP (\fBDIR\fP *)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Format of directory entries\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+13 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBdirent\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define DT_BLK   4"
+
+.PP
+Block special\&. 
+.PP
+Definition at line \fB55\fP of file \fBdirent\&.h\fP\&.
+.SS "#define DT_CHR   2"
+
+.PP
+Character special\&. 
+.PP
+Definition at line \fB53\fP of file \fBdirent\&.h\fP\&.
+.SS "#define DT_DIR   3"
+
+.PP
+Directory\&. 
+.PP
+Definition at line \fB54\fP of file \fBdirent\&.h\fP\&.
+.SS "#define DT_FIFO   1"
+
+.PP
+FIFO special\&. 
+.PP
+Definition at line \fB52\fP of file \fBdirent\&.h\fP\&.
+.SS "#define DT_LNK   6"
+
+.PP
+Symbolic link\&. 
+.PP
+Definition at line \fB57\fP of file \fBdirent\&.h\fP\&.
+.SS "#define DT_MQ   8"
+
+.PP
+Message queue\&. 
+.PP
+Definition at line \fB59\fP of file \fBdirent\&.h\fP\&.
+.SS "#define DT_REG   5"
+
+.PP
+Regular\&. 
+.PP
+Definition at line \fB56\fP of file \fBdirent\&.h\fP\&.
+.SS "#define DT_SEM   9"
+
+.PP
+Semaphore\&. 
+.PP
+Definition at line \fB60\fP of file \fBdirent\&.h\fP\&.
+.SS "#define DT_SHM   10"
+
+.PP
+Shared memory object\&. 
+.PP
+Definition at line \fB61\fP of file \fBdirent\&.h\fP\&.
+.SS "#define DT_SOCK   7"
+
+.PP
+Socket\&. 
+.PP
+Definition at line \fB58\fP of file \fBdirent\&.h\fP\&.
+.SS "#define DT_TMO   11"
+
+.PP
+Typed memory object\&. 
+.PP
+Definition at line \fB62\fP of file \fBdirent\&.h\fP\&.
+.SS "#define DT_UNKNOWN   0"
+
+.PP
+Unknown file type\&. 
+.PP
+Definition at line \fB51\fP of file \fBdirent\&.h\fP\&.
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef typedefCPP_START struct \fBDIR\fP \fBDIR\fP"
+
+.PP
+Directory stream type representing an open directory\&. 
+.PP
+Definition at line \fB18\fP of file \fBdirent\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

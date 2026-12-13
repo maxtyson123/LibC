@@ -1,7 +1,27 @@
 var searchData=
 [
-  ['decimal_5fpoint_0',['decimal_point',['../structlconv.html#a445e27fc7f797c8cca97b381f062fb60',1,'lconv']]],
-  ['dev_5ft_1',['dev_t',['../types_8h.html#a25ab4acd63db23ce8ebc580b48d6c32f',1,'types.h']]],
-  ['devctl_2eh_2',['devctl.h',['../devctl_8h.html',1,'']]],
-  ['div_5ft_3',['div_t',['../stdlib_8h.html#a94bdde27d392f7e87465ce6e88a00d8e',1,'stdlib.h']]]
+  ['d_5fino_0',['d_ino',['../structdirent.html#aaea0878aa0629630d94e180f5dbc22c5',1,'dirent::d_ino'],['../structposix__dent.html#a285a7aef7d11247d22589db2c111523f',1,'posix_dent::d_ino']]],
+  ['d_5fname_1',['d_name',['../structdirent.html#a39a9af609c1808f0bdf90155bd3f55ed',1,'dirent::d_name'],['../structposix__dent.html#ab2432356c2b7005502e5d202540ad7ea',1,'posix_dent::d_name']]],
+  ['d_5freclen_2',['d_reclen',['../structposix__dent.html#a00ad37521ce7f88b07f43695fa6b3c88',1,'posix_dent']]],
+  ['d_5ftype_3',['d_type',['../structposix__dent.html#a2c7af142a5ad58ddcd8f79b2ba9083a9',1,'posix_dent']]],
+  ['decimal_5fpoint_4',['decimal_point',['../structlconv.html#a445e27fc7f797c8cca97b381f062fb60',1,'lconv']]],
+  ['dev_5ft_5',['dev_t',['../types_8h.html#a25ab4acd63db23ce8ebc580b48d6c32f',1,'types.h']]],
+  ['devctl_2eh_6',['devctl.h',['../devctl_8h.html',1,'']]],
+  ['dir_7',['DIR',['../dirent_8h.html#aa0956a6d11220dce12a69ed5ca4d7b0e',1,'dirent.h']]],
+  ['dirent_8',['dirent',['../structdirent.html',1,'']]],
+  ['dirent_2eh_9',['dirent.h',['../dirent_8h.html',1,'']]],
+  ['dirent_5ft_10',['dirent_t',['../dirent_8h.html#a6673e8f64ca9ebd7e26e6289dca06e87',1,'dirent.h']]],
+  ['div_5ft_11',['div_t',['../stdlib_8h.html#a94bdde27d392f7e87465ce6e88a00d8e',1,'stdlib.h']]],
+  ['dt_5fblk_12',['DT_BLK',['../dirent_8h.html#a212cebbaad682bc6c3bf798c8749abc5',1,'dirent.h']]],
+  ['dt_5fchr_13',['DT_CHR',['../dirent_8h.html#a7d0095c3caf2c334bf222608d02576d7',1,'dirent.h']]],
+  ['dt_5fdir_14',['DT_DIR',['../dirent_8h.html#a1dcee67486bc4238096ecb61e2d9ffd1',1,'dirent.h']]],
+  ['dt_5ffifo_15',['DT_FIFO',['../dirent_8h.html#a6fabe696c35bf34daa67931b4c245c7d',1,'dirent.h']]],
+  ['dt_5flnk_16',['DT_LNK',['../dirent_8h.html#aa70b5cb1d9c30b1830cb6a5e835231c6',1,'dirent.h']]],
+  ['dt_5fmq_17',['DT_MQ',['../dirent_8h.html#add7c46f45d928407056e203ba79db499',1,'dirent.h']]],
+  ['dt_5freg_18',['DT_REG',['../dirent_8h.html#a9973595cf6775b1b29d7274ab4c0d623',1,'dirent.h']]],
+  ['dt_5fsem_19',['DT_SEM',['../dirent_8h.html#ac504ce92e172df4682af87e997fd6116',1,'dirent.h']]],
+  ['dt_5fshm_20',['DT_SHM',['../dirent_8h.html#add94cedef91dda210aaca104f05452e4',1,'dirent.h']]],
+  ['dt_5fsock_21',['DT_SOCK',['../dirent_8h.html#aaa6ed2fc54836a2c7d9b698923705f5e',1,'dirent.h']]],
+  ['dt_5ftmo_22',['DT_TMO',['../dirent_8h.html#a0005333f7e68145ecd2446ff3bed815d',1,'dirent.h']]],
+  ['dt_5funknown_23',['DT_UNKNOWN',['../dirent_8h.html#a293ce58a2d39f35c52f7f4516a857057',1,'dirent.h']]]
 ];
