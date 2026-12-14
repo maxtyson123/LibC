@@ -1,0 +1,213 @@
+.TH "include/fenv.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/fenv.h \- Floating-point environment\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBFE_INVALID\fP   (1 << 0)"
+.br
+.RI "Invalid operation exception flag\&. "
+.ti -1c
+.RI "#define \fBFE_DIVBYZERO\fP   (1 << 1)"
+.br
+.RI "Division by zero exception flag\&. "
+.ti -1c
+.RI "#define \fBFE_OVERFLOW\fP   (1 << 2)"
+.br
+.RI "Overflow exception flag\&. "
+.ti -1c
+.RI "#define \fBFE_UNDERFLOW\fP   (1 << 3)"
+.br
+.RI "Underflow exception flag\&. "
+.ti -1c
+.RI "#define \fBFE_INEXACT\fP   (1 << 4)"
+.br
+.RI "Inexact result exception flag\&. "
+.ti -1c
+.RI "#define \fBFE_ALL_EXCEPT\fP   (\fBFE_INVALID\fP | \fBFE_DIVBYZERO\fP | \fBFE_OVERFLOW\fP | \fBFE_UNDERFLOW\fP | \fBFE_INEXACT\fP)"
+.br
+.RI "Bitwise-inclusive OR of all supported floating-point exception macros\&. "
+.ti -1c
+.RI "#define \fBFE_TONEAREST\fP   (1 << 5)"
+.br
+.RI "Round toward nearest representable value\&. "
+.ti -1c
+.RI "#define \fBFE_DOWNWARD\fP   (1 << 6)"
+.br
+.RI "Round toward negative infinity\&. "
+.ti -1c
+.RI "#define \fBFE_UPWARD\fP   (1 << 7)"
+.br
+.RI "Round toward positive infinity\&. "
+.ti -1c
+.RI "#define \fBFE_TOWARDZERO\fP   (1 << 8))"
+.br
+.RI "Round toward zero\&. "
+.ti -1c
+.RI "#define \fBFE_DFL_ENV\fP   ((const \fBfenv_t\fP *)0)"
+.br
+.RI "Default floating-point environment pointer\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef typedefCPP_START struct __fenv_t \fBfenv_t\fP"
+.br
+.RI "Represents the entire floating-point environment (incomplete placeholder)\&. "
+.ti -1c
+.RI "typedef struct __fexcept_t \fBfexcept_t\fP"
+.br
+.RI "Represents the floating-point status flags collectively (incomplete placeholder)\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBfeclearexcept\fP (int)"
+.br
+.ti -1c
+.RI "int \fBfegetenv\fP (\fBfenv_t\fP *)"
+.br
+.ti -1c
+.RI "int \fBfegetexceptflag\fP (\fBfexcept_t\fP *, int)"
+.br
+.ti -1c
+.RI "int \fBfegetround\fP (void)"
+.br
+.ti -1c
+.RI "int \fBfeholdexcept\fP (\fBfenv_t\fP *)"
+.br
+.ti -1c
+.RI "int \fBferaiseexcept\fP (int)"
+.br
+.ti -1c
+.RI "int \fBfesetenv\fP (const \fBfenv_t\fP *)"
+.br
+.ti -1c
+.RI "int \fBfesetexceptflag\fP (const \fBfexcept_t\fP *, int)"
+.br
+.ti -1c
+.RI "int \fBfesetround\fP (int)"
+.br
+.ti -1c
+.RI "int \fBfetestexcept\fP (int)"
+.br
+.ti -1c
+.RI "int \fBfeupdateenv\fP (const \fBfenv_t\fP *)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Floating-point environment\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+14 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBfenv\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define FE_ALL_EXCEPT   (\fBFE_INVALID\fP | \fBFE_DIVBYZERO\fP | \fBFE_OVERFLOW\fP | \fBFE_UNDERFLOW\fP | \fBFE_INEXACT\fP)"
+
+.PP
+Bitwise-inclusive OR of all supported floating-point exception macros\&. 
+.PP
+Definition at line \fB30\fP of file \fBfenv\&.h\fP\&.
+.SS "#define FE_DFL_ENV   ((const \fBfenv_t\fP *)0)"
+
+.PP
+Default floating-point environment pointer\&. 
+.PP
+Definition at line \fB39\fP of file \fBfenv\&.h\fP\&.
+.SS "#define FE_DIVBYZERO   (1 << 1)"
+
+.PP
+Division by zero exception flag\&. 
+.PP
+Definition at line \fB24\fP of file \fBfenv\&.h\fP\&.
+.SS "#define FE_DOWNWARD   (1 << 6)"
+
+.PP
+Round toward negative infinity\&. 
+.PP
+Definition at line \fB34\fP of file \fBfenv\&.h\fP\&.
+.SS "#define FE_INEXACT   (1 << 4)"
+
+.PP
+Inexact result exception flag\&. 
+.PP
+Definition at line \fB27\fP of file \fBfenv\&.h\fP\&.
+.SS "#define FE_INVALID   (1 << 0)"
+
+.PP
+Invalid operation exception flag\&. 
+.PP
+Definition at line \fB23\fP of file \fBfenv\&.h\fP\&.
+.SS "#define FE_OVERFLOW   (1 << 2)"
+
+.PP
+Overflow exception flag\&. 
+.PP
+Definition at line \fB25\fP of file \fBfenv\&.h\fP\&.
+.SS "#define FE_TONEAREST   (1 << 5)"
+
+.PP
+Round toward nearest representable value\&. 
+.PP
+Definition at line \fB33\fP of file \fBfenv\&.h\fP\&.
+.SS "#define FE_TOWARDZERO   (1 << 8))"
+
+.PP
+Round toward zero\&. 
+.PP
+Definition at line \fB36\fP of file \fBfenv\&.h\fP\&.
+.SS "#define FE_UNDERFLOW   (1 << 3)"
+
+.PP
+Underflow exception flag\&. 
+.PP
+Definition at line \fB26\fP of file \fBfenv\&.h\fP\&.
+.SS "#define FE_UPWARD   (1 << 7)"
+
+.PP
+Round toward positive infinity\&. 
+.PP
+Definition at line \fB35\fP of file \fBfenv\&.h\fP\&.
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef typedefCPP_START struct __fenv_t \fBfenv_t\fP"
+
+.PP
+Represents the entire floating-point environment (incomplete placeholder)\&. 
+.PP
+Definition at line \fB17\fP of file \fBfenv\&.h\fP\&.
+.SS "typedef struct __fexcept_t \fBfexcept_t\fP"
+
+.PP
+Represents the floating-point status flags collectively (incomplete placeholder)\&. 
+.PP
+Definition at line \fB20\fP of file \fBfenv\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.
