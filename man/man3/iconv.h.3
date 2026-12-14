@@ -1,0 +1,65 @@
+.TH "include/iconv.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/iconv.h \- Codeset conversion facility\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <sys/types\&.h>\fP
+.br
+
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef typedefCPP_START struct __iconv_t * \fBiconv_t\fP"
+.br
+.RI "Identifies the conversion from one codeset to another\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBsize_t\fP \fBiconv\fP (\fBiconv_t\fP, char **restrict, \fBsize_t\fP *restrict, char **restrict, \fBsize_t\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBiconv_close\fP (\fBiconv_t\fP)"
+.br
+.ti -1c
+.RI "\fBiconv_t\fP \fBiconv_open\fP (const char *, const char *)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Codeset conversion facility\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+14 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBiconv\&.h\fP\&.
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef typedefCPP_START struct __iconv_t* \fBiconv_t\fP"
+
+.PP
+Identifies the conversion from one codeset to another\&. 
+.PP
+Definition at line \fB17\fP of file \fBiconv\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.
