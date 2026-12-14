@@ -1,0 +1,185 @@
+.TH "include/ftw.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/ftw.h \- File tree traversal\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <sys/stat\&.h>\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "struct \fBFileTreeWalk\fP"
+.br
+.RI "Information passed to an nftw() callback about the current file tree entry\&. "
+.in -1c
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBFTW_F\fP   1"
+.br
+.RI "Non-directory file\&. "
+.ti -1c
+.RI "#define \fBFTW_D\fP   2"
+.br
+.RI "Directory\&. "
+.ti -1c
+.RI "#define \fBFTW_DNR\fP   3"
+.br
+.RI "Directory without read permission\&. "
+.ti -1c
+.RI "#define \fBFTW_DP\fP   4"
+.br
+.RI "Directory with subdirectories visited\&. "
+.ti -1c
+.RI "#define \fBFTW_NS\fP   5"
+.br
+.RI "Unknown type; stat() failed\&. "
+.ti -1c
+.RI "#define \fBFTW_SL\fP   6"
+.br
+.RI "Symbolic link\&. "
+.ti -1c
+.RI "#define \fBFTW_SLN\fP   7"
+.br
+.RI "Symbolic link that names a nonexistent file\&. "
+.ti -1c
+.RI "#define \fBFTW_PHYS\fP   (1 << 1)"
+.br
+.RI "Physical walk, does not follow symbolic links\&. Otherwise, nftw() follows links but does not walk down any path that crosses itself\&. "
+.ti -1c
+.RI "#define \fBFTW_MOUNT\fP   (1 << 2)"
+.br
+.RI "The walk only reports files that have the same device ID as the starting directory and does not descend below directories that have a different device ID than the starting directory\&. "
+.ti -1c
+.RI "#define \fBFTW_XDEV\fP   (1 << 3)"
+.br
+.RI "The walk does not descend below directories that have a different device ID than the starting directory\&. "
+.ti -1c
+.RI "#define \fBFTW_DEPTH\fP   (1 << 4)"
+.br
+.RI "All subdirectories are visited before the directory itself\&. "
+.ti -1c
+.RI "#define \fBFTW_CHDIR\fP   (1 << 5)"
+.br
+.RI "The walk changes to each directory before reading it\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef struct \fBFileTreeWalk\fP \fBFTW\fP"
+.br
+.RI "Alais for the \fBFileTreeWalk\fP struct\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBnftw\fP (const char *, int(*)(const char *, const struct \fBstat\fP *, int, struct \fBFTW\fP *), int, int)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+File tree traversal\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+14 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBftw\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define FTW_CHDIR   (1 << 5)"
+
+.PP
+The walk changes to each directory before reading it\&. 
+.PP
+Definition at line \fB43\fP of file \fBftw\&.h\fP\&.
+.SS "#define FTW_D   2"
+
+.PP
+Directory\&. 
+.PP
+Definition at line \fB32\fP of file \fBftw\&.h\fP\&.
+.SS "#define FTW_DEPTH   (1 << 4)"
+
+.PP
+All subdirectories are visited before the directory itself\&. 
+.PP
+Definition at line \fB42\fP of file \fBftw\&.h\fP\&.
+.SS "#define FTW_DNR   3"
+
+.PP
+Directory without read permission\&. 
+.PP
+Definition at line \fB33\fP of file \fBftw\&.h\fP\&.
+.SS "#define FTW_DP   4"
+
+.PP
+Directory with subdirectories visited\&. 
+.PP
+Definition at line \fB34\fP of file \fBftw\&.h\fP\&.
+.SS "#define FTW_F   1"
+
+.PP
+Non-directory file\&. 
+.PP
+Definition at line \fB31\fP of file \fBftw\&.h\fP\&.
+.SS "#define FTW_MOUNT   (1 << 2)"
+
+.PP
+The walk only reports files that have the same device ID as the starting directory and does not descend below directories that have a different device ID than the starting directory\&. 
+.PP
+Definition at line \fB40\fP of file \fBftw\&.h\fP\&.
+.SS "#define FTW_NS   5"
+
+.PP
+Unknown type; stat() failed\&. 
+.PP
+Definition at line \fB35\fP of file \fBftw\&.h\fP\&.
+.SS "#define FTW_PHYS   (1 << 1)"
+
+.PP
+Physical walk, does not follow symbolic links\&. Otherwise, nftw() follows links but does not walk down any path that crosses itself\&. 
+.PP
+Definition at line \fB39\fP of file \fBftw\&.h\fP\&.
+.SS "#define FTW_SL   6"
+
+.PP
+Symbolic link\&. 
+.PP
+Definition at line \fB36\fP of file \fBftw\&.h\fP\&.
+.SS "#define FTW_SLN   7"
+
+.PP
+Symbolic link that names a nonexistent file\&. 
+.PP
+Definition at line \fB37\fP of file \fBftw\&.h\fP\&.
+.SS "#define FTW_XDEV   (1 << 3)"
+
+.PP
+The walk does not descend below directories that have a different device ID than the starting directory\&. 
+.PP
+Definition at line \fB41\fP of file \fBftw\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

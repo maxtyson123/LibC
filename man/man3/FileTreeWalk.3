@@ -1,0 +1,46 @@
+.TH "FileTreeWalk" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+FileTreeWalk \- Information passed to an nftw() callback about the current file tree entry\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <ftw\&.h>\fP
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "int \fBbase\fP"
+.br
+.RI "Offset of the base filename in the pathname passed to the callback function\&. "
+.ti -1c
+.RI "int \fBlevel\fP"
+.br
+.RI "Depth of the current object relative to the starting path (0 for the starting path)\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Information passed to an nftw() callback about the current file tree entry\&. 
+.PP
+Definition at line \fB24\fP of file \fBftw\&.h\fP\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "int FileTreeWalk::base"
+
+.PP
+Offset of the base filename in the pathname passed to the callback function\&. 
+.PP
+Definition at line \fB26\fP of file \fBftw\&.h\fP\&.
+.SS "int FileTreeWalk::level"
+
+.PP
+Depth of the current object relative to the starting path (0 for the starting path)\&. 
+.PP
+Definition at line \fB27\fP of file \fBftw\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.
