@@ -1,0 +1,844 @@
+.TH "include/langinfo.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/langinfo.h \- Language information constants\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <locale\&.h>\fP
+.br
+\fR#include <nl_types\&.h>\fP
+.br
+\fR#include <libc_common\&.h>\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBCODESET\fP   1"
+.br
+.RI "Codeset name\&. "
+.ti -1c
+.RI "#define \fBD_T_FMT\fP   2"
+.br
+.RI "String for formatting date and time\&. "
+.ti -1c
+.RI "#define \fBD_FMT\fP   3"
+.br
+.RI "Date format string\&. "
+.ti -1c
+.RI "#define \fBT_FMT\fP   4"
+.br
+.RI "Time format string\&. "
+.ti -1c
+.RI "#define \fBT_FMT_AMPM\fP   5"
+.br
+.RI "Time format string using 12-hour clock format, if supported in the locale; if the 12-hour format is not supported, this shall be either an empty string or a string specifying a 24-hour clock format\&. "
+.ti -1c
+.RI "#define \fBAM_STR\fP   6"
+.br
+.RI "Ante-meridiem affix; if AM_STR and PM_STR are both empty strings, the 12-hour format is not supported in the locale\&. "
+.ti -1c
+.RI "#define \fBPM_STR\fP   7"
+.br
+.RI "Post-meridiem affix; if AM_STR and PM_STR are both empty strings, the 12-hour format is not supported in the locale\&. "
+.ti -1c
+.RI "#define \fBDAY_1\fP   8"
+.br
+.RI "Name of the first day of the week (for example, Sunday)\&. "
+.ti -1c
+.RI "#define \fBDAY_2\fP   9"
+.br
+.RI "Name of the second day of the week (for example, Monday)\&. "
+.ti -1c
+.RI "#define \fBDAY_3\fP   10"
+.br
+.RI "Name of the third day of the week (for example, Tuesday)\&. "
+.ti -1c
+.RI "#define \fBDAY_4\fP   11"
+.br
+.RI "Name of the fourth day of the week (for example, Wednesday)\&. "
+.ti -1c
+.RI "#define \fBDAY_5\fP   12"
+.br
+.RI "Name of the fifth day of the week (for example, Thursday)\&. "
+.ti -1c
+.RI "#define \fBDAY_6\fP   13"
+.br
+.RI "Name of the sixth day of the week (for example, Friday)\&. "
+.ti -1c
+.RI "#define \fBDAY_7\fP   14"
+.br
+.RI "Name of the seventh day of the week (for example, Saturday)\&. "
+.ti -1c
+.RI "#define \fBABDAY_1\fP   15"
+.br
+.RI "Abbreviated name of the first day of the week\&. "
+.ti -1c
+.RI "#define \fBABDAY_2\fP   16"
+.br
+.RI "Abbreviated name of the second day of the week\&. "
+.ti -1c
+.RI "#define \fBABDAY_3\fP   17"
+.br
+.RI "Abbreviated name of the third day of the week\&. "
+.ti -1c
+.RI "#define \fBABDAY_4\fP   18"
+.br
+.RI "Abbreviated name of the fourth day of the week\&. "
+.ti -1c
+.RI "#define \fBABDAY_5\fP   19"
+.br
+.RI "Abbreviated name of the fifth day of the week\&. "
+.ti -1c
+.RI "#define \fBABDAY_6\fP   20"
+.br
+.RI "Abbreviated name of the sixth day of the week\&. "
+.ti -1c
+.RI "#define \fBABDAY_7\fP   21"
+.br
+.RI "Abbreviated name of the seventh day of the week\&. "
+.ti -1c
+.RI "#define \fBMON_1\fP   22"
+.br
+.RI "Name of the first month of the year\&. "
+.ti -1c
+.RI "#define \fBMON_2\fP   23"
+.br
+.RI "Name of the second month\&. "
+.ti -1c
+.RI "#define \fBMON_3\fP   24"
+.br
+.RI "Name of the third month\&. "
+.ti -1c
+.RI "#define \fBMON_4\fP   25"
+.br
+.RI "Name of the fourth month\&. "
+.ti -1c
+.RI "#define \fBMON_5\fP   26"
+.br
+.RI "Name of the fifth month\&. "
+.ti -1c
+.RI "#define \fBMON_6\fP   27"
+.br
+.RI "Name of the sixth month\&. "
+.ti -1c
+.RI "#define \fBMON_7\fP   28"
+.br
+.RI "Name of the seventh month\&. "
+.ti -1c
+.RI "#define \fBMON_8\fP   29"
+.br
+.RI "Name of the eighth month\&. "
+.ti -1c
+.RI "#define \fBMON_9\fP   30"
+.br
+.RI "Name of the ninth month\&. "
+.ti -1c
+.RI "#define \fBMON_10\fP   31"
+.br
+.RI "Name of the tenth month\&. "
+.ti -1c
+.RI "#define \fBMON_11\fP   32"
+.br
+.RI "Name of the eleventh month\&. "
+.ti -1c
+.RI "#define \fBMON_12\fP   33"
+.br
+.RI "Name of the twelfth month\&. "
+.ti -1c
+.RI "#define \fBALTMON_1\fP   34"
+.br
+.RI "Name of the alternative appropriate first month of the year\&. "
+.ti -1c
+.RI "#define \fBALTMON_2\fP   35"
+.br
+.RI "Name of the alternative appropriate second month\&. "
+.ti -1c
+.RI "#define \fBALTMON_3\fP   36"
+.br
+.RI "Name of the alternative appropriate third month\&. "
+.ti -1c
+.RI "#define \fBALTMON_4\fP   37"
+.br
+.RI "Name of the alternative appropriate fourth month\&. "
+.ti -1c
+.RI "#define \fBALTMON_5\fP   38"
+.br
+.RI "Name of the alternative appropriate fifth month\&. "
+.ti -1c
+.RI "#define \fBALTMON_6\fP   39"
+.br
+.RI "Name of the alternative appropriate sixth month\&. "
+.ti -1c
+.RI "#define \fBALTMON_7\fP   40"
+.br
+.RI "Name of the alternative appropriate seventh month\&. "
+.ti -1c
+.RI "#define \fBALTMON_8\fP   41"
+.br
+.RI "Name of the alternative appropriate eighth month\&. "
+.ti -1c
+.RI "#define \fBALTMON_9\fP   42"
+.br
+.RI "Name of the alternative appropriate ninth month\&. "
+.ti -1c
+.RI "#define \fBALTMON_10\fP   43"
+.br
+.RI "Name of the alternative appropriate tenth month\&. "
+.ti -1c
+.RI "#define \fBALTMON_11\fP   44"
+.br
+.RI "Name of the alternative appropriate eleventh month\&. "
+.ti -1c
+.RI "#define \fBALTMON_12\fP   45"
+.br
+.RI "Name of the alternative appropriate twelfth month\&. "
+.ti -1c
+.RI "#define \fBABMON_1\fP   46"
+.br
+.RI "Abbreviated name of the first month\&. "
+.ti -1c
+.RI "#define \fBABMON_2\fP   47"
+.br
+.RI "Abbreviated name of the second month\&. "
+.ti -1c
+.RI "#define \fBABMON_3\fP   48"
+.br
+.RI "Abbreviated name of the third month\&. "
+.ti -1c
+.RI "#define \fBABMON_4\fP   49"
+.br
+.RI "Abbreviated name of the fourth month\&. "
+.ti -1c
+.RI "#define \fBABMON_5\fP   50"
+.br
+.RI "Abbreviated name of the fifth month\&. "
+.ti -1c
+.RI "#define \fBABMON_6\fP   51"
+.br
+.RI "Abbreviated name of the sixth month\&. "
+.ti -1c
+.RI "#define \fBABMON_7\fP   52"
+.br
+.RI "Abbreviated name of the seventh month\&. "
+.ti -1c
+.RI "#define \fBABMON_8\fP   53"
+.br
+.RI "Abbreviated name of the eighth month\&. "
+.ti -1c
+.RI "#define \fBABMON_9\fP   54"
+.br
+.RI "Abbreviated name of the ninth month\&. "
+.ti -1c
+.RI "#define \fBABMON_10\fP   55"
+.br
+.RI "Abbreviated name of the tenth month\&. "
+.ti -1c
+.RI "#define \fBABMON_11\fP   56"
+.br
+.RI "Abbreviated name of the eleventh month\&. "
+.ti -1c
+.RI "#define \fBABMON_12\fP   57"
+.br
+.RI "Abbreviated name of the twelfth month\&. "
+.ti -1c
+.RI "#define \fBABALTMON_1\fP   58"
+.br
+.RI "Abbreviated alternative name of the first month of the year\&. "
+.ti -1c
+.RI "#define \fBABALTMON_2\fP   59"
+.br
+.RI "Abbreviated alternative name of the second month\&. "
+.ti -1c
+.RI "#define \fBABALTMON_3\fP   60"
+.br
+.RI "Abbreviated alternative name of the third month\&. "
+.ti -1c
+.RI "#define \fBABALTMON_4\fP   61"
+.br
+.RI "Abbreviated alternative name of the fourth month\&. "
+.ti -1c
+.RI "#define \fBABALTMON_5\fP   62"
+.br
+.RI "Abbreviated alternative name of the fifth month\&. "
+.ti -1c
+.RI "#define \fBABALTMON_6\fP   63"
+.br
+.RI "Abbreviated alternative name of the sixth month\&. "
+.ti -1c
+.RI "#define \fBABALTMON_7\fP   64"
+.br
+.RI "Abbreviated alternative name of the seventh month\&. "
+.ti -1c
+.RI "#define \fBABALTMON_8\fP   65"
+.br
+.RI "Abbreviated alternative name of the eighth month\&. "
+.ti -1c
+.RI "#define \fBABALTMON_9\fP   66"
+.br
+.RI "Abbreviated alternative name of the ninth month\&. "
+.ti -1c
+.RI "#define \fBABALTMON_10\fP   67"
+.br
+.RI "Abbreviated alternative name of the tenth month\&. "
+.ti -1c
+.RI "#define \fBABALTMON_11\fP   68"
+.br
+.RI "Abbreviated alternative name of the eleventh month\&. "
+.ti -1c
+.RI "#define \fBABALTMON_12\fP   69"
+.br
+.RI "Abbreviated alternative name of the twelfth month\&. "
+.ti -1c
+.RI "#define \fBERA\fP   70"
+.br
+.RI "Era description segments\&. "
+.ti -1c
+.RI "#define \fBERA_D_FMT\fP   71"
+.br
+.RI "Era date format string\&. "
+.ti -1c
+.RI "#define \fBERA_D_T_FMT\fP   72"
+.br
+.RI "Era date and time format string\&. "
+.ti -1c
+.RI "#define \fBERA_T_FMT\fP   73"
+.br
+.RI "Era time format string\&. "
+.ti -1c
+.RI "#define \fBALT_DIGITS\fP   74"
+.br
+.RI "Alternative symbols for digits\&. "
+.ti -1c
+.RI "#define \fBRADIXCHAR\fP   75"
+.br
+.RI "Radix character\&. "
+.ti -1c
+.RI "#define \fBTHOUSEP\fP   76"
+.br
+.RI "Separator for thousands\&. "
+.ti -1c
+.RI "#define \fBYESEXPR\fP   77"
+.br
+.RI "Affirmative response expression\&. "
+.ti -1c
+.RI "#define \fBNOEXPR\fP   78"
+.br
+.RI "Negative response expression\&. "
+.ti -1c
+.RI "#define \fBCRNCYSTR\fP   79"
+.br
+.RI "Local currency symbol, preceded by '-' if the symbol should appear before the value, '+' if the symbol should appear after the value, or '\&.' if the symbol should replace the radix character\&. If the local currency symbol is the empty string, implementations may return the empty string ("")\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "char * \fBnl_langinfo\fP (\fBnl_item\fP)"
+.br
+.ti -1c
+.RI "char * \fBnl_langinfo_l\fP (\fBnl_item\fP, \fBlocale_t\fP)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Language information constants\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+14 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBlanginfo\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define ABALTMON_1   58"
+
+.PP
+Abbreviated alternative name of the first month of the year\&. 
+.PP
+Definition at line \fB77\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABALTMON_10   67"
+
+.PP
+Abbreviated alternative name of the tenth month\&. 
+.PP
+Definition at line \fB86\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABALTMON_11   68"
+
+.PP
+Abbreviated alternative name of the eleventh month\&. 
+.PP
+Definition at line \fB87\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABALTMON_12   69"
+
+.PP
+Abbreviated alternative name of the twelfth month\&. 
+.PP
+Definition at line \fB88\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABALTMON_2   59"
+
+.PP
+Abbreviated alternative name of the second month\&. 
+.PP
+Definition at line \fB78\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABALTMON_3   60"
+
+.PP
+Abbreviated alternative name of the third month\&. 
+.PP
+Definition at line \fB79\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABALTMON_4   61"
+
+.PP
+Abbreviated alternative name of the fourth month\&. 
+.PP
+Definition at line \fB80\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABALTMON_5   62"
+
+.PP
+Abbreviated alternative name of the fifth month\&. 
+.PP
+Definition at line \fB81\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABALTMON_6   63"
+
+.PP
+Abbreviated alternative name of the sixth month\&. 
+.PP
+Definition at line \fB82\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABALTMON_7   64"
+
+.PP
+Abbreviated alternative name of the seventh month\&. 
+.PP
+Definition at line \fB83\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABALTMON_8   65"
+
+.PP
+Abbreviated alternative name of the eighth month\&. 
+.PP
+Definition at line \fB84\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABALTMON_9   66"
+
+.PP
+Abbreviated alternative name of the ninth month\&. 
+.PP
+Definition at line \fB85\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABDAY_1   15"
+
+.PP
+Abbreviated name of the first day of the week\&. 
+.PP
+Definition at line \fB34\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABDAY_2   16"
+
+.PP
+Abbreviated name of the second day of the week\&. 
+.PP
+Definition at line \fB35\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABDAY_3   17"
+
+.PP
+Abbreviated name of the third day of the week\&. 
+.PP
+Definition at line \fB36\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABDAY_4   18"
+
+.PP
+Abbreviated name of the fourth day of the week\&. 
+.PP
+Definition at line \fB37\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABDAY_5   19"
+
+.PP
+Abbreviated name of the fifth day of the week\&. 
+.PP
+Definition at line \fB38\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABDAY_6   20"
+
+.PP
+Abbreviated name of the sixth day of the week\&. 
+.PP
+Definition at line \fB39\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABDAY_7   21"
+
+.PP
+Abbreviated name of the seventh day of the week\&. 
+.PP
+Definition at line \fB40\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABMON_1   46"
+
+.PP
+Abbreviated name of the first month\&. 
+.PP
+Definition at line \fB65\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABMON_10   55"
+
+.PP
+Abbreviated name of the tenth month\&. 
+.PP
+Definition at line \fB74\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABMON_11   56"
+
+.PP
+Abbreviated name of the eleventh month\&. 
+.PP
+Definition at line \fB75\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABMON_12   57"
+
+.PP
+Abbreviated name of the twelfth month\&. 
+.PP
+Definition at line \fB76\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABMON_2   47"
+
+.PP
+Abbreviated name of the second month\&. 
+.PP
+Definition at line \fB66\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABMON_3   48"
+
+.PP
+Abbreviated name of the third month\&. 
+.PP
+Definition at line \fB67\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABMON_4   49"
+
+.PP
+Abbreviated name of the fourth month\&. 
+.PP
+Definition at line \fB68\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABMON_5   50"
+
+.PP
+Abbreviated name of the fifth month\&. 
+.PP
+Definition at line \fB69\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABMON_6   51"
+
+.PP
+Abbreviated name of the sixth month\&. 
+.PP
+Definition at line \fB70\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABMON_7   52"
+
+.PP
+Abbreviated name of the seventh month\&. 
+.PP
+Definition at line \fB71\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABMON_8   53"
+
+.PP
+Abbreviated name of the eighth month\&. 
+.PP
+Definition at line \fB72\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ABMON_9   54"
+
+.PP
+Abbreviated name of the ninth month\&. 
+.PP
+Definition at line \fB73\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ALT_DIGITS   74"
+
+.PP
+Alternative symbols for digits\&. 
+.PP
+Definition at line \fB93\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ALTMON_1   34"
+
+.PP
+Name of the alternative appropriate first month of the year\&. 
+.PP
+Definition at line \fB53\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ALTMON_10   43"
+
+.PP
+Name of the alternative appropriate tenth month\&. 
+.PP
+Definition at line \fB62\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ALTMON_11   44"
+
+.PP
+Name of the alternative appropriate eleventh month\&. 
+.PP
+Definition at line \fB63\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ALTMON_12   45"
+
+.PP
+Name of the alternative appropriate twelfth month\&. 
+.PP
+Definition at line \fB64\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ALTMON_2   35"
+
+.PP
+Name of the alternative appropriate second month\&. 
+.PP
+Definition at line \fB54\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ALTMON_3   36"
+
+.PP
+Name of the alternative appropriate third month\&. 
+.PP
+Definition at line \fB55\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ALTMON_4   37"
+
+.PP
+Name of the alternative appropriate fourth month\&. 
+.PP
+Definition at line \fB56\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ALTMON_5   38"
+
+.PP
+Name of the alternative appropriate fifth month\&. 
+.PP
+Definition at line \fB57\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ALTMON_6   39"
+
+.PP
+Name of the alternative appropriate sixth month\&. 
+.PP
+Definition at line \fB58\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ALTMON_7   40"
+
+.PP
+Name of the alternative appropriate seventh month\&. 
+.PP
+Definition at line \fB59\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ALTMON_8   41"
+
+.PP
+Name of the alternative appropriate eighth month\&. 
+.PP
+Definition at line \fB60\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ALTMON_9   42"
+
+.PP
+Name of the alternative appropriate ninth month\&. 
+.PP
+Definition at line \fB61\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define AM_STR   6"
+
+.PP
+Ante-meridiem affix; if AM_STR and PM_STR are both empty strings, the 12-hour format is not supported in the locale\&. 
+.PP
+Definition at line \fB25\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define CODESET   1"
+
+.PP
+Codeset name\&. 
+.PP
+Definition at line \fB19\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define CRNCYSTR   79"
+
+.PP
+Local currency symbol, preceded by '-' if the symbol should appear before the value, '+' if the symbol should appear after the value, or '\&.' if the symbol should replace the radix character\&. If the local currency symbol is the empty string, implementations may return the empty string ("")\&. 
+.PP
+Definition at line \fB101\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define D_FMT   3"
+
+.PP
+Date format string\&. 
+.PP
+Definition at line \fB22\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define D_T_FMT   2"
+
+.PP
+String for formatting date and time\&. 
+.PP
+Definition at line \fB21\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define DAY_1   8"
+
+.PP
+Name of the first day of the week (for example, Sunday)\&. 
+.PP
+Definition at line \fB27\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define DAY_2   9"
+
+.PP
+Name of the second day of the week (for example, Monday)\&. 
+.PP
+Definition at line \fB28\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define DAY_3   10"
+
+.PP
+Name of the third day of the week (for example, Tuesday)\&. 
+.PP
+Definition at line \fB29\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define DAY_4   11"
+
+.PP
+Name of the fourth day of the week (for example, Wednesday)\&. 
+.PP
+Definition at line \fB30\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define DAY_5   12"
+
+.PP
+Name of the fifth day of the week (for example, Thursday)\&. 
+.PP
+Definition at line \fB31\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define DAY_6   13"
+
+.PP
+Name of the sixth day of the week (for example, Friday)\&. 
+.PP
+Definition at line \fB32\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define DAY_7   14"
+
+.PP
+Name of the seventh day of the week (for example, Saturday)\&. 
+.PP
+Definition at line \fB33\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ERA   70"
+
+.PP
+Era description segments\&. 
+.PP
+Definition at line \fB89\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ERA_D_FMT   71"
+
+.PP
+Era date format string\&. 
+.PP
+Definition at line \fB90\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ERA_D_T_FMT   72"
+
+.PP
+Era date and time format string\&. 
+.PP
+Definition at line \fB91\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define ERA_T_FMT   73"
+
+.PP
+Era time format string\&. 
+.PP
+Definition at line \fB92\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define MON_1   22"
+
+.PP
+Name of the first month of the year\&. 
+.PP
+Definition at line \fB41\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define MON_10   31"
+
+.PP
+Name of the tenth month\&. 
+.PP
+Definition at line \fB50\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define MON_11   32"
+
+.PP
+Name of the eleventh month\&. 
+.PP
+Definition at line \fB51\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define MON_12   33"
+
+.PP
+Name of the twelfth month\&. 
+.PP
+Definition at line \fB52\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define MON_2   23"
+
+.PP
+Name of the second month\&. 
+.PP
+Definition at line \fB42\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define MON_3   24"
+
+.PP
+Name of the third month\&. 
+.PP
+Definition at line \fB43\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define MON_4   25"
+
+.PP
+Name of the fourth month\&. 
+.PP
+Definition at line \fB44\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define MON_5   26"
+
+.PP
+Name of the fifth month\&. 
+.PP
+Definition at line \fB45\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define MON_6   27"
+
+.PP
+Name of the sixth month\&. 
+.PP
+Definition at line \fB46\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define MON_7   28"
+
+.PP
+Name of the seventh month\&. 
+.PP
+Definition at line \fB47\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define MON_8   29"
+
+.PP
+Name of the eighth month\&. 
+.PP
+Definition at line \fB48\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define MON_9   30"
+
+.PP
+Name of the ninth month\&. 
+.PP
+Definition at line \fB49\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define NOEXPR   78"
+
+.PP
+Negative response expression\&. 
+.PP
+Definition at line \fB99\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define PM_STR   7"
+
+.PP
+Post-meridiem affix; if AM_STR and PM_STR are both empty strings, the 12-hour format is not supported in the locale\&. 
+.PP
+Definition at line \fB26\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define RADIXCHAR   75"
+
+.PP
+Radix character\&. 
+.PP
+Definition at line \fB95\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define T_FMT   4"
+
+.PP
+Time format string\&. 
+.PP
+Definition at line \fB23\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define T_FMT_AMPM   5"
+
+.PP
+Time format string using 12-hour clock format, if supported in the locale; if the 12-hour format is not supported, this shall be either an empty string or a string specifying a 24-hour clock format\&. 
+.PP
+Definition at line \fB24\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define THOUSEP   76"
+
+.PP
+Separator for thousands\&. 
+.PP
+Definition at line \fB96\fP of file \fBlanginfo\&.h\fP\&.
+.SS "#define YESEXPR   77"
+
+.PP
+Affirmative response expression\&. 
+.PP
+Definition at line \fB98\fP of file \fBlanginfo\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

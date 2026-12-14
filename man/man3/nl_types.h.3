@@ -1,0 +1,99 @@
+.TH "include/nl_types.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/nl_types.h \- Data types for message catalogs and language information\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBNL_SETD\fP   1"
+.br
+.RI "Default message set identifier when no $set directive is given\&. "
+.ti -1c
+.RI "#define \fBNL_CAT_LOCALE\fP   1"
+.br
+.RI "Select catalog using LC_MESSAGES rather than LANG\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef typedefCPP_START struct __nl_catd * \fBnl_catd\fP"
+.br
+.RI "Identifies a message catalog descriptor\&. "
+.ti -1c
+.RI "typedef int \fBnl_item\fP"
+.br
+.RI "Identifies items of langinfo data\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBcatclose\fP (\fBnl_catd\fP)"
+.br
+.ti -1c
+.RI "char * \fBcatgets\fP (\fBnl_catd\fP, int, int, const char *)"
+.br
+.ti -1c
+.RI "\fBnl_catd\fP \fBcatopen\fP (const char *, int)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Data types for message catalogs and language information\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+14 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBnl_types\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define NL_CAT_LOCALE   1"
+
+.PP
+Select catalog using LC_MESSAGES rather than LANG\&. 
+.PP
+Definition at line \fB20\fP of file \fBnl_types\&.h\fP\&.
+.SS "#define NL_SETD   1"
+
+.PP
+Default message set identifier when no $set directive is given\&. 
+.PP
+Definition at line \fB19\fP of file \fBnl_types\&.h\fP\&.
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef typedefCPP_START struct __nl_catd* \fBnl_catd\fP"
+
+.PP
+Identifies a message catalog descriptor\&. 
+.PP
+Definition at line \fB16\fP of file \fBnl_types\&.h\fP\&.
+.SS "typedef int \fBnl_item\fP"
+
+.PP
+Identifies items of langinfo data\&. 
+.PP
+Definition at line \fB17\fP of file \fBnl_types\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.
