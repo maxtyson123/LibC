@@ -1,0 +1,107 @@
+.TH "include/fnmatch.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/fnmatch.h \- Filename-matching types\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBFNM_NOMATCH\fP   1"
+.br
+.RI "The string does not match the specified pattern\&. "
+.ti -1c
+.RI "#define \fBFNM_PATHNAME\fP   2"
+.br
+.RI "<slash> in string only matches <slash> in pattern "
+.ti -1c
+.RI "#define \fBFNM_PERIOD\fP   3"
+.br
+.RI "Leading <period> in string only matches <period> in pattern\&. "
+.ti -1c
+.RI "#define \fBFNM_NOESCAPE\fP   4"
+.br
+.RI "Disable backslash escaping\&. "
+.ti -1c
+.RI "#define \fBFNM_CASEFOLD\fP   5"
+.br
+.RI "Compare string and pattern in a case-insensitive manner\&. See 4\&.1 Case Insensitive Comparisons\&. "
+.ti -1c
+.RI "#define \fBFNM_IGNORECASE\fP   \fBFNM_CASEFOLD\fP"
+.br
+.RI "Equivalent to FNM_CASEFOLD\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBfnmatch\fP (const char *, const char *, int)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Filename-matching types\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+14 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBfnmatch\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define FNM_CASEFOLD   5"
+
+.PP
+Compare string and pattern in a case-insensitive manner\&. See 4\&.1 Case Insensitive Comparisons\&. 
+.PP
+Definition at line \fB20\fP of file \fBfnmatch\&.h\fP\&.
+.SS "#define FNM_IGNORECASE   \fBFNM_CASEFOLD\fP"
+
+.PP
+Equivalent to FNM_CASEFOLD\&. 
+.PP
+Definition at line \fB21\fP of file \fBfnmatch\&.h\fP\&.
+.SS "#define FNM_NOESCAPE   4"
+
+.PP
+Disable backslash escaping\&. 
+.PP
+Definition at line \fB19\fP of file \fBfnmatch\&.h\fP\&.
+.SS "#define FNM_NOMATCH   1"
+
+.PP
+The string does not match the specified pattern\&. 
+.PP
+Definition at line \fB16\fP of file \fBfnmatch\&.h\fP\&.
+.SS "#define FNM_PATHNAME   2"
+
+.PP
+<slash> in string only matches <slash> in pattern 
+.PP
+Definition at line \fB17\fP of file \fBfnmatch\&.h\fP\&.
+.SS "#define FNM_PERIOD   3"
+
+.PP
+Leading <period> in string only matches <period> in pattern\&. 
+.PP
+Definition at line \fB18\fP of file \fBfnmatch\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

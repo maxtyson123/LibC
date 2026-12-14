@@ -18,6 +18,7 @@ var dir_d44c64559bbebec7f509842c48db8b23 =
     [ "fenv.h", "fenv_8h.html", "fenv_8h" ],
     [ "float.h", "float_8h.html", "float_8h" ],
     [ "fmtmsg.h", "fmtmsg_8h.html", "fmtmsg_8h" ],
+    [ "fnmatch.h", "fnmatch_8h.html", "fnmatch_8h" ],
     [ "inttypes.h", "inttypes_8h.html", "inttypes_8h" ],
     [ "libc_common.h", "libc__common_8h.html", null ],
     [ "libc_platform_specifics.h", "libc__platform__specifics_8h.html", null ],
