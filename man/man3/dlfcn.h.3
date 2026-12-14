@@ -1,0 +1,112 @@
+.TH "include/dlfcn.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/dlfcn.h \- Dynamic linking\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "struct \fBDynamicLinkingInfo\fP"
+.br
+.RI "Info about a dynamic link\&. "
+.in -1c
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBRTLD_LAZY\fP   0"
+.br
+.RI "Relocations are performed at an implementation-defined time\&. "
+.ti -1c
+.RI "#define \fBRTLD_NOW\fP   1"
+.br
+.RI "Relocations are performed when the object is loaded\&. "
+.ti -1c
+.RI "#define \fBRTLD_GLOBAL\fP   2"
+.br
+.RI "All symbols are available for relocation processing of other modules\&. "
+.ti -1c
+.RI "#define \fBRTLD_LOCAL\fP   3"
+.br
+.RI "All symbols are not made available for relocation processing by other modules\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef struct \fBDynamicLinkingInfo\fP \fBDl_info_t\fP"
+.br
+.RI "Alais for the \fBDynamicLinkingInfo\fP struct\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBdladdr\fP (const void *restrict, \fBDl_info_t\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBdlclose\fP (void *)"
+.br
+.ti -1c
+.RI "char * \fBdlerror\fP (void)"
+.br
+.ti -1c
+.RI "void * \fBdlopen\fP (const char *, int)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Dynamic linking\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+14 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBdlfcn\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define RTLD_GLOBAL   2"
+
+.PP
+All symbols are available for relocation processing of other modules\&. 
+.PP
+Definition at line \fB34\fP of file \fBdlfcn\&.h\fP\&.
+.SS "#define RTLD_LAZY   0"
+
+.PP
+Relocations are performed at an implementation-defined time\&. 
+.PP
+Definition at line \fB32\fP of file \fBdlfcn\&.h\fP\&.
+.SS "#define RTLD_LOCAL   3"
+
+.PP
+All symbols are not made available for relocation processing by other modules\&. 
+.PP
+Definition at line \fB35\fP of file \fBdlfcn\&.h\fP\&.
+.SS "#define RTLD_NOW   1"
+
+.PP
+Relocations are performed when the object is loaded\&. 
+.PP
+Definition at line \fB33\fP of file \fBdlfcn\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

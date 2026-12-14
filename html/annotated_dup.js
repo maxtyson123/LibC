@@ -12,6 +12,7 @@ var annotated_dup =
     [ "aiocb", "structaiocb.html", "structaiocb" ],
     [ "AncillaryMessageHeader", "structAncillaryMessageHeader.html", "structAncillaryMessageHeader" ],
     [ "dirent", "structdirent.html", "structdirent" ],
+    [ "DynamicLinkingInfo", "structDynamicLinkingInfo.html", "structDynamicLinkingInfo" ],
     [ "f_owner_ex", "structf__owner__ex.html", "structf__owner__ex" ],
     [ "flock", "structflock.html", "structflock" ],
     [ "in6_addr", "structin6__addr.html", "structin6__addr" ],
