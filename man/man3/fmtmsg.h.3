@@ -1,0 +1,297 @@
+.TH "include/fmtmsg.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/fmtmsg.h \- Message display structures\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBMM_HARD\fP   1"
+.br
+.RI "Source of the condition is hardware\&. "
+.ti -1c
+.RI "#define \fBMM_SOFT\fP   2"
+.br
+.RI "Source of the condition is software\&. "
+.ti -1c
+.RI "#define \fBMM_FIRM\fP   3"
+.br
+.RI "Source of the condition is firmware\&. "
+.ti -1c
+.RI "#define \fBMM_APPL\fP   4"
+.br
+.RI "Condition detected by application\&. "
+.ti -1c
+.RI "#define \fBMM_UTIL\fP   5"
+.br
+.RI "Condition detected by utility\&. "
+.ti -1c
+.RI "#define \fBMM_OPSYS\fP   6"
+.br
+.RI "Condition detected by operating system\&. "
+.ti -1c
+.RI "#define \fBMM_RECOVER\fP   7"
+.br
+.RI "Recoverable error\&. "
+.ti -1c
+.RI "#define \fBMM_NRECOV\fP   8"
+.br
+.RI "Non-recoverable error\&. "
+.ti -1c
+.RI "#define \fBMM_HALT\fP   9"
+.br
+.RI "Error causing application to halt\&. "
+.ti -1c
+.RI "#define \fBMM_ERROR\fP   10"
+.br
+.RI "Application has encountered a non-fatal fault\&. "
+.ti -1c
+.RI "#define \fBMM_WARNING\fP   11"
+.br
+.RI "Application has detected unusual non-error condition\&. "
+.ti -1c
+.RI "#define \fBMM_INFO\fP   12"
+.br
+.RI "Informative message\&. "
+.ti -1c
+.RI "#define \fBMM_NOSEV\fP   13"
+.br
+.RI "No severity level provided for the message\&. "
+.ti -1c
+.RI "#define \fBMM_PRINT\fP   14"
+.br
+.RI "Display message on standard error\&. "
+.ti -1c
+.RI "#define \fBMM_CONSOLE\fP   15"
+.br
+.RI "Display message on system console\&. "
+.ti -1c
+.RI "#define \fBMM_NULLLBL\fP   ((char *)0)"
+.br
+.RI "Null label argument\&. "
+.ti -1c
+.RI "#define \fBMM_NULLSEV\fP   0"
+.br
+.RI "Null severity argument\&. "
+.ti -1c
+.RI "#define \fBMM_NULLMC\fP   0L"
+.br
+.RI "Null classification argument\&. "
+.ti -1c
+.RI "#define \fBMM_NULLTXT\fP   ((char *)0)"
+.br
+.RI "Null text argument\&. "
+.ti -1c
+.RI "#define \fBMM_NULLACT\fP   ((char *)0)"
+.br
+.RI "Null action argument\&. "
+.ti -1c
+.RI "#define \fBMM_NULLTAG\fP   ((char *)0)"
+.br
+.RI "Null tag argument\&. "
+.ti -1c
+.RI "#define \fBMM_OK\fP   0"
+.br
+.RI "The function succeeded\&. "
+.ti -1c
+.RI "#define \fBMM_NOTOK\fP   1"
+.br
+.RI "The function failed completely\&. "
+.ti -1c
+.RI "#define \fBMM_NOMSG\fP   2"
+.br
+.RI "The function was unable to generate a message on standard error, but otherwise succeeded\&. "
+.ti -1c
+.RI "#define \fBMM_NOCON\fP   3"
+.br
+.RI "The function was unable to generate a console message, but otherwise succeeded\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBfmtmsg\fP (long, const char *, int, const char *, const char *, const char *)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Message display structures\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+14 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBfmtmsg\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define MM_APPL   4"
+
+.PP
+Condition detected by application\&. 
+.PP
+Definition at line \fB18\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_CONSOLE   15"
+
+.PP
+Display message on system console\&. 
+.PP
+Definition at line \fB29\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_ERROR   10"
+
+.PP
+Application has encountered a non-fatal fault\&. 
+.PP
+Definition at line \fB24\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_FIRM   3"
+
+.PP
+Source of the condition is firmware\&. 
+.PP
+Definition at line \fB17\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_HALT   9"
+
+.PP
+Error causing application to halt\&. 
+.PP
+Definition at line \fB23\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_HARD   1"
+
+.PP
+Source of the condition is hardware\&. 
+.PP
+Definition at line \fB15\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_INFO   12"
+
+.PP
+Informative message\&. 
+.PP
+Definition at line \fB26\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_NOCON   3"
+
+.PP
+The function was unable to generate a console message, but otherwise succeeded\&. 
+.PP
+Definition at line \fB41\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_NOMSG   2"
+
+.PP
+The function was unable to generate a message on standard error, but otherwise succeeded\&. 
+.PP
+Definition at line \fB40\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_NOSEV   13"
+
+.PP
+No severity level provided for the message\&. 
+.PP
+Definition at line \fB27\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_NOTOK   1"
+
+.PP
+The function failed completely\&. 
+.PP
+Definition at line \fB39\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_NRECOV   8"
+
+.PP
+Non-recoverable error\&. 
+.PP
+Definition at line \fB22\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_NULLACT   ((char *)0)"
+
+.PP
+Null action argument\&. 
+.PP
+Definition at line \fB35\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_NULLLBL   ((char *)0)"
+
+.PP
+Null label argument\&. 
+.PP
+Definition at line \fB31\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_NULLMC   0L"
+
+.PP
+Null classification argument\&. 
+.PP
+Definition at line \fB33\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_NULLSEV   0"
+
+.PP
+Null severity argument\&. 
+.PP
+Definition at line \fB32\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_NULLTAG   ((char *)0)"
+
+.PP
+Null tag argument\&. 
+.PP
+Definition at line \fB36\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_NULLTXT   ((char *)0)"
+
+.PP
+Null text argument\&. 
+.PP
+Definition at line \fB34\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_OK   0"
+
+.PP
+The function succeeded\&. 
+.PP
+Definition at line \fB38\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_OPSYS   6"
+
+.PP
+Condition detected by operating system\&. 
+.PP
+Definition at line \fB20\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_PRINT   14"
+
+.PP
+Display message on standard error\&. 
+.PP
+Definition at line \fB28\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_RECOVER   7"
+
+.PP
+Recoverable error\&. 
+.PP
+Definition at line \fB21\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_SOFT   2"
+
+.PP
+Source of the condition is software\&. 
+.PP
+Definition at line \fB16\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_UTIL   5"
+
+.PP
+Condition detected by utility\&. 
+.PP
+Definition at line \fB19\fP of file \fBfmtmsg\&.h\fP\&.
+.SS "#define MM_WARNING   11"
+
+.PP
+Application has detected unusual non-error condition\&. 
+.PP
+Definition at line \fB25\fP of file \fBfmtmsg\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.
