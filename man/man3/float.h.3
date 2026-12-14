@@ -1,0 +1,390 @@
+.TH "include/float.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/float.h \- Floating types\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBFLT_RADIX\fP   __FLT_RADIX__"
+.br
+.RI "Radix of exponent representation, b\&. "
+.ti -1c
+.RI "#define \fBFLT_MANT_DIG\fP   __FLT_MANT_DIG__"
+.br
+.RI "Number of base-FLT_RADIX digits in the floating-point significand, p (float)\&. "
+.ti -1c
+.RI "#define \fBDBL_MANT_DIG\fP   __DBL_MANT_DIG__"
+.br
+.RI "Number of base-FLT_RADIX digits in the floating-point significand, p (double)\&. "
+.ti -1c
+.RI "#define \fBLDBL_MANT_DIG\fP   __LDBL_MANT_DIG__"
+.br
+.RI "Number of base-FLT_RADIX digits in the floating-point significand, p (long double)\&. "
+.ti -1c
+.RI "#define \fBFLT_DECIMAL_DIG\fP   __FLT_DECIMAL_DIG__"
+.br
+.RI "Decimal digits for float round-trip without value change\&. "
+.ti -1c
+.RI "#define \fBDBL_DECIMAL_DIG\fP   __DBL_DECIMAL_DIG__"
+.br
+.RI "Decimal digits for double round-trip without value change\&. "
+.ti -1c
+.RI "#define \fBLDBL_DECIMAL_DIG\fP   __LDBL_DECIMAL_DIG__"
+.br
+.RI "Decimal digits for long double round-trip without value change\&. "
+.ti -1c
+.RI "#define \fBDECIMAL_DIG\fP   __DECIMAL_DIG__"
+.br
+.RI "Decimal digits for widest floating type round-trip without value change\&. "
+.ti -1c
+.RI "#define \fBFLT_DIG\fP   __FLT_DIG__"
+.br
+.RI "Decimal precision digits for float\&. "
+.ti -1c
+.RI "#define \fBDBL_DIG\fP   __DBL_DIG__"
+.br
+.RI "Decimal precision digits for double\&. "
+.ti -1c
+.RI "#define \fBLDBL_DIG\fP   __LDBL_DIG__"
+.br
+.RI "Decimal precision digits for long double\&. "
+.ti -1c
+.RI "#define \fBFLT_MIN_EXP\fP   __FLT_MIN_EXP__"
+.br
+.RI "Minimum normalized exponent e_min (float)\&. "
+.ti -1c
+.RI "#define \fBDBL_MIN_EXP\fP   __DBL_MIN_EXP__"
+.br
+.RI "Minimum normalized exponent e_min (double)\&. "
+.ti -1c
+.RI "#define \fBLDBL_MIN_EXP\fP   __LDBL_MIN_EXP__"
+.br
+.RI "Minimum normalized exponent e_min (long double)\&. "
+.ti -1c
+.RI "#define \fBFLT_MIN_10_EXP\fP   __FLT_MIN_10_EXP__"
+.br
+.RI "Minimum base-10 exponent for normalized float\&. "
+.ti -1c
+.RI "#define \fBDBL_MIN_10_EXP\fP   __DBL_MIN_10_EXP__"
+.br
+.RI "Minimum base-10 exponent for normalized double\&. "
+.ti -1c
+.RI "#define \fBLDBL_MIN_10_EXP\fP   __LDBL_MIN_10_EXP__"
+.br
+.RI "Minimum base-10 exponent for normalized long double\&. "
+.ti -1c
+.RI "#define \fBFLT_MAX_EXP\fP   __FLT_MAX_EXP__"
+.br
+.RI "Maximum exponent e_max (float)\&. "
+.ti -1c
+.RI "#define \fBDBL_MAX_EXP\fP   __DBL_MAX_EXP__"
+.br
+.RI "Maximum exponent e_max (double)\&. "
+.ti -1c
+.RI "#define \fBLDBL_MAX_EXP\fP   __LDBL_MAX_EXP__"
+.br
+.RI "Maximum exponent e_max (long double)\&. "
+.ti -1c
+.RI "#define \fBFLT_MAX_10_EXP\fP   __FLT_MAX_10_EXP__"
+.br
+.RI "Maximum base-10 exponent for finite float\&. "
+.ti -1c
+.RI "#define \fBDBL_MAX_10_EXP\fP   __DBL_MAX_10_EXP__"
+.br
+.RI "Maximum base-10 exponent for finite double\&. "
+.ti -1c
+.RI "#define \fBLDBL_MAX_10_EXP\fP   __LDBL_MAX_10_EXP__"
+.br
+.RI "Maximum base-10 exponent for finite long double\&. "
+.ti -1c
+.RI "#define \fBFLT_MAX\fP   __FLT_MAX__"
+.br
+.RI "Maximum representable finite float\&. "
+.ti -1c
+.RI "#define \fBDBL_MAX\fP   __DBL_MAX__"
+.br
+.RI "Maximum representable finite double\&. "
+.ti -1c
+.RI "#define \fBLDBL_MAX\fP   __LDBL_MAX__"
+.br
+.RI "Maximum representable finite long double\&. "
+.ti -1c
+.RI "#define \fBFLT_EPSILON\fP   __FLT_EPSILON__"
+.br
+.RI "Difference between 1 and next float greater than 1\&. "
+.ti -1c
+.RI "#define \fBDBL_EPSILON\fP   __DBL_EPSILON__"
+.br
+.RI "Difference between 1 and next double greater than 1\&. "
+.ti -1c
+.RI "#define \fBLDBL_EPSILON\fP   __LDBL_EPSILON__"
+.br
+.RI "Difference between 1 and next long double greater than 1\&. "
+.ti -1c
+.RI "#define \fBFLT_MIN\fP   __FLT_MIN__"
+.br
+.RI "Minimum normalized positive float\&. "
+.ti -1c
+.RI "#define \fBDBL_MIN\fP   __DBL_MIN__"
+.br
+.RI "Minimum normalized positive double\&. "
+.ti -1c
+.RI "#define \fBLDBL_MIN\fP   __LDBL_MIN__"
+.br
+.RI "Minimum normalized positive long double\&. "
+.ti -1c
+.RI "#define \fBFLT_TRUE_MIN\fP   __FLT_TRUE_MIN__"
+.br
+.RI "Minimum positive float (including subnormal)\&. "
+.ti -1c
+.RI "#define \fBDBL_TRUE_MIN\fP   __DBL_TRUE_MIN__"
+.br
+.RI "Minimum positive double (including subnormal)\&. "
+.ti -1c
+.RI "#define \fBLDBL_TRUE_MIN\fP   __LDBL_TRUE_MIN__"
+.br
+.RI "Minimum positive long double (including subnormal)\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Floating types\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+14 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBfloat\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define DBL_DECIMAL_DIG   __DBL_DECIMAL_DIG__"
+
+.PP
+Decimal digits for double round-trip without value change\&. 
+.PP
+Definition at line \fB22\fP of file \fBfloat\&.h\fP\&.
+.SS "#define DBL_DIG   __DBL_DIG__"
+
+.PP
+Decimal precision digits for double\&. 
+.PP
+Definition at line \fB27\fP of file \fBfloat\&.h\fP\&.
+.SS "#define DBL_EPSILON   __DBL_EPSILON__"
+
+.PP
+Difference between 1 and next double greater than 1\&. 
+.PP
+Definition at line \fB51\fP of file \fBfloat\&.h\fP\&.
+.SS "#define DBL_MANT_DIG   __DBL_MANT_DIG__"
+
+.PP
+Number of base-FLT_RADIX digits in the floating-point significand, p (double)\&. 
+.PP
+Definition at line \fB18\fP of file \fBfloat\&.h\fP\&.
+.SS "#define DBL_MAX   __DBL_MAX__"
+
+.PP
+Maximum representable finite double\&. 
+.PP
+Definition at line \fB47\fP of file \fBfloat\&.h\fP\&.
+.SS "#define DBL_MAX_10_EXP   __DBL_MAX_10_EXP__"
+
+.PP
+Maximum base-10 exponent for finite double\&. 
+.PP
+Definition at line \fB43\fP of file \fBfloat\&.h\fP\&.
+.SS "#define DBL_MAX_EXP   __DBL_MAX_EXP__"
+
+.PP
+Maximum exponent e_max (double)\&. 
+.PP
+Definition at line \fB39\fP of file \fBfloat\&.h\fP\&.
+.SS "#define DBL_MIN   __DBL_MIN__"
+
+.PP
+Minimum normalized positive double\&. 
+.PP
+Definition at line \fB55\fP of file \fBfloat\&.h\fP\&.
+.SS "#define DBL_MIN_10_EXP   __DBL_MIN_10_EXP__"
+
+.PP
+Minimum base-10 exponent for normalized double\&. 
+.PP
+Definition at line \fB35\fP of file \fBfloat\&.h\fP\&.
+.SS "#define DBL_MIN_EXP   __DBL_MIN_EXP__"
+
+.PP
+Minimum normalized exponent e_min (double)\&. 
+.PP
+Definition at line \fB31\fP of file \fBfloat\&.h\fP\&.
+.SS "#define DBL_TRUE_MIN   __DBL_TRUE_MIN__"
+
+.PP
+Minimum positive double (including subnormal)\&. 
+.PP
+Definition at line \fB59\fP of file \fBfloat\&.h\fP\&.
+.SS "#define DECIMAL_DIG   __DECIMAL_DIG__"
+
+.PP
+Decimal digits for widest floating type round-trip without value change\&. 
+.PP
+Definition at line \fB24\fP of file \fBfloat\&.h\fP\&.
+.SS "#define FLT_DECIMAL_DIG   __FLT_DECIMAL_DIG__"
+
+.PP
+Decimal digits for float round-trip without value change\&. 
+.PP
+Definition at line \fB21\fP of file \fBfloat\&.h\fP\&.
+.SS "#define FLT_DIG   __FLT_DIG__"
+
+.PP
+Decimal precision digits for float\&. 
+.PP
+Definition at line \fB26\fP of file \fBfloat\&.h\fP\&.
+.SS "#define FLT_EPSILON   __FLT_EPSILON__"
+
+.PP
+Difference between 1 and next float greater than 1\&. 
+.PP
+Definition at line \fB50\fP of file \fBfloat\&.h\fP\&.
+.SS "#define FLT_MANT_DIG   __FLT_MANT_DIG__"
+
+.PP
+Number of base-FLT_RADIX digits in the floating-point significand, p (float)\&. 
+.PP
+Definition at line \fB17\fP of file \fBfloat\&.h\fP\&.
+.SS "#define FLT_MAX   __FLT_MAX__"
+
+.PP
+Maximum representable finite float\&. 
+.PP
+Definition at line \fB46\fP of file \fBfloat\&.h\fP\&.
+.SS "#define FLT_MAX_10_EXP   __FLT_MAX_10_EXP__"
+
+.PP
+Maximum base-10 exponent for finite float\&. 
+.PP
+Definition at line \fB42\fP of file \fBfloat\&.h\fP\&.
+.SS "#define FLT_MAX_EXP   __FLT_MAX_EXP__"
+
+.PP
+Maximum exponent e_max (float)\&. 
+.PP
+Definition at line \fB38\fP of file \fBfloat\&.h\fP\&.
+.SS "#define FLT_MIN   __FLT_MIN__"
+
+.PP
+Minimum normalized positive float\&. 
+.PP
+Definition at line \fB54\fP of file \fBfloat\&.h\fP\&.
+.SS "#define FLT_MIN_10_EXP   __FLT_MIN_10_EXP__"
+
+.PP
+Minimum base-10 exponent for normalized float\&. 
+.PP
+Definition at line \fB34\fP of file \fBfloat\&.h\fP\&.
+.SS "#define FLT_MIN_EXP   __FLT_MIN_EXP__"
+
+.PP
+Minimum normalized exponent e_min (float)\&. 
+.PP
+Definition at line \fB30\fP of file \fBfloat\&.h\fP\&.
+.SS "#define FLT_RADIX   __FLT_RADIX__"
+
+.PP
+Radix of exponent representation, b\&. 
+.PP
+Definition at line \fB16\fP of file \fBfloat\&.h\fP\&.
+.SS "#define FLT_TRUE_MIN   __FLT_TRUE_MIN__"
+
+.PP
+Minimum positive float (including subnormal)\&. 
+.PP
+Definition at line \fB58\fP of file \fBfloat\&.h\fP\&.
+.SS "#define LDBL_DECIMAL_DIG   __LDBL_DECIMAL_DIG__"
+
+.PP
+Decimal digits for long double round-trip without value change\&. 
+.PP
+Definition at line \fB23\fP of file \fBfloat\&.h\fP\&.
+.SS "#define LDBL_DIG   __LDBL_DIG__"
+
+.PP
+Decimal precision digits for long double\&. 
+.PP
+Definition at line \fB28\fP of file \fBfloat\&.h\fP\&.
+.SS "#define LDBL_EPSILON   __LDBL_EPSILON__"
+
+.PP
+Difference between 1 and next long double greater than 1\&. 
+.PP
+Definition at line \fB52\fP of file \fBfloat\&.h\fP\&.
+.SS "#define LDBL_MANT_DIG   __LDBL_MANT_DIG__"
+
+.PP
+Number of base-FLT_RADIX digits in the floating-point significand, p (long double)\&. 
+.PP
+Definition at line \fB19\fP of file \fBfloat\&.h\fP\&.
+.SS "#define LDBL_MAX   __LDBL_MAX__"
+
+.PP
+Maximum representable finite long double\&. 
+.PP
+Definition at line \fB48\fP of file \fBfloat\&.h\fP\&.
+.SS "#define LDBL_MAX_10_EXP   __LDBL_MAX_10_EXP__"
+
+.PP
+Maximum base-10 exponent for finite long double\&. 
+.PP
+Definition at line \fB44\fP of file \fBfloat\&.h\fP\&.
+.SS "#define LDBL_MAX_EXP   __LDBL_MAX_EXP__"
+
+.PP
+Maximum exponent e_max (long double)\&. 
+.PP
+Definition at line \fB40\fP of file \fBfloat\&.h\fP\&.
+.SS "#define LDBL_MIN   __LDBL_MIN__"
+
+.PP
+Minimum normalized positive long double\&. 
+.PP
+Definition at line \fB56\fP of file \fBfloat\&.h\fP\&.
+.SS "#define LDBL_MIN_10_EXP   __LDBL_MIN_10_EXP__"
+
+.PP
+Minimum base-10 exponent for normalized long double\&. 
+.PP
+Definition at line \fB36\fP of file \fBfloat\&.h\fP\&.
+.SS "#define LDBL_MIN_EXP   __LDBL_MIN_EXP__"
+
+.PP
+Minimum normalized exponent e_min (long double)\&. 
+.PP
+Definition at line \fB32\fP of file \fBfloat\&.h\fP\&.
+.SS "#define LDBL_TRUE_MIN   __LDBL_TRUE_MIN__"
+
+.PP
+Minimum positive long double (including subnormal)\&. 
+.PP
+Definition at line \fB60\fP of file \fBfloat\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

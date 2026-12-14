@@ -16,6 +16,7 @@ var dir_d44c64559bbebec7f509842c48db8b23 =
     [ "errno.h", "errno_8h.html", "errno_8h" ],
     [ "fcntl.h", "fcntl_8h.html", "fcntl_8h" ],
     [ "fenv.h", "fenv_8h.html", "fenv_8h" ],
+    [ "float.h", "float_8h.html", "float_8h" ],
     [ "inttypes.h", "inttypes_8h.html", "inttypes_8h" ],
     [ "libc_common.h", "libc__common_8h.html", null ],
     [ "libc_platform_specifics.h", "libc__platform__specifics_8h.html", null ],
