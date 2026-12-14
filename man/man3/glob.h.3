@@ -1,0 +1,168 @@
+.TH "include/glob.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/glob.h \- Pathname pattern-matching types\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <stddef\&.h>\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "struct \fBGlob\fP"
+.br
+.RI "Information about pathnames matched by glob()\&. "
+.in -1c
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBGLOB_APPEND\fP   (1 << 0)"
+.br
+.RI "Append generated pathnames to those previously obtained\&. "
+.ti -1c
+.RI "#define \fBGLOB_DOOFFS\fP   (1 << 1)"
+.br
+.RI "Specify how many null pointers to add to the beginning of gl_pathv\&. "
+.ti -1c
+.RI "#define \fBGLOB_ERR\fP   (1 << 2)"
+.br
+.RI "Cause glob() to return on error\&. "
+.ti -1c
+.RI "#define \fBGLOB_MARK\fP   (1 << 3)"
+.br
+.RI "Each pathname that is a directory that matches pattern has a <slash> appended\&. "
+.ti -1c
+.RI "#define \fBGLOB_NOCHECK\fP   (1 << 4)"
+.br
+.RI "If pattern does not match any pathname, then return a list consisting of only pattern\&. "
+.ti -1c
+.RI "#define \fBGLOB_NOESCAPE\fP   (1 << 5)"
+.br
+.RI "Disable backslash escaping\&. "
+.ti -1c
+.RI "#define \fBGLOB_NOSORT\fP   (1 << 6)"
+.br
+.RI "Do not sort the pathnames returned\&. "
+.ti -1c
+.RI "#define \fBGLOB_ABORTED\fP   1"
+.br
+.RI "The scan was stopped because GLOB_ERR was set or (*errfunc)() returned non-zero\&. "
+.ti -1c
+.RI "#define \fBGLOB_NOMATCH\fP   2"
+.br
+.RI "The pattern does not match any existing pathname, and GLOB_NOCHECK was not set in flags\&. "
+.ti -1c
+.RI "#define \fBGLOB_NOSPACE\fP   3"
+.br
+.RI "An attempt to allocate memory failed\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef struct \fBGlob\fP \fBglob_t\fP"
+.br
+.RI "Alais for the \fBGlob\fP struct\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBglob\fP (const char *restrict, int, int(*)(const char *, int), \fBglob_t\fP *restrict)"
+.br
+.ti -1c
+.RI "void \fBglobfree\fP (\fBglob_t\fP *)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Pathname pattern-matching types\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+14 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBglob\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define GLOB_ABORTED   1"
+
+.PP
+The scan was stopped because GLOB_ERR was set or (*errfunc)() returned non-zero\&. 
+.PP
+Definition at line \fB39\fP of file \fBglob\&.h\fP\&.
+.SS "#define GLOB_APPEND   (1 << 0)"
+
+.PP
+Append generated pathnames to those previously obtained\&. 
+.PP
+Definition at line \fB31\fP of file \fBglob\&.h\fP\&.
+.SS "#define GLOB_DOOFFS   (1 << 1)"
+
+.PP
+Specify how many null pointers to add to the beginning of gl_pathv\&. 
+.PP
+Definition at line \fB32\fP of file \fBglob\&.h\fP\&.
+.SS "#define GLOB_ERR   (1 << 2)"
+
+.PP
+Cause glob() to return on error\&. 
+.PP
+Definition at line \fB33\fP of file \fBglob\&.h\fP\&.
+.SS "#define GLOB_MARK   (1 << 3)"
+
+.PP
+Each pathname that is a directory that matches pattern has a <slash> appended\&. 
+.PP
+Definition at line \fB34\fP of file \fBglob\&.h\fP\&.
+.SS "#define GLOB_NOCHECK   (1 << 4)"
+
+.PP
+If pattern does not match any pathname, then return a list consisting of only pattern\&. 
+.PP
+Definition at line \fB35\fP of file \fBglob\&.h\fP\&.
+.SS "#define GLOB_NOESCAPE   (1 << 5)"
+
+.PP
+Disable backslash escaping\&. 
+.PP
+Definition at line \fB36\fP of file \fBglob\&.h\fP\&.
+.SS "#define GLOB_NOMATCH   2"
+
+.PP
+The pattern does not match any existing pathname, and GLOB_NOCHECK was not set in flags\&. 
+.PP
+Definition at line \fB40\fP of file \fBglob\&.h\fP\&.
+.SS "#define GLOB_NOSORT   (1 << 6)"
+
+.PP
+Do not sort the pathnames returned\&. 
+.PP
+Definition at line \fB37\fP of file \fBglob\&.h\fP\&.
+.SS "#define GLOB_NOSPACE   3"
+
+.PP
+An attempt to allocate memory failed\&. 
+.PP
+Definition at line \fB41\fP of file \fBglob\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

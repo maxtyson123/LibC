@@ -62,8 +62,8 @@ var NAVTREEINDEX =
 [
 "aio_8c.html",
 "fcntl_8h.html#a4e3faf88d9b26f7cff31148b4f484149",
-"locale_8h.html#a44e5a695ca5f7909b69b8fa2f96d1219",
-"struct__div.html#a8bdbcb0bbdbf765a8f3bfd66dce99b27"
+"inttypes_8h.html#aab5e250858084c89d8e6553979b3f73d",
+"structInternetAddress.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

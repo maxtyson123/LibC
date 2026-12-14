@@ -1,0 +1,56 @@
+.TH "Glob" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Glob \- Information about pathnames matched by glob()\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <glob\&.h>\fP
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "\fBsize_t\fP \fBgl_pathc\fP"
+.br
+.RI "Count of paths matched by pattern\&. "
+.ti -1c
+.RI "char ** \fBgl_pathv\fP"
+.br
+.RI "Pointer to a list of matched pathnames\&. "
+.ti -1c
+.RI "\fBsize_t\fP \fBgl_offs\fP"
+.br
+.RI "Slots to reserve at the beginning of gl_pathv\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Information about pathnames matched by glob()\&. 
+.PP
+Definition at line \fB23\fP of file \fBglob\&.h\fP\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "\fBsize_t\fP Glob::gl_offs"
+
+.PP
+Slots to reserve at the beginning of gl_pathv\&. 
+.PP
+Definition at line \fB27\fP of file \fBglob\&.h\fP\&.
+.SS "\fBsize_t\fP Glob::gl_pathc"
+
+.PP
+Count of paths matched by pattern\&. 
+.PP
+Definition at line \fB25\fP of file \fBglob\&.h\fP\&.
+.SS "char** Glob::gl_pathv"
+
+.PP
+Pointer to a list of matched pathnames\&. 
+.PP
+Definition at line \fB26\fP of file \fBglob\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.
