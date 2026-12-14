@@ -21,6 +21,7 @@ var dir_d44c64559bbebec7f509842c48db8b23 =
     [ "fnmatch.h", "fnmatch_8h.html", "fnmatch_8h" ],
     [ "ftw.h", "ftw_8h.html", "ftw_8h" ],
     [ "glob.h", "glob_8h.html", "glob_8h" ],
+    [ "grp.h", "grp_8h.html", "grp_8h" ],
     [ "inttypes.h", "inttypes_8h.html", "inttypes_8h" ],
     [ "libc_common.h", "libc__common_8h.html", null ],
     [ "libc_platform_specifics.h", "libc__platform__specifics_8h.html", null ],

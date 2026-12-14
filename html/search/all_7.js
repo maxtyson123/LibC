@@ -18,5 +18,11 @@ var searchData=
   ['glob_5fnosort_15',['GLOB_NOSORT',['../glob_8h.html#a4eba6cedebdfe13f924d9b4a489bfe83',1,'glob.h']]],
   ['glob_5fnospace_16',['GLOB_NOSPACE',['../glob_8h.html#ab53de39e075e6fb9a11678341772930b',1,'glob.h']]],
   ['glob_5ft_17',['glob_t',['../glob_8h.html#a90299cb2ef7d131e07ed1609cef30f7e',1,'glob.h']]],
-  ['grouping_18',['grouping',['../structlconv.html#a46e468755a823be50de20f36be5ff2be',1,'lconv']]]
+  ['gr_5fgid_18',['gr_gid',['../structGroup.html#a18643ee07716bf48d406f95117504330',1,'Group']]],
+  ['gr_5fmem_19',['gr_mem',['../structGroup.html#ad771b1bf9348aaab96e80ac0d77ba5d9',1,'Group']]],
+  ['gr_5fname_20',['gr_name',['../structGroup.html#a181ccc8f64b185869659f1cb95b199d5',1,'Group']]],
+  ['group_21',['Group',['../structGroup.html',1,'']]],
+  ['group_22',['group',['../grp_8h.html#a76f2d5422fe2b946cb3276d0fa630dbb',1,'grp.h']]],
+  ['grouping_23',['grouping',['../structlconv.html#a46e468755a823be50de20f36be5ff2be',1,'lconv']]],
+  ['grp_2eh_24',['grp.h',['../grp_8h.html',1,'']]]
 ];

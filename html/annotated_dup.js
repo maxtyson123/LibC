@@ -17,6 +17,7 @@ var annotated_dup =
     [ "FileTreeWalk", "structFileTreeWalk.html", "structFileTreeWalk" ],
     [ "flock", "structflock.html", "structflock" ],
     [ "Glob", "structGlob.html", "structGlob" ],
+    [ "Group", "structGroup.html", "structGroup" ],
     [ "in6_addr", "structin6__addr.html", "structin6__addr" ],
     [ "IntegerMaxDivision", "structIntegerMaxDivision.html", null ],
     [ "InternetAddress", "structInternetAddress.html", "structInternetAddress" ],
