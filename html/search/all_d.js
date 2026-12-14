@@ -22,5 +22,7 @@ var searchData=
   ['o_5fwronly_19',['O_WRONLY',['../fcntl_8h.html#a11b644a8526139c4cc1850dac1271ced',1,'fcntl.h']]],
   ['off_5ft_20',['off_t',['../types_8h.html#a2cb84cf5f02a29b7e8f237ff151a9225',1,'types.h']]],
   ['offsetof_21',['offsetof',['../stddef_8h.html#afd049f7ad59dbe455f460807475c2841',1,'stddef.h']]],
-  ['own_20platform_22',['Add your own platform',['../index.html#autotoc_md5',1,'']]]
+  ['or_22',['or',['../iso646_8h.html#a339a611d7f9dc3a59c359f0da7beaf3c',1,'iso646.h']]],
+  ['or_5feq_23',['or_eq',['../iso646_8h.html#af9a6651edab0aa85f17e27f24741479f',1,'iso646.h']]],
+  ['own_20platform_24',['Add your own platform',['../index.html#autotoc_md5',1,'']]]
 ];
