@@ -19,5 +19,6 @@ var searchData=
   ['lio_5fnowait_16',['LIO_NOWAIT',['../aio_8h.html#aed8f2a06da21fad02bfc0e5749a8ecca',1,'aio.h']]],
   ['lio_5fread_17',['LIO_READ',['../aio_8h.html#a72369fbe46a0e1632afb1eac1340ae76',1,'aio.h']]],
   ['lio_5fwait_18',['LIO_WAIT',['../aio_8h.html#a6643367cfb016dbacaef01c4ef3706b0',1,'aio.h']]],
-  ['lio_5fwrite_19',['LIO_WRITE',['../aio_8h.html#a6e4b2bc060140597b36585a5568ce071',1,'aio.h']]]
+  ['lio_5fwrite_19',['LIO_WRITE',['../aio_8h.html#a6e4b2bc060140597b36585a5568ce071',1,'aio.h']]],
+  ['little_5fendian_20',['LITTLE_ENDIAN',['../endian_8h.html#a8782a401fbf55261460863fc2f8df1ce',1,'endian.h']]]
 ];

@@ -34,8 +34,9 @@ var searchData=
   ['lio_5fwait_31',['LIO_WAIT',['../aio_8h.html#a6643367cfb016dbacaef01c4ef3706b0',1,'aio.h']]],
   ['lio_5fwrite_32',['LIO_WRITE',['../aio_8h.html#a6e4b2bc060140597b36585a5568ce071',1,'aio.h']]],
   ['list_33',['Todo List',['../todo.html',1,'']]],
-  ['lldiv_5ft_34',['lldiv_t',['../stdlib_8h.html#a8172e1949cc8c3d69dd274a93b46a851',1,'stdlib.h']]],
-  ['locale_2ec_35',['locale.c',['../locale_8c.html',1,'']]],
-  ['locale_2eh_36',['locale.h',['../locale_8h.html',1,'']]],
-  ['locale_5ft_37',['locale_t',['../locale_8h.html#a16a75be88853bb7f23b4aafb5fe805ac',1,'locale.h']]]
+  ['little_5fendian_34',['LITTLE_ENDIAN',['../endian_8h.html#a8782a401fbf55261460863fc2f8df1ce',1,'endian.h']]],
+  ['lldiv_5ft_35',['lldiv_t',['../stdlib_8h.html#a8172e1949cc8c3d69dd274a93b46a851',1,'stdlib.h']]],
+  ['locale_2ec_36',['locale.c',['../locale_8c.html',1,'']]],
+  ['locale_2eh_37',['locale.h',['../locale_8h.html',1,'']]],
+  ['locale_5ft_38',['locale_t',['../locale_8h.html#a16a75be88853bb7f23b4aafb5fe805ac',1,'locale.h']]]
 ];

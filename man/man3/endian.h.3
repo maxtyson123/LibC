@@ -1,0 +1,112 @@
+.TH "include/endian.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/endian.h \- System endianness\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <stdint\&.h>\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBLITTLE_ENDIAN\fP   1234"
+.br
+.RI "Little-endian byte order constant\&. "
+.ti -1c
+.RI "#define \fBBIG_ENDIAN\fP   4321"
+.br
+.RI "Big-endian byte order constant\&. "
+.ti -1c
+.RI "#define \fBBYTE_ORDER\fP   \fBLITTLE_ENDIAN\fP"
+.br
+.RI "Host byte order (little-endian)\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "uint16_t \fBbe16toh\fP (uint16_t)"
+.br
+.ti -1c
+.RI "uint32_t \fBbe32toh\fP (uint32_t)"
+.br
+.ti -1c
+.RI "uint64_t \fBbe64toh\fP (uint64_t)"
+.br
+.ti -1c
+.RI "uint16_t \fBhtobe16\fP (uint16_t)"
+.br
+.ti -1c
+.RI "uint32_t \fBhtobe32\fP (uint32_t)"
+.br
+.ti -1c
+.RI "uint64_t \fBhtobe64\fP (uint64_t)"
+.br
+.ti -1c
+.RI "uint16_t \fBhtole16\fP (uint16_t)"
+.br
+.ti -1c
+.RI "uint32_t \fBhtole32\fP (uint32_t)"
+.br
+.ti -1c
+.RI "uint64_t \fBhtole64\fP (uint64_t)"
+.br
+.ti -1c
+.RI "uint16_t \fBle16toh\fP (uint16_t)"
+.br
+.ti -1c
+.RI "uint32_t \fBle32toh\fP (uint32_t)"
+.br
+.ti -1c
+.RI "uint64_t \fBle64toh\fP (uint64_t)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+System endianness\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+14 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBendian\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define BIG_ENDIAN   4321"
+
+.PP
+Big-endian byte order constant\&. 
+.PP
+Definition at line \fB20\fP of file \fBendian\&.h\fP\&.
+.SS "#define BYTE_ORDER   \fBLITTLE_ENDIAN\fP"
+
+.PP
+Host byte order (little-endian)\&. 
+.PP
+Definition at line \fB25\fP of file \fBendian\&.h\fP\&.
+.SS "#define LITTLE_ENDIAN   1234"
+
+.PP
+Little-endian byte order constant\&. 
+.PP
+Definition at line \fB17\fP of file \fBendian\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.
