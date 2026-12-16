@@ -1,0 +1,100 @@
+.TH "include/libintl.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/libintl.h \- Dynamic linking\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <limits\&.h>\fP
+.br
+\fR#include <locale\&.h>\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBTEXTDOMAINMAX\fP   \fBTEXTDOMAIN_MAX\fP"
+.br
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "char * \fBbindtextdomain\fP (const char *, const char *)"
+.br
+.ti -1c
+.RI "char * \fBbind_textdomain_codeset\fP (const char *, const char *)"
+.br
+.ti -1c
+.RI "char * \fBdcgettext\fP (const char *, const char *, int)"
+.br
+.ti -1c
+.RI "char * \fBdcgettext_l\fP (const char *, const char *, int, \fBlocale_t\fP)"
+.br
+.ti -1c
+.RI "char * \fBdcngettext\fP (const char *, const char *, const char *, unsigned long int, int)"
+.br
+.ti -1c
+.RI "char * \fBdcngettext_l\fP (const char *, const char *, const char *, unsigned long int, int, \fBlocale_t\fP)"
+.br
+.ti -1c
+.RI "char * \fBdgettext\fP (const char *, const char *)"
+.br
+.ti -1c
+.RI "char * \fBdgettext_l\fP (const char *, const char *, \fBlocale_t\fP)"
+.br
+.ti -1c
+.RI "char * \fBdngettext\fP (const char *, const char *, const char *, unsigned long int)"
+.br
+.ti -1c
+.RI "char * \fBdngettext_l\fP (const char *, const char *, const char *, unsigned long int, \fBlocale_t\fP)"
+.br
+.ti -1c
+.RI "char * \fBgettext\fP (const char *)"
+.br
+.ti -1c
+.RI "char * \fBgettext_l\fP (const char *, \fBlocale_t\fP)"
+.br
+.ti -1c
+.RI "char * \fBngettext\fP (const char *, const char *, unsigned long int)"
+.br
+.ti -1c
+.RI "char * \fBngettext_l\fP (const char *, const char *, unsigned long int, \fBlocale_t\fP)"
+.br
+.ti -1c
+.RI "char * \fBtextdomain\fP (const char *)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Dynamic linking\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+14 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBlibintl\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define TEXTDOMAINMAX   \fBTEXTDOMAIN_MAX\fP"
+
+.PP
+Definition at line \fB18\fP of file \fBlibintl\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

@@ -1,0 +1,1330 @@
+.TH "include/limits.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/limits.h \- Implementation-defined constants\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBAIO_LISTIO_MAX\fP   \fB_POSIX_AIO_LISTIO_MAX\fP"
+.br
+.RI "Maximum number of I/O operations in a single list I/O call supported by the implementation\&. "
+.ti -1c
+.RI "#define \fBAIO_MAX\fP   \fB_POSIX_AIO_MAX\fP"
+.br
+.RI "Maximum number of outstanding asynchronous I/O operations supported by the implementation\&. "
+.ti -1c
+.RI "#define \fBAIO_PRIO_DELTA_MAX\fP   0"
+.br
+.RI "The maximum amount by which a process can decrease its asynchronous I/O priority level from its own scheduling priority\&. "
+.ti -1c
+.RI "#define \fBARG_MAX\fP   \fB_POSIX_ARG_MAX\fP"
+.br
+.RI "Maximum length of argument to the exec functions including environment data\&. "
+.ti -1c
+.RI "#define \fBATEXIT_MAX\fP   32"
+.br
+.RI "Maximum number of functions that can be registered with atexit() or at_quick_exit() The limit shall apply independently to each function\&. "
+.ti -1c
+.RI "#define \fBCHILD_MAX\fP   \fB_POSIX_CHILD_MAX\fP"
+.br
+.RI "Maximum number of simultaneous processes per real user ID\&. "
+.ti -1c
+.RI "#define \fBDELAYTIMER_MAX\fP   \fB_POSIX_DELAYTIMER_MAX\fP"
+.br
+.RI "Maximum number of timer expiration overruns\&. "
+.ti -1c
+.RI "#define \fBHOST_NAME_MAX\fP   \fB_POSIX_HOST_NAME_MAX\fP"
+.br
+.RI "Maximum length of a host name (not including the terminating null) as returned from the gethostname() function\&. "
+.ti -1c
+.RI "#define \fBIOV_MAX\fP   \fB_XOPEN_IOV_MAX\fP"
+.br
+.RI "Maximum number of iovec structures that one process has available for use with readv() or writev()\&. "
+.ti -1c
+.RI "#define \fBLOGIN_NAME_MAX\fP   \fB_POSIX_LOGIN_NAME_MAX\fP"
+.br
+.RI "Maximum length of a login name\&. "
+.ti -1c
+.RI "#define \fBMQ_OPEN_MAX\fP   \fB_POSIX_MQ_OPEN_MAX\fP"
+.br
+.RI "The maximum number of open message queue descriptors a process may hold\&. "
+.ti -1c
+.RI "#define \fBMQ_PRIO_MAX\fP   \fB_POSIX_MQ_PRIO_MAX\fP"
+.br
+.RI "The maximum number of message priorities supported by the implementation\&. "
+.ti -1c
+.RI "#define \fBOPEN_MAX\fP   \fB_POSIX_OPEN_MAX\fP"
+.br
+.RI "A value one greater than the maximum value that the system may assign to a newly-created file descriptor\&. "
+.ti -1c
+.RI "#define \fBPAGESIZE\fP   4096"
+.br
+.RI "Size in bytes of a page\&. "
+.ti -1c
+.RI "#define \fBPAGE_SIZE\fP   \fBPAGESIZE\fP"
+.br
+.RI "Equivalent to {PAGESIZE} If either {PAGESIZE} or {PAGE_SIZE} is defined, the other is defined with the same value\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_DESTRUCTOR_ITERATIONS\fP   \fB_POSIX_THREAD_DESTRUCTOR_ITERATIONS\fP"
+.br
+.RI "Maximum number of attempts made to destroy a thread's thread-specific data values on thread exit\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_KEYS_MAX\fP   \fB_POSIX_THREAD_KEYS_MAX\fP"
+.br
+.RI "Maximum number of data keys that can be created by a process\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_STACK_MIN\fP   16384"
+.br
+.RI "Minimum size in bytes of thread stack storage\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_THREADS_MAX\fP   \fB_POSIX_THREAD_THREADS_MAX\fP"
+.br
+.RI "Maximum number of threads that can be created per process\&. "
+.ti -1c
+.RI "#define \fBRTSIG_MAX\fP   \fB_POSIX_RTSIG_MAX\fP"
+.br
+.RI "Maximum number of realtime signals reserved for application use in this implementation\&. "
+.ti -1c
+.RI "#define \fBSEM_NSEMS_MAX\fP   \fB_POSIX_SEM_NSEMS_MAX\fP"
+.br
+.RI "Maximum number of semaphores that a process may have\&. "
+.ti -1c
+.RI "#define \fBSEM_VALUE_MAX\fP   \fB_POSIX_SEM_VALUE_MAX\fP"
+.br
+.RI "Maximum value a semaphore may have\&. "
+.ti -1c
+.RI "#define \fBSIGQUEUE_MAX\fP   \fB_POSIX_SIGQUEUE_MAX\fP"
+.br
+.RI "Maximum number of queued signals that a process may send and have pending at the receiver(s) at any time\&. "
+.ti -1c
+.RI "#define \fBSS_REPL_MAX\fP   \fB_POSIX_SS_REPL_MAX\fP"
+.br
+.RI "The maximum number of replenishment operations that may be simultaneously pending for a particular sporadic server scheduler\&. "
+.ti -1c
+.RI "#define \fBSTREAM_MAX\fP   \fB_POSIX_STREAM_MAX\fP"
+.br
+.RI "Maximum number of streams that one process can have open at one time If defined, it has the same value as {FOPEN_MAX}\&. "
+.ti -1c
+.RI "#define \fBSYMLOOP_MAX\fP   \fB_POSIX_SYMLOOP_MAX\fP"
+.br
+.RI "Maximum number of symbolic links that can be reliably traversed in the resolution of a pathname in the absence of a loop\&. "
+.ti -1c
+.RI "#define \fBTIMER_MAX\fP   \fB_POSIX_TIMER_MAX\fP"
+.br
+.RI "Maximum number of timers per process supported by the implementation\&. "
+.ti -1c
+.RI "#define \fBTTY_NAME_MAX\fP   \fB_POSIX_TTY_NAME_MAX\fP"
+.br
+.RI "Maximum length of terminal device name\&. "
+.ti -1c
+.RI "#define \fBTZNAME_MAX\fP   \fB_POSIX_TZNAME_MAX\fP"
+.br
+.RI "Maximum number of bytes supported for the name of a timezone (not of the TZ variable)\&. "
+.ti -1c
+.RI "#define \fBFILESIZEBITS\fP   64"
+.br
+.RI "Minimum number of bits needed to represent, as a signed integer value, the maximum size of a regular file allowed in the specified directory\&. "
+.ti -1c
+.RI "#define \fBLINK_MAX\fP   \fB_POSIX_LINK_MAX\fP"
+.br
+.RI "Maximum number of links to a single file\&. "
+.ti -1c
+.RI "#define \fBMAX_CANON\fP   \fB_POSIX_MAX_CANON\fP"
+.br
+.RI "Maximum number of bytes in a terminal canonical input line\&. "
+.ti -1c
+.RI "#define \fBMAX_INPUT\fP   \fB_POSIX_MAX_INPUT\fP"
+.br
+.RI "Maximum number of bytes for which space is available in a terminal input queue; therefore, the maximum number of bytes a conforming application may require to be typed as input before reading them\&. "
+.ti -1c
+.RI "#define \fBNAME_MAX\fP   \fB_XOPEN_NAME_MAX\fP"
+.br
+.RI "Maximum number of bytes in a filename (not including the terminating null of a filename string)\&. "
+.ti -1c
+.RI "#define \fBPATH_MAX\fP   \fB_XOPEN_PATH_MAX\fP"
+.br
+.RI "Maximum number of bytes the implementation stores as a pathname in a user-supplied buffer of unspecified size, including the terminating null character Minimum number the implementation shall accept as the maximum number of bytes in a pathname\&. "
+.ti -1c
+.RI "#define \fBPIPE_BUF\fP   \fB_POSIX_PIPE_BUF\fP"
+.br
+.RI "Maximum number of bytes that is guaranteed to be atomic when writing to a pipe\&. "
+.ti -1c
+.RI "#define \fBPOSIX_ALLOC_SIZE_MIN\fP   \fBPAGESIZE\fP"
+.br
+.RI "Minimum number of bytes of storage actually allocated for any portion of a file\&. "
+.ti -1c
+.RI "#define \fBPOSIX_REC_INCR_XFER_SIZE\fP   \fBPAGESIZE\fP"
+.br
+.RI "Recommended increment for file transfer sizes between the {POSIX_REC_MIN_XFER_SIZE} and {POSIX_REC_MAX_XFER_SIZE} values\&. "
+.ti -1c
+.RI "#define \fBPOSIX_REC_MAX_XFER_SIZE\fP   \fBPAGESIZE\fP"
+.br
+.RI "Maximum recommended file transfer size\&. "
+.ti -1c
+.RI "#define \fBPOSIX_REC_MIN_XFER_SIZE\fP   \fBPAGESIZE\fP"
+.br
+.RI "Minimum recommended file transfer size\&. "
+.ti -1c
+.RI "#define \fBPOSIX_REC_XFER_ALIGN\fP   \fBPAGESIZE\fP"
+.br
+.RI "Recommended file transfer buffer alignment\&. "
+.ti -1c
+.RI "#define \fBSYMLINK_MAX\fP   \fB_POSIX_SYMLINK_MAX\fP"
+.br
+.RI "Maximum number of bytes in a symbolic link\&. "
+.ti -1c
+.RI "#define \fBTEXTDOMAIN_MAX\fP   (\fB_XOPEN_NAME_MAX\fP \- 3)"
+.br
+.RI "Maximum length of a text domain name, not including the terminating null byte\&. "
+.ti -1c
+.RI "#define \fBBC_BASE_MAX\fP   \fB_POSIX2_BC_BASE_MAX\fP"
+.br
+.RI "Maximum obase values allowed by the bc utility\&. "
+.ti -1c
+.RI "#define \fBBC_DIM_MAX\fP   \fB_POSIX2_BC_DIM_MAX\fP"
+.br
+.RI "Maximum number of elements permitted in an array by the bc utility\&. "
+.ti -1c
+.RI "#define \fBBC_SCALE_MAX\fP   \fB_POSIX2_BC_SCALE_MAX\fP"
+.br
+.RI "Maximum scale value allowed by the bc utility\&. "
+.ti -1c
+.RI "#define \fBBC_STRING_MAX\fP   \fB_POSIX2_BC_STRING_MAX\fP"
+.br
+.RI "Maximum length of a string constant accepted by the bc utility\&. "
+.ti -1c
+.RI "#define \fBCHARCLASS_NAME_MAX\fP   \fB_POSIX2_CHARCLASS_NAME_MAX\fP"
+.br
+.RI "Maximum number of bytes in a character class name\&. "
+.ti -1c
+.RI "#define \fBCOLL_WEIGHTS_MAX\fP   \fB_POSIX2_COLL_WEIGHTS_MAX\fP"
+.br
+.RI "Maximum number of weights that can be assigned to an entry of the LC_COLLATE order keyword in the locale definition file\&. "
+.ti -1c
+.RI "#define \fBEXPR_NEST_MAX\fP   \fB_POSIX2_EXPR_NEST_MAX\fP"
+.br
+.RI "Maximum number of expressions that can be nested within parentheses by the expr utility\&. "
+.ti -1c
+.RI "#define \fBLINE_MAX\fP   \fB_POSIX2_LINE_MAX\fP"
+.br
+.RI "Unless otherwise noted, the maximum length, in bytes, of a utility's input line (either standard input or another file), when the utility is described as processing text files The length includes room for the trailing <newline>\&. "
+.ti -1c
+.RI "#define \fBNGROUPS_MAX\fP   \fB_POSIX_NGROUPS_MAX\fP"
+.br
+.RI "Maximum number of simultaneous supplementary group IDs per process\&. "
+.ti -1c
+.RI "#define \fBRE_DUP_MAX\fP   \fB_POSIX_RE_DUP_MAX\fP"
+.br
+.RI "Maximum number of repeated occurrences of a BRE or ERE interval expression\&. "
+.ti -1c
+.RI "#define \fB_POSIX_CLOCKRES_MIN\fP   20000000"
+.br
+.RI "The resolution of the CLOCK_REALTIME and CLOCK_MONOTONIC clocks, in nanoseconds\&. "
+.ti -1c
+.RI "#define \fB_POSIX_AIO_LISTIO_MAX\fP   2"
+.br
+.RI "The number of I/O operations that can be specified in a list I/O call\&. "
+.ti -1c
+.RI "#define \fB_POSIX_AIO_MAX\fP   1"
+.br
+.RI "The number of outstanding asynchronous I/O operations\&. "
+.ti -1c
+.RI "#define \fB_POSIX_ARG_MAX\fP   4096"
+.br
+.RI "Maximum length of argument to the exec functions including environment data\&. "
+.ti -1c
+.RI "#define \fB_POSIX_CHILD_MAX\fP   25"
+.br
+.RI "Maximum number of simultaneous processes per real user ID\&. "
+.ti -1c
+.RI "#define \fB_POSIX_DELAYTIMER_MAX\fP   32"
+.br
+.RI "The number of timer expiration overruns\&. "
+.ti -1c
+.RI "#define \fB_POSIX_HOST_NAME_MAX\fP   255"
+.br
+.RI "Maximum length of a host name (not including the terminating null) as returned from the gethostname() function\&. "
+.ti -1c
+.RI "#define \fB_POSIX_LINK_MAX\fP   8"
+.br
+.RI "Maximum number of links to a single file\&. "
+.ti -1c
+.RI "#define \fB_POSIX_LOGIN_NAME_MAX\fP   9"
+.br
+.RI "The size of the storage required for a login name, in bytes (including the terminating null)\&. "
+.ti -1c
+.RI "#define \fB_POSIX_MAX_CANON\fP   255"
+.br
+.RI "Maximum number of bytes in a terminal canonical input queue\&. "
+.ti -1c
+.RI "#define \fB_POSIX_MAX_INPUT\fP   255"
+.br
+.RI "Maximum number of bytes allowed in a terminal input queue\&. "
+.ti -1c
+.RI "#define \fB_POSIX_MQ_OPEN_MAX\fP   8"
+.br
+.RI "The number of message queues that can be open for a single process\&. "
+.ti -1c
+.RI "#define \fB_POSIX_MQ_PRIO_MAX\fP   32"
+.br
+.RI "The maximum number of message priorities supported by the implementation\&. "
+.ti -1c
+.RI "#define \fB_POSIX_NAME_MAX\fP   14"
+.br
+.RI "Maximum number of bytes in a filename (not including the terminating null of a filename string)\&. "
+.ti -1c
+.RI "#define \fB_POSIX_NGROUPS_MAX\fP   8"
+.br
+.RI "Maximum number of simultaneous supplementary group IDs per process\&. "
+.ti -1c
+.RI "#define \fB_POSIX_OPEN_MAX\fP   20"
+.br
+.RI "A value one greater than the maximum value that the system may assign to a newly-created file descriptor\&. "
+.ti -1c
+.RI "#define \fB_POSIX_PATH_MAX\fP   256"
+.br
+.RI "Minimum number the implementation shall accept as the maximum number of bytes in a pathname\&. "
+.ti -1c
+.RI "#define \fB_POSIX_PIPE_BUF\fP   512"
+.br
+.RI "Maximum number of bytes that is guaranteed to be atomic when writing to a pipe\&. "
+.ti -1c
+.RI "#define \fB_POSIX_RE_DUP_MAX\fP   255"
+.br
+.RI "Maximum number of repeated occurrences of a BRE or ERE interval expression\&. "
+.ti -1c
+.RI "#define \fB_POSIX_RTSIG_MAX\fP   8"
+.br
+.RI "The number of realtime signal numbers reserved for application use\&. "
+.ti -1c
+.RI "#define \fB_POSIX_SEM_NSEMS_MAX\fP   256"
+.br
+.RI "The number of semaphores that a process may have\&. "
+.ti -1c
+.RI "#define \fB_POSIX_SEM_VALUE_MAX\fP   32767"
+.br
+.RI "The maximum value a semaphore may have\&. "
+.ti -1c
+.RI "#define \fB_POSIX_SIGQUEUE_MAX\fP   32"
+.br
+.RI "The number of queued signals that a process may send and have pending at the receiver(s) at any time\&. "
+.ti -1c
+.RI "#define \fB_POSIX_SSIZE_MAX\fP   32767"
+.br
+.RI "The value that can be stored in an object of type ssize_t\&. "
+.ti -1c
+.RI "#define \fB_POSIX_SS_REPL_MAX\fP   4"
+.br
+.RI "The number of replenishment operations that may be simultaneously pending for a particular sporadic server scheduler\&. "
+.ti -1c
+.RI "#define \fB_POSIX_STREAM_MAX\fP   8"
+.br
+.RI "The number of streams that one process can have open at one time\&. "
+.ti -1c
+.RI "#define \fB_POSIX_SYMLINK_MAX\fP   255"
+.br
+.RI "The number of bytes in a symbolic link\&. "
+.ti -1c
+.RI "#define \fB_POSIX_SYMLOOP_MAX\fP   8"
+.br
+.RI "The number of symbolic links that can be traversed in the resolution of a pathname in the absence of a loop\&. "
+.ti -1c
+.RI "#define \fB_POSIX_THREAD_DESTRUCTOR_ITERATIONS\fP   4"
+.br
+.RI "The number of attempts made to destroy a thread's thread-specific data values on thread exit\&. "
+.ti -1c
+.RI "#define \fB_POSIX_THREAD_KEYS_MAX\fP   128"
+.br
+.RI "The number of data keys per process\&. "
+.ti -1c
+.RI "#define \fB_POSIX_THREAD_THREADS_MAX\fP   64"
+.br
+.RI "The number of threads per process\&. "
+.ti -1c
+.RI "#define \fB_POSIX_TIMER_MAX\fP   32"
+.br
+.RI "The per-process number of timers\&. "
+.ti -1c
+.RI "#define \fB_POSIX_TTY_NAME_MAX\fP   9"
+.br
+.RI "The size of the storage required for a terminal device name, in bytes (including the terminating null)\&. "
+.ti -1c
+.RI "#define \fB_POSIX_TZNAME_MAX\fP   6"
+.br
+.RI "Maximum number of bytes supported for the name of a timezone (not of the TZ variable)\&. "
+.ti -1c
+.RI "#define \fB_POSIX2_BC_BASE_MAX\fP   99"
+.br
+.RI "Maximum obase values allowed by the bc utility\&. "
+.ti -1c
+.RI "#define \fB_POSIX2_BC_DIM_MAX\fP   2048"
+.br
+.RI "Maximum number of elements permitted in an array by the bc utility\&. "
+.ti -1c
+.RI "#define \fB_POSIX2_BC_SCALE_MAX\fP   99"
+.br
+.RI "Maximum scale value allowed by the bc utility\&. "
+.ti -1c
+.RI "#define \fB_POSIX2_BC_STRING_MAX\fP   1000"
+.br
+.RI "Maximum length of a string constant accepted by the bc utility\&. "
+.ti -1c
+.RI "#define \fB_POSIX2_CHARCLASS_NAME_MAX\fP   14"
+.br
+.RI "Maximum number of bytes in a character class name\&. "
+.ti -1c
+.RI "#define \fB_POSIX2_COLL_WEIGHTS_MAX\fP   2"
+.br
+.RI "Maximum number of weights that can be assigned to an entry of the LC_COLLATE order keyword in the locale definition file\&. "
+.ti -1c
+.RI "#define \fB_POSIX2_EXPR_NEST_MAX\fP   32"
+.br
+.RI "Maximum number of expressions that can be nested within parentheses by the expr utility\&. "
+.ti -1c
+.RI "#define \fB_POSIX2_LINE_MAX\fP   2048"
+.br
+.RI "Unless otherwise noted, the maximum length, in bytes, of a utility's input line (either standard input or another file), when the utility is described as processing text files The length includes room for the trailing <newline>\&. "
+.ti -1c
+.RI "#define \fB_POSIX2_RE_DUP_MAX\fP   255"
+.br
+.RI "Maximum number of repeated occurrences of a BRE or ERE interval expression\&. "
+.ti -1c
+.RI "#define \fB_XOPEN_IOV_MAX\fP   16"
+.br
+.RI "Maximum number of iovec structures that one process has available for use with readv() or writev()\&. "
+.ti -1c
+.RI "#define \fB_XOPEN_NAME_MAX\fP   255"
+.br
+.RI "Maximum number of bytes in a filename (not including the terminating null of a filename string)\&. "
+.ti -1c
+.RI "#define \fB_XOPEN_PATH_MAX\fP   1024"
+.br
+.RI "Minimum number the implementation shall accept as the maximum number of bytes in a pathname\&. "
+.ti -1c
+.RI "#define \fBCHAR_BIT\fP   __CHAR_BIT__"
+.br
+.RI "Number of bits in a type char\&. "
+.ti -1c
+.RI "#define \fBCHAR_MAX\fP   \fBSCHAR_MAX\fP"
+.br
+.RI "Maximum value for an object of type char\&. "
+.ti -1c
+.RI "#define \fBCHAR_MIN\fP   \fBSCHAR_MIN\fP"
+.br
+.RI "Minimum value for an object of type char\&. "
+.ti -1c
+.RI "#define \fBINT_MAX\fP   __INT_MAX__"
+.br
+.RI "Maximum value for an object of type int\&. "
+.ti -1c
+.RI "#define \fBINT_MIN\fP   (\-__INT_MAX__ \- 1)"
+.br
+.RI "Minimum value for an object of type int\&. "
+.ti -1c
+.RI "#define \fBLLONG_MAX\fP   __LONG_LONG_MAX__"
+.br
+.RI "Maximum value for an object of type long long\&. "
+.ti -1c
+.RI "#define \fBLLONG_MIN\fP   (\-__LONG_LONG_MAX__ \- 1LL)"
+.br
+.RI "Minimum value for an object of type long long\&. "
+.ti -1c
+.RI "#define \fBLONG_BIT\fP   (__SIZEOF_LONG__ * __CHAR_BIT__)"
+.br
+.RI "Number of bits in an object of type long\&. "
+.ti -1c
+.RI "#define \fBLONG_MAX\fP   __LONG_MAX__"
+.br
+.RI "Maximum value for an object of type long\&. "
+.ti -1c
+.RI "#define \fBLONG_MIN\fP   (\-__LONG_MAX__ \- 1L)"
+.br
+.RI "Minimum value for an object of type long\&. "
+.ti -1c
+.RI "#define \fBMB_LEN_MAX\fP   1"
+.br
+.RI "Maximum number of bytes in a character, for any supported locale\&. "
+.ti -1c
+.RI "#define \fBSCHAR_MAX\fP   __SCHAR_MAX__"
+.br
+.RI "Maximum value for an object of type signed char\&. "
+.ti -1c
+.RI "#define \fBSCHAR_MIN\fP   (\-__SCHAR_MAX__ \- 1)"
+.br
+.RI "Minimum value for an object of type signed char\&. "
+.ti -1c
+.RI "#define \fBSHRT_MAX\fP   __SHRT_MAX__"
+.br
+.RI "Maximum value for an object of type short\&. "
+.ti -1c
+.RI "#define \fBSHRT_MIN\fP   (\-__SHRT_MAX__ \- 1)"
+.br
+.RI "Minimum value for an object of type short\&. "
+.ti -1c
+.RI "#define \fBSSIZE_MAX\fP   __PTRDIFF_MAX__"
+.br
+.RI "Maximum value for an object of type ssize_t\&. "
+.ti -1c
+.RI "#define \fBUCHAR_MAX\fP   (__SCHAR_MAX__ * 2 + 1)"
+.br
+.RI "Maximum value for an object of type unsigned char\&. "
+.ti -1c
+.RI "#define \fBUINT_MAX\fP   (__INT_MAX__ * 2U + 1U)"
+.br
+.RI "Maximum value for an object of type unsigned\&. "
+.ti -1c
+.RI "#define \fBULLONG_MAX\fP   (__LONG_LONG_MAX__ * 2ULL + 1ULL)"
+.br
+.RI "Maximum value for an object of type unsigned long long\&. "
+.ti -1c
+.RI "#define \fBULONG_MAX\fP   (__LONG_MAX__ * 2UL + 1UL)"
+.br
+.RI "Maximum value for an object of type unsigned long\&. "
+.ti -1c
+.RI "#define \fBUSHRT_MAX\fP   (__SHRT_MAX__ * 2U + 1U)"
+.br
+.RI "Maximum value for an object of type unsigned short\&. "
+.ti -1c
+.RI "#define \fBWORD_BIT\fP   (__SIZEOF_INT__ * __CHAR_BIT__)"
+.br
+.RI "Number of bits in an object of type int\&. "
+.ti -1c
+.RI "#define \fBGETENTROPY_MAX\fP   256"
+.br
+.RI "The maximum value of the length argument in calls to the getentropy() function\&. "
+.ti -1c
+.RI "#define \fBNL_ARGMAX\fP   9"
+.br
+.RI "Maximum value of n in conversion specifications using the "%n$" sequence in calls to the printf() and scanf() families of functions\&. "
+.ti -1c
+.RI "#define \fBNL_LANGMAX\fP   14"
+.br
+.RI "Maximum number of bytes in a LANG name\&. "
+.ti -1c
+.RI "#define \fBNL_MSGMAX\fP   32767"
+.br
+.RI "Maximum message number\&. "
+.ti -1c
+.RI "#define \fBNL_SETMAX\fP   255"
+.br
+.RI "Maximum set number\&. "
+.ti -1c
+.RI "#define \fBNL_TEXTMAX\fP   \fB_POSIX2_LINE_MAX\fP"
+.br
+.RI "Maximum number of bytes in a message string\&. "
+.ti -1c
+.RI "#define \fBNSIG_MAX\fP   64"
+.br
+.RI "Maximum possible return value of sysconf(_SC_NSIG) The value of {NSIG_MAX} shall be no greater than the number of signals that the sigset_t type is capable of representing, ignoring any restrictions imposed by sigfillset() or sigaddset()\&. "
+.ti -1c
+.RI "#define \fBNZERO\fP   20"
+.br
+.RI "Default process priority\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Implementation-defined constants\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+14 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBlimits\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define _POSIX2_BC_BASE_MAX   99"
+
+.PP
+Maximum obase values allowed by the bc utility\&. 
+.PP
+Definition at line \fB107\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX2_BC_DIM_MAX   2048"
+
+.PP
+Maximum number of elements permitted in an array by the bc utility\&. 
+.PP
+Definition at line \fB108\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX2_BC_SCALE_MAX   99"
+
+.PP
+Maximum scale value allowed by the bc utility\&. 
+.PP
+Definition at line \fB109\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX2_BC_STRING_MAX   1000"
+
+.PP
+Maximum length of a string constant accepted by the bc utility\&. 
+.PP
+Definition at line \fB110\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX2_CHARCLASS_NAME_MAX   14"
+
+.PP
+Maximum number of bytes in a character class name\&. 
+.PP
+Definition at line \fB111\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX2_COLL_WEIGHTS_MAX   2"
+
+.PP
+Maximum number of weights that can be assigned to an entry of the LC_COLLATE order keyword in the locale definition file\&. 
+.PP
+Definition at line \fB112\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX2_EXPR_NEST_MAX   32"
+
+.PP
+Maximum number of expressions that can be nested within parentheses by the expr utility\&. 
+.PP
+Definition at line \fB113\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX2_LINE_MAX   2048"
+
+.PP
+Unless otherwise noted, the maximum length, in bytes, of a utility's input line (either standard input or another file), when the utility is described as processing text files The length includes room for the trailing <newline>\&. 
+.PP
+Definition at line \fB114\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX2_RE_DUP_MAX   255"
+
+.PP
+Maximum number of repeated occurrences of a BRE or ERE interval expression\&. 
+.PP
+Definition at line \fB115\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_AIO_LISTIO_MAX   2"
+
+.PP
+The number of I/O operations that can be specified in a list I/O call\&. 
+.PP
+Definition at line \fB74\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_AIO_MAX   1"
+
+.PP
+The number of outstanding asynchronous I/O operations\&. 
+.PP
+Definition at line \fB75\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_ARG_MAX   4096"
+
+.PP
+Maximum length of argument to the exec functions including environment data\&. 
+.PP
+Definition at line \fB76\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_CHILD_MAX   25"
+
+.PP
+Maximum number of simultaneous processes per real user ID\&. 
+.PP
+Definition at line \fB77\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_CLOCKRES_MIN   20000000"
+
+.PP
+The resolution of the CLOCK_REALTIME and CLOCK_MONOTONIC clocks, in nanoseconds\&. 
+.PP
+Definition at line \fB72\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_DELAYTIMER_MAX   32"
+
+.PP
+The number of timer expiration overruns\&. 
+.PP
+Definition at line \fB78\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_HOST_NAME_MAX   255"
+
+.PP
+Maximum length of a host name (not including the terminating null) as returned from the gethostname() function\&. 
+.PP
+Definition at line \fB79\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_LINK_MAX   8"
+
+.PP
+Maximum number of links to a single file\&. 
+.PP
+Definition at line \fB80\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_LOGIN_NAME_MAX   9"
+
+.PP
+The size of the storage required for a login name, in bytes (including the terminating null)\&. 
+.PP
+Definition at line \fB81\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_MAX_CANON   255"
+
+.PP
+Maximum number of bytes in a terminal canonical input queue\&. 
+.PP
+Definition at line \fB82\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_MAX_INPUT   255"
+
+.PP
+Maximum number of bytes allowed in a terminal input queue\&. 
+.PP
+Definition at line \fB83\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_MQ_OPEN_MAX   8"
+
+.PP
+The number of message queues that can be open for a single process\&. 
+.PP
+Definition at line \fB84\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_MQ_PRIO_MAX   32"
+
+.PP
+The maximum number of message priorities supported by the implementation\&. 
+.PP
+Definition at line \fB85\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_NAME_MAX   14"
+
+.PP
+Maximum number of bytes in a filename (not including the terminating null of a filename string)\&. 
+.PP
+Definition at line \fB86\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_NGROUPS_MAX   8"
+
+.PP
+Maximum number of simultaneous supplementary group IDs per process\&. 
+.PP
+Definition at line \fB87\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_OPEN_MAX   20"
+
+.PP
+A value one greater than the maximum value that the system may assign to a newly-created file descriptor\&. 
+.PP
+Definition at line \fB88\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_PATH_MAX   256"
+
+.PP
+Minimum number the implementation shall accept as the maximum number of bytes in a pathname\&. 
+.PP
+Definition at line \fB89\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_PIPE_BUF   512"
+
+.PP
+Maximum number of bytes that is guaranteed to be atomic when writing to a pipe\&. 
+.PP
+Definition at line \fB90\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_RE_DUP_MAX   255"
+
+.PP
+Maximum number of repeated occurrences of a BRE or ERE interval expression\&. 
+.PP
+Definition at line \fB91\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_RTSIG_MAX   8"
+
+.PP
+The number of realtime signal numbers reserved for application use\&. 
+.PP
+Definition at line \fB92\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_SEM_NSEMS_MAX   256"
+
+.PP
+The number of semaphores that a process may have\&. 
+.PP
+Definition at line \fB93\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_SEM_VALUE_MAX   32767"
+
+.PP
+The maximum value a semaphore may have\&. 
+.PP
+Definition at line \fB94\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_SIGQUEUE_MAX   32"
+
+.PP
+The number of queued signals that a process may send and have pending at the receiver(s) at any time\&. 
+.PP
+Definition at line \fB95\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_SS_REPL_MAX   4"
+
+.PP
+The number of replenishment operations that may be simultaneously pending for a particular sporadic server scheduler\&. 
+.PP
+Definition at line \fB97\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_SSIZE_MAX   32767"
+
+.PP
+The value that can be stored in an object of type ssize_t\&. 
+.PP
+Definition at line \fB96\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_STREAM_MAX   8"
+
+.PP
+The number of streams that one process can have open at one time\&. 
+.PP
+Definition at line \fB98\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_SYMLINK_MAX   255"
+
+.PP
+The number of bytes in a symbolic link\&. 
+.PP
+Definition at line \fB99\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_SYMLOOP_MAX   8"
+
+.PP
+The number of symbolic links that can be traversed in the resolution of a pathname in the absence of a loop\&. 
+.PP
+Definition at line \fB100\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_THREAD_DESTRUCTOR_ITERATIONS   4"
+
+.PP
+The number of attempts made to destroy a thread's thread-specific data values on thread exit\&. 
+.PP
+Definition at line \fB101\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_THREAD_KEYS_MAX   128"
+
+.PP
+The number of data keys per process\&. 
+.PP
+Definition at line \fB102\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_THREAD_THREADS_MAX   64"
+
+.PP
+The number of threads per process\&. 
+.PP
+Definition at line \fB103\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_TIMER_MAX   32"
+
+.PP
+The per-process number of timers\&. 
+.PP
+Definition at line \fB104\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_TTY_NAME_MAX   9"
+
+.PP
+The size of the storage required for a terminal device name, in bytes (including the terminating null)\&. 
+.PP
+Definition at line \fB105\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _POSIX_TZNAME_MAX   6"
+
+.PP
+Maximum number of bytes supported for the name of a timezone (not of the TZ variable)\&. 
+.PP
+Definition at line \fB106\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _XOPEN_IOV_MAX   16"
+
+.PP
+Maximum number of iovec structures that one process has available for use with readv() or writev()\&. 
+.PP
+Definition at line \fB116\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _XOPEN_NAME_MAX   255"
+
+.PP
+Maximum number of bytes in a filename (not including the terminating null of a filename string)\&. 
+.PP
+Definition at line \fB117\fP of file \fBlimits\&.h\fP\&.
+.SS "#define _XOPEN_PATH_MAX   1024"
+
+.PP
+Minimum number the implementation shall accept as the maximum number of bytes in a pathname\&. 
+.PP
+Definition at line \fB118\fP of file \fBlimits\&.h\fP\&.
+.SS "#define AIO_LISTIO_MAX   \fB_POSIX_AIO_LISTIO_MAX\fP"
+
+.PP
+Maximum number of I/O operations in a single list I/O call supported by the implementation\&. 
+.PP
+Definition at line \fB16\fP of file \fBlimits\&.h\fP\&.
+.SS "#define AIO_MAX   \fB_POSIX_AIO_MAX\fP"
+
+.PP
+Maximum number of outstanding asynchronous I/O operations supported by the implementation\&. 
+.PP
+Definition at line \fB17\fP of file \fBlimits\&.h\fP\&.
+.SS "#define AIO_PRIO_DELTA_MAX   0"
+
+.PP
+The maximum amount by which a process can decrease its asynchronous I/O priority level from its own scheduling priority\&. 
+.PP
+Definition at line \fB18\fP of file \fBlimits\&.h\fP\&.
+.SS "#define ARG_MAX   \fB_POSIX_ARG_MAX\fP"
+
+.PP
+Maximum length of argument to the exec functions including environment data\&. 
+.PP
+Definition at line \fB19\fP of file \fBlimits\&.h\fP\&.
+.SS "#define ATEXIT_MAX   32"
+
+.PP
+Maximum number of functions that can be registered with atexit() or at_quick_exit() The limit shall apply independently to each function\&. 
+.PP
+Definition at line \fB20\fP of file \fBlimits\&.h\fP\&.
+.SS "#define BC_BASE_MAX   \fB_POSIX2_BC_BASE_MAX\fP"
+
+.PP
+Maximum obase values allowed by the bc utility\&. 
+.PP
+Definition at line \fB61\fP of file \fBlimits\&.h\fP\&.
+.SS "#define BC_DIM_MAX   \fB_POSIX2_BC_DIM_MAX\fP"
+
+.PP
+Maximum number of elements permitted in an array by the bc utility\&. 
+.PP
+Definition at line \fB62\fP of file \fBlimits\&.h\fP\&.
+.SS "#define BC_SCALE_MAX   \fB_POSIX2_BC_SCALE_MAX\fP"
+
+.PP
+Maximum scale value allowed by the bc utility\&. 
+.PP
+Definition at line \fB63\fP of file \fBlimits\&.h\fP\&.
+.SS "#define BC_STRING_MAX   \fB_POSIX2_BC_STRING_MAX\fP"
+
+.PP
+Maximum length of a string constant accepted by the bc utility\&. 
+.PP
+Definition at line \fB64\fP of file \fBlimits\&.h\fP\&.
+.SS "#define CHAR_BIT   __CHAR_BIT__"
+
+.PP
+Number of bits in a type char\&. 
+.PP
+Definition at line \fB120\fP of file \fBlimits\&.h\fP\&.
+.SS "#define CHAR_MAX   \fBSCHAR_MAX\fP"
+
+.PP
+Maximum value for an object of type char\&. 
+.PP
+Definition at line \fB125\fP of file \fBlimits\&.h\fP\&.
+.SS "#define CHAR_MIN   \fBSCHAR_MIN\fP"
+
+.PP
+Minimum value for an object of type char\&. 
+.PP
+Definition at line \fB126\fP of file \fBlimits\&.h\fP\&.
+.SS "#define CHARCLASS_NAME_MAX   \fB_POSIX2_CHARCLASS_NAME_MAX\fP"
+
+.PP
+Maximum number of bytes in a character class name\&. 
+.PP
+Definition at line \fB65\fP of file \fBlimits\&.h\fP\&.
+.SS "#define CHILD_MAX   \fB_POSIX_CHILD_MAX\fP"
+
+.PP
+Maximum number of simultaneous processes per real user ID\&. 
+.PP
+Definition at line \fB21\fP of file \fBlimits\&.h\fP\&.
+.SS "#define COLL_WEIGHTS_MAX   \fB_POSIX2_COLL_WEIGHTS_MAX\fP"
+
+.PP
+Maximum number of weights that can be assigned to an entry of the LC_COLLATE order keyword in the locale definition file\&. 
+.PP
+Definition at line \fB66\fP of file \fBlimits\&.h\fP\&.
+.SS "#define DELAYTIMER_MAX   \fB_POSIX_DELAYTIMER_MAX\fP"
+
+.PP
+Maximum number of timer expiration overruns\&. 
+.PP
+Definition at line \fB22\fP of file \fBlimits\&.h\fP\&.
+.SS "#define EXPR_NEST_MAX   \fB_POSIX2_EXPR_NEST_MAX\fP"
+
+.PP
+Maximum number of expressions that can be nested within parentheses by the expr utility\&. 
+.PP
+Definition at line \fB67\fP of file \fBlimits\&.h\fP\&.
+.SS "#define FILESIZEBITS   64"
+
+.PP
+Minimum number of bits needed to represent, as a signed integer value, the maximum size of a regular file allowed in the specified directory\&. 
+.PP
+Definition at line \fB46\fP of file \fBlimits\&.h\fP\&.
+.SS "#define GETENTROPY_MAX   256"
+
+.PP
+The maximum value of the length argument in calls to the getentropy() function\&. 
+.PP
+Definition at line \fB148\fP of file \fBlimits\&.h\fP\&.
+.SS "#define HOST_NAME_MAX   \fB_POSIX_HOST_NAME_MAX\fP"
+
+.PP
+Maximum length of a host name (not including the terminating null) as returned from the gethostname() function\&. 
+.PP
+Definition at line \fB23\fP of file \fBlimits\&.h\fP\&.
+.SS "#define INT_MAX   __INT_MAX__"
+
+.PP
+Maximum value for an object of type int\&. 
+.PP
+Definition at line \fB128\fP of file \fBlimits\&.h\fP\&.
+.SS "#define INT_MIN   (\-__INT_MAX__ \- 1)"
+
+.PP
+Minimum value for an object of type int\&. 
+.PP
+Definition at line \fB129\fP of file \fBlimits\&.h\fP\&.
+.SS "#define IOV_MAX   \fB_XOPEN_IOV_MAX\fP"
+
+.PP
+Maximum number of iovec structures that one process has available for use with readv() or writev()\&. 
+.PP
+Definition at line \fB24\fP of file \fBlimits\&.h\fP\&.
+.SS "#define LINE_MAX   \fB_POSIX2_LINE_MAX\fP"
+
+.PP
+Unless otherwise noted, the maximum length, in bytes, of a utility's input line (either standard input or another file), when the utility is described as processing text files The length includes room for the trailing <newline>\&. 
+.PP
+Definition at line \fB68\fP of file \fBlimits\&.h\fP\&.
+.SS "#define LINK_MAX   \fB_POSIX_LINK_MAX\fP"
+
+.PP
+Maximum number of links to a single file\&. 
+.PP
+Definition at line \fB47\fP of file \fBlimits\&.h\fP\&.
+.SS "#define LLONG_MAX   __LONG_LONG_MAX__"
+
+.PP
+Maximum value for an object of type long long\&. 
+.PP
+Definition at line \fB130\fP of file \fBlimits\&.h\fP\&.
+.SS "#define LLONG_MIN   (\-__LONG_LONG_MAX__ \- 1LL)"
+
+.PP
+Minimum value for an object of type long long\&. 
+.PP
+Definition at line \fB131\fP of file \fBlimits\&.h\fP\&.
+.SS "#define LOGIN_NAME_MAX   \fB_POSIX_LOGIN_NAME_MAX\fP"
+
+.PP
+Maximum length of a login name\&. 
+.PP
+Definition at line \fB25\fP of file \fBlimits\&.h\fP\&.
+.SS "#define LONG_BIT   (__SIZEOF_LONG__ * __CHAR_BIT__)"
+
+.PP
+Number of bits in an object of type long\&. 
+.PP
+Definition at line \fB132\fP of file \fBlimits\&.h\fP\&.
+.SS "#define LONG_MAX   __LONG_MAX__"
+
+.PP
+Maximum value for an object of type long\&. 
+.PP
+Definition at line \fB133\fP of file \fBlimits\&.h\fP\&.
+.SS "#define LONG_MIN   (\-__LONG_MAX__ \- 1L)"
+
+.PP
+Minimum value for an object of type long\&. 
+.PP
+Definition at line \fB134\fP of file \fBlimits\&.h\fP\&.
+.SS "#define MAX_CANON   \fB_POSIX_MAX_CANON\fP"
+
+.PP
+Maximum number of bytes in a terminal canonical input line\&. 
+.PP
+Definition at line \fB48\fP of file \fBlimits\&.h\fP\&.
+.SS "#define MAX_INPUT   \fB_POSIX_MAX_INPUT\fP"
+
+.PP
+Maximum number of bytes for which space is available in a terminal input queue; therefore, the maximum number of bytes a conforming application may require to be typed as input before reading them\&. 
+.PP
+Definition at line \fB49\fP of file \fBlimits\&.h\fP\&.
+.SS "#define MB_LEN_MAX   1"
+
+.PP
+Maximum number of bytes in a character, for any supported locale\&. 
+.PP
+Definition at line \fB135\fP of file \fBlimits\&.h\fP\&.
+.SS "#define MQ_OPEN_MAX   \fB_POSIX_MQ_OPEN_MAX\fP"
+
+.PP
+The maximum number of open message queue descriptors a process may hold\&. 
+.PP
+Definition at line \fB26\fP of file \fBlimits\&.h\fP\&.
+.SS "#define MQ_PRIO_MAX   \fB_POSIX_MQ_PRIO_MAX\fP"
+
+.PP
+The maximum number of message priorities supported by the implementation\&. 
+.PP
+Definition at line \fB27\fP of file \fBlimits\&.h\fP\&.
+.SS "#define NAME_MAX   \fB_XOPEN_NAME_MAX\fP"
+
+.PP
+Maximum number of bytes in a filename (not including the terminating null of a filename string)\&. 
+.PP
+Definition at line \fB50\fP of file \fBlimits\&.h\fP\&.
+.SS "#define NGROUPS_MAX   \fB_POSIX_NGROUPS_MAX\fP"
+
+.PP
+Maximum number of simultaneous supplementary group IDs per process\&. 
+.PP
+Definition at line \fB69\fP of file \fBlimits\&.h\fP\&.
+.SS "#define NL_ARGMAX   9"
+
+.PP
+Maximum value of n in conversion specifications using the "%n$" sequence in calls to the printf() and scanf() families of functions\&. 
+.PP
+Definition at line \fB149\fP of file \fBlimits\&.h\fP\&.
+.SS "#define NL_LANGMAX   14"
+
+.PP
+Maximum number of bytes in a LANG name\&. 
+.PP
+Definition at line \fB150\fP of file \fBlimits\&.h\fP\&.
+.SS "#define NL_MSGMAX   32767"
+
+.PP
+Maximum message number\&. 
+.PP
+Definition at line \fB151\fP of file \fBlimits\&.h\fP\&.
+.SS "#define NL_SETMAX   255"
+
+.PP
+Maximum set number\&. 
+.PP
+Definition at line \fB152\fP of file \fBlimits\&.h\fP\&.
+.SS "#define NL_TEXTMAX   \fB_POSIX2_LINE_MAX\fP"
+
+.PP
+Maximum number of bytes in a message string\&. 
+.PP
+Definition at line \fB153\fP of file \fBlimits\&.h\fP\&.
+.SS "#define NSIG_MAX   64"
+
+.PP
+Maximum possible return value of sysconf(_SC_NSIG) The value of {NSIG_MAX} shall be no greater than the number of signals that the sigset_t type is capable of representing, ignoring any restrictions imposed by sigfillset() or sigaddset()\&. 
+.PP
+Definition at line \fB154\fP of file \fBlimits\&.h\fP\&.
+.SS "#define NZERO   20"
+
+.PP
+Default process priority\&. 
+.PP
+Definition at line \fB155\fP of file \fBlimits\&.h\fP\&.
+.SS "#define OPEN_MAX   \fB_POSIX_OPEN_MAX\fP"
+
+.PP
+A value one greater than the maximum value that the system may assign to a newly-created file descriptor\&. 
+.PP
+Definition at line \fB28\fP of file \fBlimits\&.h\fP\&.
+.SS "#define PAGE_SIZE   \fBPAGESIZE\fP"
+
+.PP
+Equivalent to {PAGESIZE} If either {PAGESIZE} or {PAGE_SIZE} is defined, the other is defined with the same value\&. 
+.PP
+Definition at line \fB30\fP of file \fBlimits\&.h\fP\&.
+.SS "#define PAGESIZE   4096"
+
+.PP
+Size in bytes of a page\&. 
+.PP
+Definition at line \fB29\fP of file \fBlimits\&.h\fP\&.
+.SS "#define PATH_MAX   \fB_XOPEN_PATH_MAX\fP"
+
+.PP
+Maximum number of bytes the implementation stores as a pathname in a user-supplied buffer of unspecified size, including the terminating null character Minimum number the implementation shall accept as the maximum number of bytes in a pathname\&. 
+.PP
+Definition at line \fB51\fP of file \fBlimits\&.h\fP\&.
+.SS "#define PIPE_BUF   \fB_POSIX_PIPE_BUF\fP"
+
+.PP
+Maximum number of bytes that is guaranteed to be atomic when writing to a pipe\&. 
+.PP
+Definition at line \fB52\fP of file \fBlimits\&.h\fP\&.
+.SS "#define POSIX_ALLOC_SIZE_MIN   \fBPAGESIZE\fP"
+
+.PP
+Minimum number of bytes of storage actually allocated for any portion of a file\&. 
+.PP
+Definition at line \fB53\fP of file \fBlimits\&.h\fP\&.
+.SS "#define POSIX_REC_INCR_XFER_SIZE   \fBPAGESIZE\fP"
+
+.PP
+Recommended increment for file transfer sizes between the {POSIX_REC_MIN_XFER_SIZE} and {POSIX_REC_MAX_XFER_SIZE} values\&. 
+.PP
+Definition at line \fB54\fP of file \fBlimits\&.h\fP\&.
+.SS "#define POSIX_REC_MAX_XFER_SIZE   \fBPAGESIZE\fP"
+
+.PP
+Maximum recommended file transfer size\&. 
+.PP
+Definition at line \fB55\fP of file \fBlimits\&.h\fP\&.
+.SS "#define POSIX_REC_MIN_XFER_SIZE   \fBPAGESIZE\fP"
+
+.PP
+Minimum recommended file transfer size\&. 
+.PP
+Definition at line \fB56\fP of file \fBlimits\&.h\fP\&.
+.SS "#define POSIX_REC_XFER_ALIGN   \fBPAGESIZE\fP"
+
+.PP
+Recommended file transfer buffer alignment\&. 
+.PP
+Definition at line \fB57\fP of file \fBlimits\&.h\fP\&.
+.SS "#define PTHREAD_DESTRUCTOR_ITERATIONS   \fB_POSIX_THREAD_DESTRUCTOR_ITERATIONS\fP"
+
+.PP
+Maximum number of attempts made to destroy a thread's thread-specific data values on thread exit\&. 
+.PP
+Definition at line \fB31\fP of file \fBlimits\&.h\fP\&.
+.SS "#define PTHREAD_KEYS_MAX   \fB_POSIX_THREAD_KEYS_MAX\fP"
+
+.PP
+Maximum number of data keys that can be created by a process\&. 
+.PP
+Definition at line \fB32\fP of file \fBlimits\&.h\fP\&.
+.SS "#define PTHREAD_STACK_MIN   16384"
+
+.PP
+Minimum size in bytes of thread stack storage\&. 
+.PP
+Definition at line \fB33\fP of file \fBlimits\&.h\fP\&.
+.SS "#define PTHREAD_THREADS_MAX   \fB_POSIX_THREAD_THREADS_MAX\fP"
+
+.PP
+Maximum number of threads that can be created per process\&. 
+.PP
+Definition at line \fB34\fP of file \fBlimits\&.h\fP\&.
+.SS "#define RE_DUP_MAX   \fB_POSIX_RE_DUP_MAX\fP"
+
+.PP
+Maximum number of repeated occurrences of a BRE or ERE interval expression\&. 
+.PP
+Definition at line \fB70\fP of file \fBlimits\&.h\fP\&.
+.SS "#define RTSIG_MAX   \fB_POSIX_RTSIG_MAX\fP"
+
+.PP
+Maximum number of realtime signals reserved for application use in this implementation\&. 
+.PP
+Definition at line \fB35\fP of file \fBlimits\&.h\fP\&.
+.SS "#define SCHAR_MAX   __SCHAR_MAX__"
+
+.PP
+Maximum value for an object of type signed char\&. 
+.PP
+Definition at line \fB136\fP of file \fBlimits\&.h\fP\&.
+.SS "#define SCHAR_MIN   (\-__SCHAR_MAX__ \- 1)"
+
+.PP
+Minimum value for an object of type signed char\&. 
+.PP
+Definition at line \fB137\fP of file \fBlimits\&.h\fP\&.
+.SS "#define SEM_NSEMS_MAX   \fB_POSIX_SEM_NSEMS_MAX\fP"
+
+.PP
+Maximum number of semaphores that a process may have\&. 
+.PP
+Definition at line \fB36\fP of file \fBlimits\&.h\fP\&.
+.SS "#define SEM_VALUE_MAX   \fB_POSIX_SEM_VALUE_MAX\fP"
+
+.PP
+Maximum value a semaphore may have\&. 
+.PP
+Definition at line \fB37\fP of file \fBlimits\&.h\fP\&.
+.SS "#define SHRT_MAX   __SHRT_MAX__"
+
+.PP
+Maximum value for an object of type short\&. 
+.PP
+Definition at line \fB138\fP of file \fBlimits\&.h\fP\&.
+.SS "#define SHRT_MIN   (\-__SHRT_MAX__ \- 1)"
+
+.PP
+Minimum value for an object of type short\&. 
+.PP
+Definition at line \fB139\fP of file \fBlimits\&.h\fP\&.
+.SS "#define SIGQUEUE_MAX   \fB_POSIX_SIGQUEUE_MAX\fP"
+
+.PP
+Maximum number of queued signals that a process may send and have pending at the receiver(s) at any time\&. 
+.PP
+Definition at line \fB38\fP of file \fBlimits\&.h\fP\&.
+.SS "#define SS_REPL_MAX   \fB_POSIX_SS_REPL_MAX\fP"
+
+.PP
+The maximum number of replenishment operations that may be simultaneously pending for a particular sporadic server scheduler\&. 
+.PP
+Definition at line \fB39\fP of file \fBlimits\&.h\fP\&.
+.SS "#define SSIZE_MAX   __PTRDIFF_MAX__"
+
+.PP
+Maximum value for an object of type ssize_t\&. 
+.PP
+Definition at line \fB140\fP of file \fBlimits\&.h\fP\&.
+.SS "#define STREAM_MAX   \fB_POSIX_STREAM_MAX\fP"
+
+.PP
+Maximum number of streams that one process can have open at one time If defined, it has the same value as {FOPEN_MAX}\&. 
+.PP
+Definition at line \fB40\fP of file \fBlimits\&.h\fP\&.
+.SS "#define SYMLINK_MAX   \fB_POSIX_SYMLINK_MAX\fP"
+
+.PP
+Maximum number of bytes in a symbolic link\&. 
+.PP
+Definition at line \fB58\fP of file \fBlimits\&.h\fP\&.
+.SS "#define SYMLOOP_MAX   \fB_POSIX_SYMLOOP_MAX\fP"
+
+.PP
+Maximum number of symbolic links that can be reliably traversed in the resolution of a pathname in the absence of a loop\&. 
+.PP
+Definition at line \fB41\fP of file \fBlimits\&.h\fP\&.
+.SS "#define TEXTDOMAIN_MAX   (\fB_XOPEN_NAME_MAX\fP \- 3)"
+
+.PP
+Maximum length of a text domain name, not including the terminating null byte\&. 
+.PP
+Definition at line \fB59\fP of file \fBlimits\&.h\fP\&.
+.SS "#define TIMER_MAX   \fB_POSIX_TIMER_MAX\fP"
+
+.PP
+Maximum number of timers per process supported by the implementation\&. 
+.PP
+Definition at line \fB42\fP of file \fBlimits\&.h\fP\&.
+.SS "#define TTY_NAME_MAX   \fB_POSIX_TTY_NAME_MAX\fP"
+
+.PP
+Maximum length of terminal device name\&. 
+.PP
+Definition at line \fB43\fP of file \fBlimits\&.h\fP\&.
+.SS "#define TZNAME_MAX   \fB_POSIX_TZNAME_MAX\fP"
+
+.PP
+Maximum number of bytes supported for the name of a timezone (not of the TZ variable)\&. 
+.PP
+Definition at line \fB44\fP of file \fBlimits\&.h\fP\&.
+.SS "#define UCHAR_MAX   (__SCHAR_MAX__ * 2 + 1)"
+
+.PP
+Maximum value for an object of type unsigned char\&. 
+.PP
+Definition at line \fB141\fP of file \fBlimits\&.h\fP\&.
+.SS "#define UINT_MAX   (__INT_MAX__ * 2U + 1U)"
+
+.PP
+Maximum value for an object of type unsigned\&. 
+.PP
+Definition at line \fB142\fP of file \fBlimits\&.h\fP\&.
+.SS "#define ULLONG_MAX   (__LONG_LONG_MAX__ * 2ULL + 1ULL)"
+
+.PP
+Maximum value for an object of type unsigned long long\&. 
+.PP
+Definition at line \fB143\fP of file \fBlimits\&.h\fP\&.
+.SS "#define ULONG_MAX   (__LONG_MAX__ * 2UL + 1UL)"
+
+.PP
+Maximum value for an object of type unsigned long\&. 
+.PP
+Definition at line \fB144\fP of file \fBlimits\&.h\fP\&.
+.SS "#define USHRT_MAX   (__SHRT_MAX__ * 2U + 1U)"
+
+.PP
+Maximum value for an object of type unsigned short\&. 
+.PP
+Definition at line \fB145\fP of file \fBlimits\&.h\fP\&.
+.SS "#define WORD_BIT   (__SIZEOF_INT__ * __CHAR_BIT__)"
+
+.PP
+Number of bits in an object of type int\&. 
+.PP
+Definition at line \fB146\fP of file \fBlimits\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

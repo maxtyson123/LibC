@@ -1,9 +1,23 @@
 var searchData=
 [
-  ['radixchar_0',['RADIXCHAR',['../langinfo_8h.html#aacff21c642554a4532af70279f0963eb',1,'langinfo.h']]],
-  ['rand_5fmax_1',['RAND_MAX',['../stdlib_8h.html#a690f251553b39fd4f31894826141b61a',1,'stdlib.h']]],
-  ['rtld_5fglobal_2',['RTLD_GLOBAL',['../dlfcn_8h.html#ace65454279c135fe5e6168d456c31263',1,'dlfcn.h']]],
-  ['rtld_5flazy_3',['RTLD_LAZY',['../dlfcn_8h.html#a5c83709ee3bd7d316f8f47e122f3be20',1,'dlfcn.h']]],
-  ['rtld_5flocal_4',['RTLD_LOCAL',['../dlfcn_8h.html#a233010260f7e61c5dab09e2bca10a590',1,'dlfcn.h']]],
-  ['rtld_5fnow_5',['RTLD_NOW',['../dlfcn_8h.html#a98a6517467cf7d1dd27d6c6dce78a6cf',1,'dlfcn.h']]]
+  ['page_5fsize_0',['PAGE_SIZE',['../limits_8h.html#a7d467c1d283fdfa1f2081ba1e0d01b6e',1,'limits.h']]],
+  ['pagesize_1',['PAGESIZE',['../limits_8h.html#a519adc2af3ba06a8f0548b6690050a89',1,'limits.h']]],
+  ['path_5fmax_2',['PATH_MAX',['../limits_8h.html#ae688d728e1acdfe5988c7db45d6f0166',1,'limits.h']]],
+  ['pipe_5fbuf_3',['PIPE_BUF',['../limits_8h.html#ad2c1c798d36bdba42d5f4d50da5ae200',1,'limits.h']]],
+  ['pm_5fstr_4',['PM_STR',['../langinfo_8h.html#a2f30dfa74cc97514f9896390e689d43e',1,'langinfo.h']]],
+  ['posix_5falloc_5fsize_5fmin_5',['POSIX_ALLOC_SIZE_MIN',['../limits_8h.html#aa9c42ba60b7eac67360d9804a99e8bba',1,'limits.h']]],
+  ['posix_5ffadv_5fdontneed_6',['POSIX_FADV_DONTNEED',['../fcntl_8h.html#a088883d3ba2ef3135e249427b897c650',1,'fcntl.h']]],
+  ['posix_5ffadv_5fnoreuse_7',['POSIX_FADV_NOREUSE',['../fcntl_8h.html#a4e3faf88d9b26f7cff31148b4f484149',1,'fcntl.h']]],
+  ['posix_5ffadv_5fnormal_8',['POSIX_FADV_NORMAL',['../fcntl_8h.html#afa2732611a1cf71fcf542361a97a4745',1,'fcntl.h']]],
+  ['posix_5ffadv_5frandom_9',['POSIX_FADV_RANDOM',['../fcntl_8h.html#aae17e2b1aa1265c588e04df5ec81c3d1',1,'fcntl.h']]],
+  ['posix_5ffadv_5fsequential_10',['POSIX_FADV_SEQUENTIAL',['../fcntl_8h.html#a997e00c0569d307a3f01a2f21517ee84',1,'fcntl.h']]],
+  ['posix_5ffadv_5fwillneed_11',['POSIX_FADV_WILLNEED',['../fcntl_8h.html#a4ba20512b0198da87b7d5176767ec29e',1,'fcntl.h']]],
+  ['posix_5frec_5fincr_5fxfer_5fsize_12',['POSIX_REC_INCR_XFER_SIZE',['../limits_8h.html#a9d04829540462d79aa8751d230987d8b',1,'limits.h']]],
+  ['posix_5frec_5fmax_5fxfer_5fsize_13',['POSIX_REC_MAX_XFER_SIZE',['../limits_8h.html#a17269b771b87209b99c9698c782f0d9b',1,'limits.h']]],
+  ['posix_5frec_5fmin_5fxfer_5fsize_14',['POSIX_REC_MIN_XFER_SIZE',['../limits_8h.html#a3dae40a21514758cfd61dfb8f159c6f4',1,'limits.h']]],
+  ['posix_5frec_5fxfer_5falign_15',['POSIX_REC_XFER_ALIGN',['../limits_8h.html#a40069c33a92e401df7b3b09d1e65ce55',1,'limits.h']]],
+  ['pthread_5fdestructor_5fiterations_16',['PTHREAD_DESTRUCTOR_ITERATIONS',['../limits_8h.html#a1d96b13a4ba5975d724c5fe13788a957',1,'limits.h']]],
+  ['pthread_5fkeys_5fmax_17',['PTHREAD_KEYS_MAX',['../limits_8h.html#a0a23e66e087bcf5c253b9b2746f19a64',1,'limits.h']]],
+  ['pthread_5fstack_5fmin_18',['PTHREAD_STACK_MIN',['../limits_8h.html#a8b3dc1c5c1a165d6143b1dce950e8266',1,'limits.h']]],
+  ['pthread_5fthreads_5fmax_19',['PTHREAD_THREADS_MAX',['../limits_8h.html#ab8f25dec585d6255fcf40b67db66c1c5',1,'limits.h']]]
 ];
