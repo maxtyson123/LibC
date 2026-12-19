@@ -1,0 +1,108 @@
+.TH "include/mqueue.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/mqueue.h \- Realtime message queues\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <sys/types\&.h>\fP
+.br
+\fR#include <time\&.h>\fP
+.br
+\fR#include <signal\&.h>\fP
+.br
+\fR#include <fcntl\&.h>\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "struct \fBmq_attr\fP"
+.br
+.RI "The attributes of a message queue\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef struct \fBmq_attr\fP \fBmq_attr_t\fP"
+.br
+.RI "Alais for \fBmq_attr\fP\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBmq_close\fP (\fBmqd_t\fP)"
+.br
+.ti -1c
+.RI "int \fBmq_getattr\fP (\fBmqd_t\fP, struct \fBmq_attr\fP *)"
+.br
+.ti -1c
+.RI "int \fBmq_notify\fP (\fBmqd_t\fP, const struct \fBsigevent\fP *)"
+.br
+.ti -1c
+.RI "\fBmqd_t\fP \fBmq_open\fP (const char *, int,\&.\&.\&.)"
+.br
+.ti -1c
+.RI "ssize_t \fBmq_receive\fP (\fBmqd_t\fP, char *, \fBsize_t\fP, unsigned *)"
+.br
+.ti -1c
+.RI "int \fBmq_send\fP (\fBmqd_t\fP, const char *, \fBsize_t\fP, unsigned)"
+.br
+.ti -1c
+.RI "int \fBmq_setattr\fP (\fBmqd_t\fP, const struct \fBmq_attr\fP *restrict, struct \fBmq_attr\fP *restrict)"
+.br
+.ti -1c
+.RI "ssize_t \fBmq_timedreceive\fP (\fBmqd_t\fP, char *restrict, \fBsize_t\fP, unsigned *restrict, const struct \fBtimespec\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBmq_timedsend\fP (\fBmqd_t\fP, const char *, \fBsize_t\fP, unsigned, const struct \fBtimespec\fP *)"
+.br
+.ti -1c
+.RI "int \fBmq_unlink\fP (const char *)"
+.br
+.in -1c
+.SS "Variables"
+
+.in +1c
+.ti -1c
+.RI "CPP_START typedef int \fBmqd_t\fP"
+.br
+.RI "Message queue descriptor\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Realtime message queues\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+19 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBmqueue\&.h\fP\&.
+.SH "Variable Documentation"
+.PP 
+.SS "CPP_START typedef int mqd_t"
+
+.PP
+Message queue descriptor\&. 
+.PP
+Definition at line \fB20\fP of file \fBmqueue\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.
