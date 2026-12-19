@@ -1,0 +1,1301 @@
+.TH "include/math.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/math.h \- Mathematical declarations\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBfpclassify\fP(x)"
+.br
+.RI "Classify real-floating expression x\&. "
+.ti -1c
+.RI "#define \fBisfinite\fP(x)"
+.br
+.RI "Test whether real-floating expression x is finite\&. "
+.ti -1c
+.RI "#define \fBisgreater\fP(x,  y)"
+.br
+.RI "Test whether x > y without raising exceptions\&. "
+.ti -1c
+.RI "#define \fBisgreaterequal\fP(x,  y)"
+.br
+.RI "Test whether x >= y without raising exceptions\&. "
+.ti -1c
+.RI "#define \fBisinf\fP(x)"
+.br
+.RI "Test whether real-floating expression x is infinite\&. "
+.ti -1c
+.RI "#define \fBisless\fP(x,  y)"
+.br
+.RI "Test whether x < y without raising exceptions\&. "
+.ti -1c
+.RI "#define \fBislessequal\fP(x,  y)"
+.br
+.RI "Test whether x <= y without raising exceptions\&. "
+.ti -1c
+.RI "#define \fBislessgreater\fP(x,  y)"
+.br
+.RI "Test whether x < y or x > y without raising exceptions\&. "
+.ti -1c
+.RI "#define \fBisnan\fP(x)"
+.br
+.RI "Test whether real-floating expression x is NaN\&. "
+.ti -1c
+.RI "#define \fBisnormal\fP(x)"
+.br
+.RI "Test whether real-floating expression x is normal\&. "
+.ti -1c
+.RI "#define \fBisunordered\fP(x,  y)"
+.br
+.RI "Test whether x and y are unordered without raising exceptions\&. "
+.ti -1c
+.RI "#define \fBsignbit\fP(x)"
+.br
+.RI "Test the sign bit of real-floating expression x\&. "
+.ti -1c
+.RI "#define \fBM_E\fP   0x1\&.5bf0a8b145769p+1"
+.br
+.RI "Value of e\&. "
+.ti -1c
+.RI "#define \fBM_El\fP   0x1\&.5bf0a8b145769p+1L"
+.br
+.RI "Value of e\&. "
+.ti -1c
+.RI "#define \fBM_EGAMMA\fP   0x1\&.2788cfc6fb619p\-2"
+.br
+.RI "Value of gamma\&. "
+.ti -1c
+.RI "#define \fBM_EGAMMAl\fP   0x1\&.2788cfc6fb619p\-2L"
+.br
+.RI "Value of gammaEuler-Mascheroni constant\&. "
+.ti -1c
+.RI "#define \fBM_LOG2E\fP   0x1\&.71547652b82fep+0"
+.br
+.RI "Value of log_2 e\&. "
+.ti -1c
+.RI "#define \fBM_LOG2El\fP   0x1\&.71547652b82fep+0L"
+.br
+.RI "Value of log_2 e\&. "
+.ti -1c
+.RI "#define \fBM_LOG10E\fP   0x1\&.bcb7b1526e50ep\-2"
+.br
+.RI "Value of log_10 e\&. "
+.ti -1c
+.RI "#define \fBM_LOG10El\fP   0x1\&.bcb7b1526e50ep\-2L"
+.br
+.RI "Value of log_10 e\&. "
+.ti -1c
+.RI "#define \fBM_LN2\fP   0x1\&.62e42fefa39efp\-1"
+.br
+.RI "Value of log_e 2\&. "
+.ti -1c
+.RI "#define \fBM_LN2l\fP   0x1\&.62e42fefa39efp\-1L"
+.br
+.RI "Value of log_e 2\&. "
+.ti -1c
+.RI "#define \fBM_LN10\fP   0x1\&.26bb1bbb55516p+1"
+.br
+.RI "Value of log_e 10\&. "
+.ti -1c
+.RI "#define \fBM_LN10l\fP   0x1\&.26bb1bbb55516p+1L"
+.br
+.RI "Value of log_e 10\&. "
+.ti -1c
+.RI "#define \fBM_PHI\fP   0x1\&.9e3779b97f4a8p+0"
+.br
+.RI "Value of phi, (1 + sqrt(5)) / 2 golden ratio constant\&. "
+.ti -1c
+.RI "#define \fBM_PHIl\fP   0x1\&.9e3779b97f4a8p+0L"
+.br
+.RI "Value of phi, (1 + sqrt(5)) / 2 golden ratio constant\&. "
+.ti -1c
+.RI "#define \fBM_PI\fP   0x1\&.921fb54442d18p+1"
+.br
+.RI "Value of pi\&. "
+.ti -1c
+.RI "#define \fBM_PIl\fP   0x1\&.921fb54442d18p+1L"
+.br
+.RI "Value of pi\&. "
+.ti -1c
+.RI "#define \fBM_PI_2\fP   0x1\&.921fb54442d18p+0"
+.br
+.RI "Value of pi / 2\&. "
+.ti -1c
+.RI "#define \fBM_PI_2l\fP   0x1\&.921fb54442d18p+0L"
+.br
+.RI "Value of pi / 2\&. "
+.ti -1c
+.RI "#define \fBM_PI_4\fP   0x1\&.921fb54442d18p\-1"
+.br
+.RI "Value of pi / 4\&. "
+.ti -1c
+.RI "#define \fBM_PI_4l\fP   0x1\&.921fb54442d18p\-1L"
+.br
+.RI "Value of pi / 4\&. "
+.ti -1c
+.RI "#define \fBM_1_PI\fP   0x1\&.45f306dc9c883p\-2"
+.br
+.RI "Value of 1 / pi\&. "
+.ti -1c
+.RI "#define \fBM_1_PIl\fP   0x1\&.45f306dc9c883p\-2L"
+.br
+.RI "Value of 1 / pi\&. "
+.ti -1c
+.RI "#define \fBM_1_SQRTPI\fP   0x1\&.20dd750429b6dp\-1"
+.br
+.RI "Value of 1 / sqrt(pi)\&. "
+.ti -1c
+.RI "#define \fBM_1_SQRTPIl\fP   0x1\&.20dd750429b6dp\-1L"
+.br
+.RI "Value of 1 / sqrt(pi)\&. "
+.ti -1c
+.RI "#define \fBM_2_PI\fP   0x1\&.45f306dc9c883p\-1"
+.br
+.RI "Value of 2 / pi\&. "
+.ti -1c
+.RI "#define \fBM_2_PIl\fP   0x1\&.45f306dc9c883p\-1L"
+.br
+.RI "Value of 2 / pi\&. "
+.ti -1c
+.RI "#define \fBM_2_SQRTPI\fP   0x1\&.20dd750429b6dp+0"
+.br
+.RI "Value of 2 / sqrt(pi)\&. "
+.ti -1c
+.RI "#define \fBM_2_SQRTPIl\fP   0x1\&.20dd750429b6dp+0L"
+.br
+.RI "Value of 2 / sqrt(pi)\&. "
+.ti -1c
+.RI "#define \fBM_SQRT2\fP   0x1\&.6a09e667f3bcdp+0"
+.br
+.RI "Value of sqrt(2)\&. "
+.ti -1c
+.RI "#define \fBM_SQRT2l\fP   0x1\&.6a09e667f3bcdp+0L"
+.br
+.RI "Value of sqrt(2)\&. "
+.ti -1c
+.RI "#define \fBM_SQRT3\fP   0x1\&.bb67ae8584caap+0"
+.br
+.RI "Value of sqrt(3)\&. "
+.ti -1c
+.RI "#define \fBM_SQRT3l\fP   0x1\&.bb67ae8584caap+0L"
+.br
+.RI "Value of sqrt(3)\&. "
+.ti -1c
+.RI "#define \fBM_SQRT1_2\fP   0x1\&.6a09e667f3bcdp\-1"
+.br
+.RI "Value of 1 / sqrt(2)\&. "
+.ti -1c
+.RI "#define \fBM_SQRT1_2l\fP   0x1\&.6a09e667f3bcdp\-1L"
+.br
+.RI "Value of 1 / sqrt(2)\&. "
+.ti -1c
+.RI "#define \fBM_SQRT1_3\fP   0x1\&.279a74590331cp\-1"
+.br
+.RI "Value of 1 / sqrt(3)\&. "
+.ti -1c
+.RI "#define \fBM_SQRT1_3l\fP   0x1\&.279a74590331cp\-1L"
+.br
+.RI "Value of 1 / sqrt(3)\&. "
+.ti -1c
+.RI "#define \fBHUGE_VAL\fP   __builtin_huge_val()"
+.br
+.RI "A positive double constant expression, not necessarily representable as a float\&. "
+.ti -1c
+.RI "#define \fBHUGE_VALF\fP   __builtin_huge_valf()"
+.br
+.RI "A positive float constant expression\&. "
+.ti -1c
+.RI "#define \fBHUGE_VALL\fP   __builtin_huge_vall()"
+.br
+.RI "A positive long double constant expression\&. "
+.ti -1c
+.RI "#define \fBINFINITY\fP   __builtin_inff()"
+.br
+.RI "A constant expression of type float representing positive or unsigned infinity, if available; else a positive constant of type float that overflows at translation time\&. "
+.ti -1c
+.RI "#define \fBNAN\fP   __builtin_nanf('')"
+.br
+.RI "A constant expression of type float representing a quiet NaN\&. "
+.ti -1c
+.RI "#define \fBFP_INFINITE\fP   1"
+.br
+.RI "Floating-point classification for infinite values\&. "
+.ti -1c
+.RI "#define \fBFP_NAN\fP   2"
+.br
+.RI "Floating-point classification for NaN values\&. "
+.ti -1c
+.RI "#define \fBFP_NORMAL\fP   3"
+.br
+.RI "Floating-point classification for normal values\&. "
+.ti -1c
+.RI "#define \fBFP_SUBNORMAL\fP   4"
+.br
+.RI "Floating-point classification for subnormal values\&. "
+.ti -1c
+.RI "#define \fBFP_ZERO\fP   0"
+.br
+.RI "Floating-point classification for zero values\&. "
+.ti -1c
+.RI "#define \fBFP_ILOGB0\fP   \fBINT_MIN\fP"
+.br
+.RI "Returned by ilogb() when argument is zero\&. "
+.ti -1c
+.RI "#define \fBFP_ILOGBNAN\fP   \fBINT_MAX\fP"
+.br
+.RI "Returned by ilogb() when argument is NaN\&. "
+.ti -1c
+.RI "#define \fBMATH_ERRNO\fP   1"
+.br
+.RI "Math error reporting uses errno\&. "
+.ti -1c
+.RI "#define \fBMATH_ERREXCEPT\fP   2"
+.br
+.RI "Math error reporting uses floating-point exceptions\&. "
+.ti -1c
+.RI "#define \fBmath_errhandling\fP   (\fBMATH_ERRNO\fP | \fBMATH_ERREXCEPT\fP)"
+.br
+.RI "Active math error handling mechanisms\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef double \fBdouble_t\fP"
+.br
+.RI "Real-floating type at least as wide as double, and at least as wide as float_t\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "double \fBacos\fP (double)"
+.br
+.ti -1c
+.RI "float \fBacosf\fP (float)"
+.br
+.ti -1c
+.RI "double \fBacosh\fP (double)"
+.br
+.ti -1c
+.RI "float \fBacoshf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBacoshl\fP (long double)"
+.br
+.ti -1c
+.RI "long double \fBacosl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBasin\fP (double)"
+.br
+.ti -1c
+.RI "float \fBasinf\fP (float)"
+.br
+.ti -1c
+.RI "double \fBasinh\fP (double)"
+.br
+.ti -1c
+.RI "float \fBasinhf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBasinhl\fP (long double)"
+.br
+.ti -1c
+.RI "long double \fBasinl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBatan\fP (double)"
+.br
+.ti -1c
+.RI "double \fBatan2\fP (double, double)"
+.br
+.ti -1c
+.RI "float \fBatan2f\fP (float, float)"
+.br
+.ti -1c
+.RI "long double \fBatan2l\fP (long double, long double)"
+.br
+.ti -1c
+.RI "float \fBatanf\fP (float)"
+.br
+.ti -1c
+.RI "double \fBatanh\fP (double)"
+.br
+.ti -1c
+.RI "float \fBatanhf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBatanhl\fP (long double)"
+.br
+.ti -1c
+.RI "long double \fBatanl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBcbrt\fP (double)"
+.br
+.ti -1c
+.RI "float \fBcbrtf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBcbrtl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBceil\fP (double)"
+.br
+.ti -1c
+.RI "float \fBceilf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBceill\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBcopysign\fP (double, double)"
+.br
+.ti -1c
+.RI "float \fBcopysignf\fP (float, float)"
+.br
+.ti -1c
+.RI "long double \fBcopysignl\fP (long double, long double)"
+.br
+.ti -1c
+.RI "double \fBcos\fP (double)"
+.br
+.ti -1c
+.RI "float \fBcosf\fP (float)"
+.br
+.ti -1c
+.RI "double \fBcosh\fP (double)"
+.br
+.ti -1c
+.RI "float \fBcoshf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBcoshl\fP (long double)"
+.br
+.ti -1c
+.RI "long double \fBcosl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBerf\fP (double)"
+.br
+.ti -1c
+.RI "double \fBerfc\fP (double)"
+.br
+.ti -1c
+.RI "float \fBerfcf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBerfcl\fP (long double)"
+.br
+.ti -1c
+.RI "float \fBerff\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBerfl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBexp\fP (double)"
+.br
+.ti -1c
+.RI "double \fBexp2\fP (double)"
+.br
+.ti -1c
+.RI "float \fBexp2f\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBexp2l\fP (long double)"
+.br
+.ti -1c
+.RI "float \fBexpf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBexpl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBexpm1\fP (double)"
+.br
+.ti -1c
+.RI "float \fBexpm1f\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBexpm1l\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBfabs\fP (double)"
+.br
+.ti -1c
+.RI "float \fBfabsf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBfabsl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBfdim\fP (double, double)"
+.br
+.ti -1c
+.RI "float \fBfdimf\fP (float, float)"
+.br
+.ti -1c
+.RI "long double \fBfdiml\fP (long double, long double)"
+.br
+.ti -1c
+.RI "double \fBfloor\fP (double)"
+.br
+.ti -1c
+.RI "float \fBfloorf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBfloorl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBfma\fP (double, double, double)"
+.br
+.ti -1c
+.RI "float \fBfmaf\fP (float, float, float)"
+.br
+.ti -1c
+.RI "long double \fBfmal\fP (long double, long double, long double)"
+.br
+.ti -1c
+.RI "double \fBfmax\fP (double, double)"
+.br
+.ti -1c
+.RI "float \fBfmaxf\fP (float, float)"
+.br
+.ti -1c
+.RI "long double \fBfmaxl\fP (long double, long double)"
+.br
+.ti -1c
+.RI "double \fBfmin\fP (double, double)"
+.br
+.ti -1c
+.RI "float \fBfminf\fP (float, float)"
+.br
+.ti -1c
+.RI "long double \fBfminl\fP (long double, long double)"
+.br
+.ti -1c
+.RI "double \fBfmod\fP (double, double)"
+.br
+.ti -1c
+.RI "float \fBfmodf\fP (float, float)"
+.br
+.ti -1c
+.RI "long double \fBfmodl\fP (long double, long double)"
+.br
+.ti -1c
+.RI "double \fBfrexp\fP (double, int *)"
+.br
+.ti -1c
+.RI "float \fBfrexpf\fP (float, int *)"
+.br
+.ti -1c
+.RI "long double \fBfrexpl\fP (long double, int *)"
+.br
+.ti -1c
+.RI "double \fBhypot\fP (double, double)"
+.br
+.ti -1c
+.RI "float \fBhypotf\fP (float, float)"
+.br
+.ti -1c
+.RI "long double \fBhypotl\fP (long double, long double)"
+.br
+.ti -1c
+.RI "int \fBilogb\fP (double)"
+.br
+.ti -1c
+.RI "int \fBilogbf\fP (float)"
+.br
+.ti -1c
+.RI "int \fBilogbl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBj0\fP (double)"
+.br
+.ti -1c
+.RI "double \fBj1\fP (double)"
+.br
+.ti -1c
+.RI "double \fBjn\fP (int, double)"
+.br
+.ti -1c
+.RI "double \fBldexp\fP (double, int)"
+.br
+.ti -1c
+.RI "float \fBldexpf\fP (float, int)"
+.br
+.ti -1c
+.RI "long double \fBldexpl\fP (long double, int)"
+.br
+.ti -1c
+.RI "double \fBlgamma\fP (double)"
+.br
+.ti -1c
+.RI "float \fBlgammaf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBlgammal\fP (long double)"
+.br
+.ti -1c
+.RI "long long \fBllrint\fP (double)"
+.br
+.ti -1c
+.RI "long long \fBllrintf\fP (float)"
+.br
+.ti -1c
+.RI "long long \fBllrintl\fP (long double)"
+.br
+.ti -1c
+.RI "long long \fBllround\fP (double)"
+.br
+.ti -1c
+.RI "long long \fBllroundf\fP (float)"
+.br
+.ti -1c
+.RI "long long \fBllroundl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBlog\fP (double)"
+.br
+.ti -1c
+.RI "double \fBlog10\fP (double)"
+.br
+.ti -1c
+.RI "float \fBlog10f\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBlog10l\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBlog1p\fP (double)"
+.br
+.ti -1c
+.RI "float \fBlog1pf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBlog1pl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBlog2\fP (double)"
+.br
+.ti -1c
+.RI "float \fBlog2f\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBlog2l\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBlogb\fP (double)"
+.br
+.ti -1c
+.RI "float \fBlogbf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBlogbl\fP (long double)"
+.br
+.ti -1c
+.RI "float \fBlogf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBlogl\fP (long double)"
+.br
+.ti -1c
+.RI "long \fBlrint\fP (double)"
+.br
+.ti -1c
+.RI "long \fBlrintf\fP (float)"
+.br
+.ti -1c
+.RI "long \fBlrintl\fP (long double)"
+.br
+.ti -1c
+.RI "long \fBlround\fP (double)"
+.br
+.ti -1c
+.RI "long \fBlroundf\fP (float)"
+.br
+.ti -1c
+.RI "long \fBlroundl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBmodf\fP (double, double *)"
+.br
+.ti -1c
+.RI "float \fBmodff\fP (float, float *)"
+.br
+.ti -1c
+.RI "long double \fBmodfl\fP (long double, long double *)"
+.br
+.ti -1c
+.RI "double \fBnan\fP (const char *)"
+.br
+.ti -1c
+.RI "float \fBnanf\fP (const char *)"
+.br
+.ti -1c
+.RI "long double \fBnanl\fP (const char *)"
+.br
+.ti -1c
+.RI "double \fBnearbyint\fP (double)"
+.br
+.ti -1c
+.RI "float \fBnearbyintf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBnearbyintl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBnextafter\fP (double, double)"
+.br
+.ti -1c
+.RI "float \fBnextafterf\fP (float, float)"
+.br
+.ti -1c
+.RI "long double \fBnextafterl\fP (long double, long double)"
+.br
+.ti -1c
+.RI "double \fBnexttoward\fP (double, long double)"
+.br
+.ti -1c
+.RI "float \fBnexttowardf\fP (float, long double)"
+.br
+.ti -1c
+.RI "long double \fBnexttowardl\fP (long double, long double)"
+.br
+.ti -1c
+.RI "double \fBpow\fP (double, double)"
+.br
+.ti -1c
+.RI "float \fBpowf\fP (float, float)"
+.br
+.ti -1c
+.RI "long double \fBpowl\fP (long double, long double)"
+.br
+.ti -1c
+.RI "double \fBremainder\fP (double, double)"
+.br
+.ti -1c
+.RI "float \fBremainderf\fP (float, float)"
+.br
+.ti -1c
+.RI "long double \fBremainderl\fP (long double, long double)"
+.br
+.ti -1c
+.RI "double \fBremquo\fP (double, double, int *)"
+.br
+.ti -1c
+.RI "float \fBremquof\fP (float, float, int *)"
+.br
+.ti -1c
+.RI "long double \fBremquol\fP (long double, long double, int *)"
+.br
+.ti -1c
+.RI "double \fBrint\fP (double)"
+.br
+.ti -1c
+.RI "float \fBrintf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBrintl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBround\fP (double)"
+.br
+.ti -1c
+.RI "float \fBroundf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBroundl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBscalbln\fP (double, long)"
+.br
+.ti -1c
+.RI "float \fBscalblnf\fP (float, long)"
+.br
+.ti -1c
+.RI "long double \fBscalblnl\fP (long double, long)"
+.br
+.ti -1c
+.RI "double \fBscalbn\fP (double, int)"
+.br
+.ti -1c
+.RI "float \fBscalbnf\fP (float, int)"
+.br
+.ti -1c
+.RI "long double \fBscalbnl\fP (long double, int)"
+.br
+.ti -1c
+.RI "double \fBsin\fP (double)"
+.br
+.ti -1c
+.RI "float \fBsinf\fP (float)"
+.br
+.ti -1c
+.RI "double \fBsinh\fP (double)"
+.br
+.ti -1c
+.RI "float \fBsinhf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBsinhl\fP (long double)"
+.br
+.ti -1c
+.RI "long double \fBsinl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBsqrt\fP (double)"
+.br
+.ti -1c
+.RI "float \fBsqrtf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBsqrtl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBtan\fP (double)"
+.br
+.ti -1c
+.RI "float \fBtanf\fP (float)"
+.br
+.ti -1c
+.RI "double \fBtanh\fP (double)"
+.br
+.ti -1c
+.RI "float \fBtanhf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBtanhl\fP (long double)"
+.br
+.ti -1c
+.RI "long double \fBtanl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBtgamma\fP (double)"
+.br
+.ti -1c
+.RI "float \fBtgammaf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBtgammal\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBtrunc\fP (double)"
+.br
+.ti -1c
+.RI "float \fBtruncf\fP (float)"
+.br
+.ti -1c
+.RI "long double \fBtruncl\fP (long double)"
+.br
+.ti -1c
+.RI "double \fBy0\fP (double)"
+.br
+.ti -1c
+.RI "double \fBy1\fP (double)"
+.br
+.ti -1c
+.RI "double \fByn\fP (int, double)"
+.br
+.in -1c
+.SS "Variables"
+
+.in +1c
+.ti -1c
+.RI "CPP_START typedef float \fBfloat_t\fP"
+.br
+.RI "Real-floating type at least as wide as float\&. "
+.ti -1c
+.RI "int \fBsigngam\fP"
+.br
+.RI "Sign of the gamma function\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Mathematical declarations\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+19 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBmath\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define FP_ILOGB0   \fBINT_MIN\fP"
+
+.PP
+Returned by ilogb() when argument is zero\&. 
+.PP
+Definition at line \fB105\fP of file \fBmath\&.h\fP\&.
+.SS "#define FP_ILOGBNAN   \fBINT_MAX\fP"
+
+.PP
+Returned by ilogb() when argument is NaN\&. 
+.PP
+Definition at line \fB106\fP of file \fBmath\&.h\fP\&.
+.SS "#define FP_INFINITE   1"
+
+.PP
+Floating-point classification for infinite values\&. 
+.PP
+Definition at line \fB87\fP of file \fBmath\&.h\fP\&.
+.SS "#define FP_NAN   2"
+
+.PP
+Floating-point classification for NaN values\&. 
+.PP
+Definition at line \fB88\fP of file \fBmath\&.h\fP\&.
+.SS "#define FP_NORMAL   3"
+
+.PP
+Floating-point classification for normal values\&. 
+.PP
+Definition at line \fB89\fP of file \fBmath\&.h\fP\&.
+.SS "#define FP_SUBNORMAL   4"
+
+.PP
+Floating-point classification for subnormal values\&. 
+.PP
+Definition at line \fB90\fP of file \fBmath\&.h\fP\&.
+.SS "#define FP_ZERO   0"
+
+.PP
+Floating-point classification for zero values\&. 
+.PP
+Definition at line \fB91\fP of file \fBmath\&.h\fP\&.
+.SS "#define fpclassify( x)"
+\fBValue:\fP
+.nf
+__builtin_fpclassify(FP_NAN, FP_INFINITE, FP_NORMAL, FP_SUBNORMAL, FP_ZERO, (x))
+.PP
+.fi
+
+.PP
+Classify real-floating expression x\&. 
+.PP
+Definition at line \fB31\fP of file \fBmath\&.h\fP\&.
+.SS "#define HUGE_VAL   __builtin_huge_val()"
+
+.PP
+A positive double constant expression, not necessarily representable as a float\&. 
+.PP
+Definition at line \fB81\fP of file \fBmath\&.h\fP\&.
+.SS "#define HUGE_VALF   __builtin_huge_valf()"
+
+.PP
+A positive float constant expression\&. 
+.PP
+Definition at line \fB82\fP of file \fBmath\&.h\fP\&.
+.SS "#define HUGE_VALL   __builtin_huge_vall()"
+
+.PP
+A positive long double constant expression\&. 
+.PP
+Definition at line \fB83\fP of file \fBmath\&.h\fP\&.
+.SS "#define INFINITY   __builtin_inff()"
+
+.PP
+A constant expression of type float representing positive or unsigned infinity, if available; else a positive constant of type float that overflows at translation time\&. 
+.PP
+Definition at line \fB84\fP of file \fBmath\&.h\fP\&.
+.SS "#define isfinite( x)"
+\fBValue:\fP
+.nf
+__builtin_isfinite((x))
+.PP
+.fi
+
+.PP
+Test whether real-floating expression x is finite\&. 
+.PP
+Definition at line \fB32\fP of file \fBmath\&.h\fP\&.
+.SS "#define isgreater( x,  y)"
+\fBValue:\fP
+.nf
+__builtin_isgreater((x), (y))
+.PP
+.fi
+
+.PP
+Test whether x > y without raising exceptions\&. 
+.PP
+Definition at line \fB33\fP of file \fBmath\&.h\fP\&.
+.SS "#define isgreaterequal( x,  y)"
+\fBValue:\fP
+.nf
+__builtin_isgreaterequal((x), (y))
+.PP
+.fi
+
+.PP
+Test whether x >= y without raising exceptions\&. 
+.PP
+Definition at line \fB34\fP of file \fBmath\&.h\fP\&.
+.SS "#define isinf( x)"
+\fBValue:\fP
+.nf
+__builtin_isinf((x))
+.PP
+.fi
+
+.PP
+Test whether real-floating expression x is infinite\&. 
+.PP
+Definition at line \fB35\fP of file \fBmath\&.h\fP\&.
+.SS "#define isless( x,  y)"
+\fBValue:\fP
+.nf
+__builtin_isless((x), (y))
+.PP
+.fi
+
+.PP
+Test whether x < y without raising exceptions\&. 
+.PP
+Definition at line \fB36\fP of file \fBmath\&.h\fP\&.
+.SS "#define islessequal( x,  y)"
+\fBValue:\fP
+.nf
+__builtin_islessequal((x), (y))
+.PP
+.fi
+
+.PP
+Test whether x <= y without raising exceptions\&. 
+.PP
+Definition at line \fB37\fP of file \fBmath\&.h\fP\&.
+.SS "#define islessgreater( x,  y)"
+\fBValue:\fP
+.nf
+__builtin_islessgreater((x), (y))
+.PP
+.fi
+
+.PP
+Test whether x < y or x > y without raising exceptions\&. 
+.PP
+Definition at line \fB38\fP of file \fBmath\&.h\fP\&.
+.SS "#define isnan( x)"
+\fBValue:\fP
+.nf
+__builtin_isnan((x))
+.PP
+.fi
+
+.PP
+Test whether real-floating expression x is NaN\&. 
+.PP
+Definition at line \fB39\fP of file \fBmath\&.h\fP\&.
+.SS "#define isnormal( x)"
+\fBValue:\fP
+.nf
+__builtin_isnormal((x))
+.PP
+.fi
+
+.PP
+Test whether real-floating expression x is normal\&. 
+.PP
+Definition at line \fB40\fP of file \fBmath\&.h\fP\&.
+.SS "#define isunordered( x,  y)"
+\fBValue:\fP
+.nf
+__builtin_isunordered((x), (y))
+.PP
+.fi
+
+.PP
+Test whether x and y are unordered without raising exceptions\&. 
+.PP
+Definition at line \fB41\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_1_PI   0x1\&.45f306dc9c883p\-2"
+
+.PP
+Value of 1 / pi\&. 
+.PP
+Definition at line \fB64\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_1_PIl   0x1\&.45f306dc9c883p\-2L"
+
+.PP
+Value of 1 / pi\&. 
+.PP
+Definition at line \fB65\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_1_SQRTPI   0x1\&.20dd750429b6dp\-1"
+
+.PP
+Value of 1 / sqrt(pi)\&. 
+.PP
+Definition at line \fB66\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_1_SQRTPIl   0x1\&.20dd750429b6dp\-1L"
+
+.PP
+Value of 1 / sqrt(pi)\&. 
+.PP
+Definition at line \fB67\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_2_PI   0x1\&.45f306dc9c883p\-1"
+
+.PP
+Value of 2 / pi\&. 
+.PP
+Definition at line \fB68\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_2_PIl   0x1\&.45f306dc9c883p\-1L"
+
+.PP
+Value of 2 / pi\&. 
+.PP
+Definition at line \fB69\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_2_SQRTPI   0x1\&.20dd750429b6dp+0"
+
+.PP
+Value of 2 / sqrt(pi)\&. 
+.PP
+Definition at line \fB70\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_2_SQRTPIl   0x1\&.20dd750429b6dp+0L"
+
+.PP
+Value of 2 / sqrt(pi)\&. 
+.PP
+Definition at line \fB71\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_E   0x1\&.5bf0a8b145769p+1"
+
+.PP
+Value of e\&. 
+.PP
+Definition at line \fB44\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_EGAMMA   0x1\&.2788cfc6fb619p\-2"
+
+.PP
+Value of gamma\&. 
+.PP
+Definition at line \fB46\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_EGAMMAl   0x1\&.2788cfc6fb619p\-2L"
+
+.PP
+Value of gammaEuler-Mascheroni constant\&. 
+.PP
+Definition at line \fB47\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_El   0x1\&.5bf0a8b145769p+1L"
+
+.PP
+Value of e\&. 
+.PP
+Definition at line \fB45\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_LN10   0x1\&.26bb1bbb55516p+1"
+
+.PP
+Value of log_e 10\&. 
+.PP
+Definition at line \fB54\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_LN10l   0x1\&.26bb1bbb55516p+1L"
+
+.PP
+Value of log_e 10\&. 
+.PP
+Definition at line \fB55\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_LN2   0x1\&.62e42fefa39efp\-1"
+
+.PP
+Value of log_e 2\&. 
+.PP
+Definition at line \fB52\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_LN2l   0x1\&.62e42fefa39efp\-1L"
+
+.PP
+Value of log_e 2\&. 
+.PP
+Definition at line \fB53\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_LOG10E   0x1\&.bcb7b1526e50ep\-2"
+
+.PP
+Value of log_10 e\&. 
+.PP
+Definition at line \fB50\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_LOG10El   0x1\&.bcb7b1526e50ep\-2L"
+
+.PP
+Value of log_10 e\&. 
+.PP
+Definition at line \fB51\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_LOG2E   0x1\&.71547652b82fep+0"
+
+.PP
+Value of log_2 e\&. 
+.PP
+Definition at line \fB48\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_LOG2El   0x1\&.71547652b82fep+0L"
+
+.PP
+Value of log_2 e\&. 
+.PP
+Definition at line \fB49\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_PHI   0x1\&.9e3779b97f4a8p+0"
+
+.PP
+Value of phi, (1 + sqrt(5)) / 2 golden ratio constant\&. 
+.PP
+Definition at line \fB56\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_PHIl   0x1\&.9e3779b97f4a8p+0L"
+
+.PP
+Value of phi, (1 + sqrt(5)) / 2 golden ratio constant\&. 
+.PP
+Definition at line \fB57\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_PI   0x1\&.921fb54442d18p+1"
+
+.PP
+Value of pi\&. 
+.PP
+Definition at line \fB58\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_PI_2   0x1\&.921fb54442d18p+0"
+
+.PP
+Value of pi / 2\&. 
+.PP
+Definition at line \fB60\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_PI_2l   0x1\&.921fb54442d18p+0L"
+
+.PP
+Value of pi / 2\&. 
+.PP
+Definition at line \fB61\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_PI_4   0x1\&.921fb54442d18p\-1"
+
+.PP
+Value of pi / 4\&. 
+.PP
+Definition at line \fB62\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_PI_4l   0x1\&.921fb54442d18p\-1L"
+
+.PP
+Value of pi / 4\&. 
+.PP
+Definition at line \fB63\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_PIl   0x1\&.921fb54442d18p+1L"
+
+.PP
+Value of pi\&. 
+.PP
+Definition at line \fB59\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_SQRT1_2   0x1\&.6a09e667f3bcdp\-1"
+
+.PP
+Value of 1 / sqrt(2)\&. 
+.PP
+Definition at line \fB76\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_SQRT1_2l   0x1\&.6a09e667f3bcdp\-1L"
+
+.PP
+Value of 1 / sqrt(2)\&. 
+.PP
+Definition at line \fB77\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_SQRT1_3   0x1\&.279a74590331cp\-1"
+
+.PP
+Value of 1 / sqrt(3)\&. 
+.PP
+Definition at line \fB78\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_SQRT1_3l   0x1\&.279a74590331cp\-1L"
+
+.PP
+Value of 1 / sqrt(3)\&. 
+.PP
+Definition at line \fB79\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_SQRT2   0x1\&.6a09e667f3bcdp+0"
+
+.PP
+Value of sqrt(2)\&. 
+.PP
+Definition at line \fB72\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_SQRT2l   0x1\&.6a09e667f3bcdp+0L"
+
+.PP
+Value of sqrt(2)\&. 
+.PP
+Definition at line \fB73\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_SQRT3   0x1\&.bb67ae8584caap+0"
+
+.PP
+Value of sqrt(3)\&. 
+.PP
+Definition at line \fB74\fP of file \fBmath\&.h\fP\&.
+.SS "#define M_SQRT3l   0x1\&.bb67ae8584caap+0L"
+
+.PP
+Value of sqrt(3)\&. 
+.PP
+Definition at line \fB75\fP of file \fBmath\&.h\fP\&.
+.SS "#define MATH_ERREXCEPT   2"
+
+.PP
+Math error reporting uses floating-point exceptions\&. 
+.PP
+Definition at line \fB109\fP of file \fBmath\&.h\fP\&.
+.SS "#define math_errhandling   (\fBMATH_ERRNO\fP | \fBMATH_ERREXCEPT\fP)"
+
+.PP
+Active math error handling mechanisms\&. 
+.PP
+Definition at line \fB111\fP of file \fBmath\&.h\fP\&.
+.SS "#define MATH_ERRNO   1"
+
+.PP
+Math error reporting uses errno\&. 
+.PP
+Definition at line \fB108\fP of file \fBmath\&.h\fP\&.
+.SS "#define NAN   __builtin_nanf('')"
+
+.PP
+A constant expression of type float representing a quiet NaN\&. 
+.PP
+Definition at line \fB85\fP of file \fBmath\&.h\fP\&.
+.SS "#define signbit( x)"
+\fBValue:\fP
+.nf
+__builtin_signbit((x))
+.PP
+.fi
+
+.PP
+Test the sign bit of real-floating expression x\&. 
+.PP
+Definition at line \fB42\fP of file \fBmath\&.h\fP\&.
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef double \fBdouble_t\fP"
+
+.PP
+Real-floating type at least as wide as double, and at least as wide as float_t\&. 
+.PP
+Definition at line \fB28\fP of file \fBmath\&.h\fP\&.
+.SH "Variable Documentation"
+.PP 
+.SS "CPP_START typedef float float_t"
+
+.PP
+Real-floating type at least as wide as float\&. 
+.PP
+Definition at line \fB27\fP of file \fBmath\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

@@ -32,6 +32,7 @@ var dir_d44c64559bbebec7f509842c48db8b23 =
     [ "libintl.h", "libintl_8h.html", null ],
     [ "limits.h", "limits_8h.html", "limits_8h" ],
     [ "locale.h", "locale_8h.html", "locale_8h" ],
+    [ "math.h", "math_8h.html", "math_8h" ],
     [ "nl_types.h", "nl__types_8h.html", "nl__types_8h" ],
     [ "platform.h", "platform_8h_source.html", null ],
     [ "signal.h", "signal_8h.html", "signal_8h" ],
