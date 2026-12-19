@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['regex_5ft_0',['regex_t',['../structregex__t.html',1,'']]],
-  ['regmatch_5ft_1',['regmatch_t',['../structregmatch__t.html',1,'']]]
+  ['passwd_0',['passwd',['../structpasswd.html',1,'']]],
+  ['pollfd_1',['pollfd',['../structpollfd.html',1,'']]],
+  ['posix_5fdent_2',['posix_dent',['../structposix__dent.html',1,'']]],
+  ['protoent_3',['protoent',['../structprotoent.html',1,'']]]
 ];

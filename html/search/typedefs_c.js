@@ -1,8 +1,7 @@
 var searchData=
 [
-  ['netent_5ft_0',['netent_t',['../netdb_8h.html#aa534137df86a5744bd38ac481de4b05a',1,'netdb.h']]],
-  ['nfds_5ft_1',['nfds_t',['../poll_8h.html#a0af7a8bdafcd5532e620a11f0d373d52',1,'poll.h']]],
-  ['nl_5fcatd_2',['nl_catd',['../nl__types_8h.html#a72658584b136111128bd521148847e71',1,'nl_types.h']]],
-  ['nl_5fitem_3',['nl_item',['../nl__types_8h.html#a3e837d7c96871f164e3c8b28159f01bc',1,'nl_types.h']]],
-  ['nlink_5ft_4',['nlink_t',['../types_8h.html#aae921edb33395034051c64191932476a',1,'types.h']]]
+  ['mcontext_5ft_0',['mcontext_t',['../signal_8h.html#ac7df60dc21a76ab73acc739e06f144b5',1,'signal.h']]],
+  ['mode_5ft_1',['mode_t',['../types_8h.html#af8f4385bb42836d1e3ad4fea9d71d1b9',1,'types.h']]],
+  ['mq_5fattr_5ft_2',['mq_attr_t',['../mqueue_8h.html#a2d278cb51168609e1f33748e40283445',1,'mqueue.h']]],
+  ['msghdr_3',['msghdr',['../socket_8h.html#a60975993d32f3b88a06d52c98f1168c2',1,'socket.h']]]
 ];

@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['messageheader_0',['MessageHeader',['../structMessageHeader.html',1,'']]],
-  ['mq_5fattr_1',['mq_attr',['../structmq__attr.html',1,'']]]
+  ['lconv_0',['lconv',['../structlconv.html',1,'']]],
+  ['linger_1',['Linger',['../structLinger.html',1,'']]],
+  ['linger_2',['linger',['../structlinger.html',1,'']]]
 ];

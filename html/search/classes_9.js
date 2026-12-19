@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['ndbmdata_0',['NDBMData',['../structNDBMData.html',1,'']]],
-  ['netent_1',['netent',['../structnetent.html',1,'']]]
+  ['messageheader_0',['MessageHeader',['../structMessageHeader.html',1,'']]],
+  ['mq_5fattr_1',['mq_attr',['../structmq__attr.html',1,'']]]
 ];

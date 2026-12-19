@@ -14,6 +14,7 @@ var annotated_dup =
     [ "AncillaryMessageHeader", "structAncillaryMessageHeader.html", "structAncillaryMessageHeader" ],
     [ "dirent", "structdirent.html", "structdirent" ],
     [ "DynamicLinkingInfo", "structDynamicLinkingInfo.html", "structDynamicLinkingInfo" ],
+    [ "entry", "structentry.html", "structentry" ],
     [ "f_owner_ex", "structf__owner__ex.html", "structf__owner__ex" ],
     [ "FileTreeWalk", "structFileTreeWalk.html", "structFileTreeWalk" ],
     [ "flock", "structflock.html", "structflock" ],

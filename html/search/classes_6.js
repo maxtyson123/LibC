@@ -1,9 +1,4 @@
 var searchData=
 [
-  ['if_5fnameindex_0',['if_nameindex',['../structif__nameindex.html',1,'']]],
-  ['in6_5faddr_1',['in6_addr',['../structin6__addr.html',1,'']]],
-  ['integermaxdivision_2',['IntegerMaxDivision',['../structIntegerMaxDivision.html',1,'']]],
-  ['internetaddress_3',['InternetAddress',['../structInternetAddress.html',1,'']]],
-  ['ipv6_5fmreq_4',['ipv6_mreq',['../structipv6__mreq.html',1,'']]],
-  ['itimerspec_5',['itimerspec',['../structitimerspec.html',1,'']]]
+  ['hostent_0',['hostent',['../structhostent.html',1,'']]]
 ];

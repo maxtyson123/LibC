@@ -1,0 +1,173 @@
+.TH "include/search.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/search.h \- Search tables\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <sys/types\&.h>\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "struct \fBentry\fP"
+.br
+.RI "Search table entry\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef struct \fBentry\fP \fBENTRY\fP"
+.br
+.RI "Alias for struct entry\&. "
+.ti -1c
+.RI "typedef void \fBposix_tnode\fP"
+.br
+.RI "Alias for void representing a tree nod\&. "
+.in -1c
+.SS "Enumerations"
+
+.in +1c
+.ti -1c
+.RI "enum \fBACTION\fP { \fBFIND\fP, \fBENTER\fP }"
+.br
+.RI "Search action for hsearch()\&. "
+.ti -1c
+.RI "enum \fBVISIT\fP { \fBpreorder\fP, \fBpostorder\fP, \fBendorder\fP, \fBleaf\fP }"
+.br
+.RI "Tree traversal visit order for twalk()\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBhcreate\fP (\fBsize_t\fP)"
+.br
+.ti -1c
+.RI "void \fBhdestroy\fP (void)"
+.br
+.ti -1c
+.RI "\fBENTRY\fP * \fBhsearch\fP (\fBENTRY\fP, \fBACTION\fP)"
+.br
+.ti -1c
+.RI "void \fBinsque\fP (void *, void *)"
+.br
+.ti -1c
+.RI "void * \fBlfind\fP (const void *, const void *, \fBsize_t\fP *, \fBsize_t\fP, int(*)(const void *, const void *))"
+.br
+.ti -1c
+.RI "void * \fBlsearch\fP (const void *, void *, \fBsize_t\fP *, \fBsize_t\fP, int(*)(const void *, const void *))"
+.br
+.ti -1c
+.RI "void \fBremque\fP (void *)"
+.br
+.ti -1c
+.RI "void * \fBtdelete\fP (const void *restrict, \fBposix_tnode\fP **restrict, int(*)(const void *, const void *))"
+.br
+.ti -1c
+.RI "\fBposix_tnode\fP * \fBtfind\fP (const void *, \fBposix_tnode\fP *const *, int(*)(const void *, const void *))"
+.br
+.ti -1c
+.RI "\fBposix_tnode\fP * \fBtsearch\fP (const void *, \fBposix_tnode\fP **, int(*)(const void *, const void *))"
+.br
+.ti -1c
+.RI "void \fBtwalk\fP (const \fBposix_tnode\fP *, void(*)(const \fBposix_tnode\fP *, \fBVISIT\fP, int))"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Search tables\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+19 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBsearch\&.h\fP\&.
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef void \fBposix_tnode\fP"
+
+.PP
+Alias for void representing a tree nod\&. 
+.PP
+Definition at line \fB56\fP of file \fBsearch\&.h\fP\&.
+.SH "Enumeration Type Documentation"
+.PP 
+.SS "enum \fBACTION\fP"
+
+.PP
+Search action for hsearch()\&. 
+.PP
+\fBEnumerator\fP
+.in +1c
+.TP
+\f(BIFIND \fP
+Search for an existing entry\&. 
+.TP
+\f(BIENTER \fP
+Insert a new entry if not found\&. 
+.PP
+Definition at line \fB36\fP of file \fBsearch\&.h\fP\&.
+.nf
+36              {
+37 
+38     FIND,   
+39     ENTER   
+40 
+41 } ACTION;
+.PP
+.fi
+
+.SS "enum \fBVISIT\fP"
+
+.PP
+Tree traversal visit order for twalk()\&. 
+.PP
+\fBEnumerator\fP
+.in +1c
+.TP
+\f(BIpreorder \fP
+Pre-order visit\&. 
+.TP
+\f(BIpostorder \fP
+Post-order visit\&. 
+.TP
+\f(BIendorder \fP
+End-order visit\&. 
+.TP
+\f(BIleaf \fP
+Leaf node visit\&. 
+.PP
+Definition at line \fB47\fP of file \fBsearch\&.h\fP\&.
+.nf
+47              {
+48 
+49     preorder,   
+50     postorder,  
+51     endorder,   
+52     leaf        
+53 
+54 } VISIT;
+.PP
+.fi
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

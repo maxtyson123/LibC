@@ -52,6 +52,7 @@ var NAVTREE =
         [ "Variables", "globals_vars.html", null ],
         [ "Typedefs", "globals_type.html", null ],
         [ "Enumerations", "globals_enum.html", null ],
+        [ "Enumerator", "globals_eval.html", null ],
         [ "Macros", "globals_defs.html", "globals_defs" ]
       ] ]
     ] ]
@@ -62,10 +63,10 @@ var NAVTREEINDEX =
 [
 "aio_8c.html",
 "fcntl_8h.html#a4dc4d45e07d2abc899bcaf04b2846a87",
-"in_8h.html#af3128aa4a042c8d5b4dc9e5d3135fa12",
-"limits_8h.html#af95e2cdeed2bb68c59e2c3d07b6c3d04",
-"signal_8h.html#a3e2d42c4a71136a5b06d2c1abb8a8e5f",
-"structaddrinfo.html#af8ba790dc4c689a8b38c947924afe3ee"
+"in_8h.html#ade46fdc77fed356268659a4b63242dee",
+"limits_8h.html#af7ee4dfcc06d2ed0a9d857db251a9102",
+"signal_8h.html#a17bcfefa3c6fafd5d3277d867bd723fb",
+"struct__struct__platform__locale.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';
