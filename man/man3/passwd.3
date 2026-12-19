@@ -1,0 +1,76 @@
+.TH "passwd" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+passwd \- Password database entry\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <pwd\&.h>\fP
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "char * \fBpw_name\fP"
+.br
+.RI "User's login name\&. "
+.ti -1c
+.RI "\fBuid_t\fP \fBpw_uid\fP"
+.br
+.RI "Numerical user ID\&. "
+.ti -1c
+.RI "\fBgid_t\fP \fBpw_gid\fP"
+.br
+.RI "Numerical group ID\&. "
+.ti -1c
+.RI "char * \fBpw_dir\fP"
+.br
+.RI "Initial working directory\&. "
+.ti -1c
+.RI "char * \fBpw_shell\fP"
+.br
+.RI "Program to use as shell\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Password database entry\&. 
+.PP
+Definition at line \fB24\fP of file \fBpwd\&.h\fP\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "char* passwd::pw_dir"
+
+.PP
+Initial working directory\&. 
+.PP
+Definition at line \fB29\fP of file \fBpwd\&.h\fP\&.
+.SS "\fBgid_t\fP passwd::pw_gid"
+
+.PP
+Numerical group ID\&. 
+.PP
+Definition at line \fB28\fP of file \fBpwd\&.h\fP\&.
+.SS "char* passwd::pw_name"
+
+.PP
+User's login name\&. 
+.PP
+Definition at line \fB26\fP of file \fBpwd\&.h\fP\&.
+.SS "char* passwd::pw_shell"
+
+.PP
+Program to use as shell\&. 
+.PP
+Definition at line \fB30\fP of file \fBpwd\&.h\fP\&.
+.SS "\fBuid_t\fP passwd::pw_uid"
+
+.PP
+Numerical user ID\&. 
+.PP
+Definition at line \fB27\fP of file \fBpwd\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

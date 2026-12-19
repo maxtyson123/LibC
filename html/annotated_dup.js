@@ -33,6 +33,7 @@ var annotated_dup =
     [ "mq_attr", "structmq__attr.html", "structmq__attr" ],
     [ "NDBMData", "structNDBMData.html", "structNDBMData" ],
     [ "netent", "structnetent.html", "structnetent" ],
+    [ "passwd", "structpasswd.html", "structpasswd" ],
     [ "pollfd", "structpollfd.html", "structpollfd" ],
     [ "posix_dent", "structposix__dent.html", "structposix__dent" ],
     [ "protoent", "structprotoent.html", "structprotoent" ],
