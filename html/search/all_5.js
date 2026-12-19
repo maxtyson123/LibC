@@ -101,11 +101,12 @@ var searchData=
   ['etimedout_98',['ETIMEDOUT',['../errno_8h.html#a597718e59a8fc9c4d4ab63f5a34e28b1',1,'errno.h']]],
   ['etoomanyrefs_99',['ETOOMANYREFS',['../errno_8h.html#a10426080250efba47f4aaf254036ff00',1,'errno.h']]],
   ['etxtbsy_100',['ETXTBSY',['../errno_8h.html#aaed12e82224923d599b6f1939c8e0971',1,'errno.h']]],
-  ['ewouldblock_101',['EWOULDBLOCK',['../errno_8h.html#a4a3a0b3605fd3b2336455062ee8e25f0',1,'errno.h']]],
-  ['example_2ec_102',['example.c',['../example_8c.html',1,'']]],
-  ['example_2eh_103',['example.h',['../example_8h.html',1,'']]],
-  ['exdev_104',['EXDEV',['../errno_8h.html#a3396cf9fb0ff5af3a18dd2a2bbdb21e1',1,'errno.h']]],
-  ['exit_5ffailure_105',['EXIT_FAILURE',['../stdlib_8h.html#a73efe787c131b385070f25d18b7c9aa4',1,'stdlib.h']]],
-  ['exit_5fsuccess_106',['EXIT_SUCCESS',['../stdlib_8h.html#a687984f47d8cce148d1b914d2b79612a',1,'stdlib.h']]],
-  ['expr_5fnest_5fmax_107',['EXPR_NEST_MAX',['../limits_8h.html#a8658a06f37ba6ddc698bc4eed25ed94a',1,'limits.h']]]
+  ['events_101',['events',['../structpollfd.html#ac9b2f2c5b1f9a7487eb57e67cd4960ef',1,'pollfd']]],
+  ['ewouldblock_102',['EWOULDBLOCK',['../errno_8h.html#a4a3a0b3605fd3b2336455062ee8e25f0',1,'errno.h']]],
+  ['example_2ec_103',['example.c',['../example_8c.html',1,'']]],
+  ['example_2eh_104',['example.h',['../example_8h.html',1,'']]],
+  ['exdev_105',['EXDEV',['../errno_8h.html#a3396cf9fb0ff5af3a18dd2a2bbdb21e1',1,'errno.h']]],
+  ['exit_5ffailure_106',['EXIT_FAILURE',['../stdlib_8h.html#a73efe787c131b385070f25d18b7c9aa4',1,'stdlib.h']]],
+  ['exit_5fsuccess_107',['EXIT_SUCCESS',['../stdlib_8h.html#a687984f47d8cce148d1b914d2b79612a',1,'stdlib.h']]],
+  ['expr_5fnest_5fmax_108',['EXPR_NEST_MAX',['../limits_8h.html#a8658a06f37ba6ddc698bc4eed25ed94a',1,'limits.h']]]
 ];

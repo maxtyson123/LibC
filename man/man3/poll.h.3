@@ -1,0 +1,182 @@
+.TH "include/poll.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/poll.h \- Definitions for the poll() function\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <signal\&.h>\fP
+.br
+\fR#include <time\&.h>\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "struct \fBpollfd\fP"
+.br
+.RI "Descriptor and event flags for poll()\&. "
+.in -1c
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBPOLLIN\fP   (1 << 0)"
+.br
+.RI "Data other than high-priority data may be read without blocking\&. "
+.ti -1c
+.RI "#define \fBPOLLRDNORM\fP   (1 << 1)"
+.br
+.RI "Normal data may be read without blocking\&. "
+.ti -1c
+.RI "#define \fBPOLLRDBAND\fP   (1 << 2)"
+.br
+.RI "Priority data may be read without blocking\&. "
+.ti -1c
+.RI "#define \fBPOLLPRI\fP   (1 << 3)"
+.br
+.RI "High priority data may be read without blocking\&. "
+.ti -1c
+.RI "#define \fBPOLLOUT\fP   (1 << 4)"
+.br
+.RI "Normal data may be written without blocking\&. "
+.ti -1c
+.RI "#define \fBPOLLWRNORM\fP   (1 << 5)"
+.br
+.RI "Equivalent to POLLOUT\&. "
+.ti -1c
+.RI "#define \fBPOLLWRBAND\fP   (1 << 6)"
+.br
+.RI "Priority data may be written\&. "
+.ti -1c
+.RI "#define \fBPOLLERR\fP   (1 << 7)"
+.br
+.RI "An error has occurred (revents only)\&. "
+.ti -1c
+.RI "#define \fBPOLLHUP\fP   (1 << 8)"
+.br
+.RI "Device has been disconnected (revents only)\&. "
+.ti -1c
+.RI "#define \fBPOLLNVAL\fP   (1 << 9)"
+.br
+.RI "Invalid fd member (revents only)\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef struct \fBpollfd\fP \fBpollfd_t\fP"
+.br
+.RI "Alias for pollfd\&. "
+.ti -1c
+.RI "typedef unsigned long \fBnfds_t\fP"
+.br
+.RI "An unsigned integer type used for the number of file descriptors\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBpoll\fP (struct \fBpollfd\fP[], \fBnfds_t\fP, int)"
+.br
+.ti -1c
+.RI "int \fBppoll\fP (struct \fBpollfd\fP[], \fBnfds_t\fP, const struct \fBtimespec\fP *restrict, const sigset_t *restrict)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Definitions for the poll() function\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+19 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBpoll\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define POLLERR   (1 << 7)"
+
+.PP
+An error has occurred (revents only)\&. 
+.PP
+Definition at line \fB42\fP of file \fBpoll\&.h\fP\&.
+.SS "#define POLLHUP   (1 << 8)"
+
+.PP
+Device has been disconnected (revents only)\&. 
+.PP
+Definition at line \fB43\fP of file \fBpoll\&.h\fP\&.
+.SS "#define POLLIN   (1 << 0)"
+
+.PP
+Data other than high-priority data may be read without blocking\&. 
+.PP
+Definition at line \fB35\fP of file \fBpoll\&.h\fP\&.
+.SS "#define POLLNVAL   (1 << 9)"
+
+.PP
+Invalid fd member (revents only)\&. 
+.PP
+Definition at line \fB44\fP of file \fBpoll\&.h\fP\&.
+.SS "#define POLLOUT   (1 << 4)"
+
+.PP
+Normal data may be written without blocking\&. 
+.PP
+Definition at line \fB39\fP of file \fBpoll\&.h\fP\&.
+.SS "#define POLLPRI   (1 << 3)"
+
+.PP
+High priority data may be read without blocking\&. 
+.PP
+Definition at line \fB38\fP of file \fBpoll\&.h\fP\&.
+.SS "#define POLLRDBAND   (1 << 2)"
+
+.PP
+Priority data may be read without blocking\&. 
+.PP
+Definition at line \fB37\fP of file \fBpoll\&.h\fP\&.
+.SS "#define POLLRDNORM   (1 << 1)"
+
+.PP
+Normal data may be read without blocking\&. 
+.PP
+Definition at line \fB36\fP of file \fBpoll\&.h\fP\&.
+.SS "#define POLLWRBAND   (1 << 6)"
+
+.PP
+Priority data may be written\&. 
+.PP
+Definition at line \fB41\fP of file \fBpoll\&.h\fP\&.
+.SS "#define POLLWRNORM   (1 << 5)"
+
+.PP
+Equivalent to POLLOUT\&. 
+.PP
+Definition at line \fB40\fP of file \fBpoll\&.h\fP\&.
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef unsigned long \fBnfds_t\fP"
+
+.PP
+An unsigned integer type used for the number of file descriptors\&. 
+.PP
+Definition at line \fB33\fP of file \fBpoll\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

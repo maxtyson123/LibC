@@ -1,0 +1,56 @@
+.TH "pollfd" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+pollfd \- Descriptor and event flags for poll()\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <poll\&.h>\fP
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "int \fBfd\fP"
+.br
+.RI "The following descriptor being polled\&. "
+.ti -1c
+.RI "short \fBevents\fP"
+.br
+.RI "The input event flags\&. "
+.ti -1c
+.RI "short \fBrevents\fP"
+.br
+.RI "The output event flags\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Descriptor and event flags for poll()\&. 
+.PP
+Definition at line \fB25\fP of file \fBpoll\&.h\fP\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "short pollfd::events"
+
+.PP
+The input event flags\&. 
+.PP
+Definition at line \fB28\fP of file \fBpoll\&.h\fP\&.
+.SS "int pollfd::fd"
+
+.PP
+The following descriptor being polled\&. 
+.PP
+Definition at line \fB27\fP of file \fBpoll\&.h\fP\&.
+.SS "short pollfd::revents"
+
+.PP
+The output event flags\&. 
+.PP
+Definition at line \fB29\fP of file \fBpoll\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.
