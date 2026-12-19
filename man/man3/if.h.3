@@ -1,0 +1,82 @@
+.TH "include/net/if.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/net/if.h \- Sockets local interfaces\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "struct \fBif_nameindex\fP"
+.br
+.RI "The attributes of a message queue\&. "
+.in -1c
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBIF_NAMESIZE\fP   16"
+.br
+.RI "Length of a buffer containing an interface name, including the terminating null byte\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef struct \fBif_nameindex\fP \fBif_nameindex_t\fP"
+.br
+.RI "Alais for \fBif_nameindex\fP\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "void \fBif_freenameindex\fP (struct \fBif_nameindex\fP *)"
+.br
+.ti -1c
+.RI "char * \fBif_indextoname\fP (unsigned, char *)"
+.br
+.ti -1c
+.RI "struct if_nameindex * \fBif_nameindex\fP (void)"
+.br
+.ti -1c
+.RI "unsigned \fBif_nametoindex\fP (const char *)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Sockets local interfaces\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+19 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBif\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define IF_NAMESIZE   16"
+
+.PP
+Length of a buffer containing an interface name, including the terminating null byte\&. 
+.PP
+Definition at line \fB31\fP of file \fBif\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

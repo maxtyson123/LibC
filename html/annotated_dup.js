@@ -18,6 +18,7 @@ var annotated_dup =
     [ "flock", "structflock.html", "structflock" ],
     [ "Glob", "structGlob.html", "structGlob" ],
     [ "Group", "structGroup.html", "structGroup" ],
+    [ "if_nameindex", "structif__nameindex.html", "structif__nameindex" ],
     [ "in6_addr", "structin6__addr.html", "structin6__addr" ],
     [ "IntegerMaxDivision", "structIntegerMaxDivision.html", null ],
     [ "InternetAddress", "structInternetAddress.html", "structInternetAddress" ],
