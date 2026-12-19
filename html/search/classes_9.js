@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['posix_5fdent_0',['posix_dent',['../structposix__dent.html',1,'']]]
+  ['ndbmdata_0',['NDBMData',['../structNDBMData.html',1,'']]],
+  ['netent_1',['netent',['../structnetent.html',1,'']]]
 ];

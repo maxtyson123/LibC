@@ -64,8 +64,8 @@ var NAVTREEINDEX =
 "fcntl_8h.html#a4dc4d45e07d2abc899bcaf04b2846a87",
 "in_8h.html#af3128aa4a042c8d5b4dc9e5d3135fa12",
 "limits_8h.html#af95e2cdeed2bb68c59e2c3d07b6c3d04",
-"socket_8h.html#a99bc202592bac1adbd525f47b359b722",
-"time_8h.html"
+"socket_8h.html#a0db12e960ac303030400d9fd95391b52",
+"structposix__dent.html#ab2432356c2b7005502e5d202540ad7ea"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

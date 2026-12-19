@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['aiocb_0',['aiocb',['../structaiocb.html',1,'']]],
-  ['ancillarymessageheader_1',['AncillaryMessageHeader',['../structAncillaryMessageHeader.html',1,'']]]
+  ['addrinfo_0',['addrinfo',['../structaddrinfo.html',1,'']]],
+  ['aiocb_1',['aiocb',['../structaiocb.html',1,'']]],
+  ['ancillarymessageheader_2',['AncillaryMessageHeader',['../structAncillaryMessageHeader.html',1,'']]]
 ];

@@ -1,0 +1,56 @@
+.TH "protoent" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+protoent \- Protocol database entry\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <netdb\&.h>\fP
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "char * \fBp_name\fP"
+.br
+.RI "Official name of the protocol\&. "
+.ti -1c
+.RI "char ** \fBp_aliases\fP"
+.br
+.RI "Null-terminated array of pointers to alternative protocol names\&. "
+.ti -1c
+.RI "int \fBp_proto\fP"
+.br
+.RI "Protocol number\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Protocol database entry\&. 
+.PP
+Definition at line \fB59\fP of file \fBnetdb\&.h\fP\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "char** protoent::p_aliases"
+
+.PP
+Null-terminated array of pointers to alternative protocol names\&. 
+.PP
+Definition at line \fB62\fP of file \fBnetdb\&.h\fP\&.
+.SS "char* protoent::p_name"
+
+.PP
+Official name of the protocol\&. 
+.PP
+Definition at line \fB61\fP of file \fBnetdb\&.h\fP\&.
+.SS "int protoent::p_proto"
+
+.PP
+Protocol number\&. 
+.PP
+Definition at line \fB63\fP of file \fBnetdb\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

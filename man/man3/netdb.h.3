@@ -1,0 +1,404 @@
+.TH "include/netdb.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/netdb.h \- Definitions for network database operations\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <inttypes\&.h>\fP
+.br
+\fR#include <sys/socket\&.h>\fP
+.br
+\fR#include <netinet/in\&.h>\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "struct \fBhostent\fP"
+.br
+.RI "Host database entry\&. "
+.ti -1c
+.RI "struct \fBnetent\fP"
+.br
+.RI "Network database entry\&. "
+.ti -1c
+.RI "struct \fBprotoent\fP"
+.br
+.RI "Protocol database entry\&. "
+.ti -1c
+.RI "struct \fBservent\fP"
+.br
+.RI "Service database entry\&. "
+.ti -1c
+.RI "struct \fBaddrinfo\fP"
+.br
+.RI "Address information structure returned by getaddrinfo()\&. "
+.in -1c
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBIPPORT_RESERVED\fP   1024"
+.br
+.RI "Highest reserved Internet port number\&. "
+.ti -1c
+.RI "#define \fBAI_PASSIVE\fP   (1 << 0)"
+.br
+.RI "Socket address is intended for bind()\&. "
+.ti -1c
+.RI "#define \fBAI_CANONNAME\fP   (1 << 1)"
+.br
+.RI "Request for canonical name\&. "
+.ti -1c
+.RI "#define \fBAI_NUMERICHOST\fP   (1 << 2)"
+.br
+.RI "Return numeric host address as name\&. "
+.ti -1c
+.RI "#define \fBAI_NUMERICSERV\fP   (1 << 3)"
+.br
+.RI "Inhibit service name resolution\&. "
+.ti -1c
+.RI "#define \fBAI_V4MAPPED\fP   (1 << 4)"
+.br
+.RI "Return IPv4-mapped IPv6 addresses if no IPv6 addresses are found\&. "
+.ti -1c
+.RI "#define \fBAI_ALL\fP   (1 << 5)"
+.br
+.RI "Query for both IPv4 and IPv6 addresses\&. "
+.ti -1c
+.RI "#define \fBAI_ADDRCONFIG\fP   (1 << 6)"
+.br
+.RI "Query only for address families configured on the system\&. "
+.ti -1c
+.RI "#define \fBNI_NOFQDN\fP   (1 << 0)"
+.br
+.RI "Return only the nodename portion of the FQDN for local hosts\&. "
+.ti -1c
+.RI "#define \fBNI_NUMERICHOST\fP   (1 << 1)"
+.br
+.RI "Return numeric form of the node address instead of its name\&. "
+.ti -1c
+.RI "#define \fBNI_NAMEREQD\fP   (1 << 2)"
+.br
+.RI "Return an error if the node name cannot be located\&. "
+.ti -1c
+.RI "#define \fBNI_NUMERICSERV\fP   (1 << 3)"
+.br
+.RI "Return numeric form of the service address instead of its name\&. "
+.ti -1c
+.RI "#define \fBNI_NUMERICSCOPE\fP   (1 << 4)"
+.br
+.RI "Return numeric form of the IPv6 scope identifier instead of its name\&. "
+.ti -1c
+.RI "#define \fBNI_DGRAM\fP   (1 << 5)"
+.br
+.RI "Indicate that the service is a datagram service (SOCK_DGRAM)\&. "
+.ti -1c
+.RI "#define \fBEAI_AGAIN\fP   \-1"
+.br
+.RI "Temporary failure in name resolution\&. "
+.ti -1c
+.RI "#define \fBEAI_BADFLAGS\fP   \-2"
+.br
+.RI "Invalid value for ai_flags\&. "
+.ti -1c
+.RI "#define \fBEAI_FAIL\fP   \-3"
+.br
+.RI "Non-recoverable failure in name resolution\&. "
+.ti -1c
+.RI "#define \fBEAI_FAMILY\fP   \-4"
+.br
+.RI "Address family not supported or address length invalid\&. "
+.ti -1c
+.RI "#define \fBEAI_MEMORY\fP   \-5"
+.br
+.RI "Memory allocation failure\&. "
+.ti -1c
+.RI "#define \fBEAI_NONAME\fP   \-6"
+.br
+.RI "Name or service is not known\&. "
+.ti -1c
+.RI "#define \fBEAI_SERVICE\fP   \-7"
+.br
+.RI "Service not supported for socket type\&. "
+.ti -1c
+.RI "#define \fBEAI_SOCKTYPE\fP   \-8"
+.br
+.RI "Socket type not supported\&. "
+.ti -1c
+.RI "#define \fBEAI_SYSTEM\fP   \-9"
+.br
+.RI "System error; error code is in errno\&. "
+.ti -1c
+.RI "#define \fBEAI_OVERFLOW\fP   \-10"
+.br
+.RI "Argument buffer overflowed\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef struct \fBhostent\fP \fBhostent_t\fP"
+.br
+.RI "Alias for hostent\&. "
+.ti -1c
+.RI "typedef struct \fBnetent\fP \fBnetent_t\fP"
+.br
+.RI "Alias for netent\&. "
+.ti -1c
+.RI "typedef struct \fBprotoent\fP \fBprotoent_t\fP"
+.br
+.RI "Alias for protoent\&. "
+.ti -1c
+.RI "typedef struct \fBservent\fP \fBservent_t\fP"
+.br
+.RI "Alias for servent\&. "
+.ti -1c
+.RI "typedef struct \fBaddrinfo\fP \fBaddrinfo_t\fP"
+.br
+.RI "Alias for addrinfo\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "void \fBendhostent\fP (void)"
+.br
+.ti -1c
+.RI "void \fBendnetent\fP (void)"
+.br
+.ti -1c
+.RI "void \fBendprotoent\fP (void)"
+.br
+.ti -1c
+.RI "void \fBendservent\fP (void)"
+.br
+.ti -1c
+.RI "void \fBfreeaddrinfo\fP (struct \fBaddrinfo\fP *)"
+.br
+.ti -1c
+.RI "const char * \fBgai_strerror\fP (int)"
+.br
+.ti -1c
+.RI "int \fBgetaddrinfo\fP (const char *restrict, const char *restrict, const struct \fBaddrinfo\fP *restrict, struct \fBaddrinfo\fP **restrict)"
+.br
+.ti -1c
+.RI "struct \fBhostent\fP * \fBgethostent\fP (void)"
+.br
+.ti -1c
+.RI "int \fBgetnameinfo\fP (const struct \fBsockaddr\fP *restrict, socklen_t, char *restrict, socklen_t, char *restrict, socklen_t, int)"
+.br
+.ti -1c
+.RI "struct \fBnetent\fP * \fBgetnetbyaddr\fP (uint32_t, int)"
+.br
+.ti -1c
+.RI "struct \fBnetent\fP * \fBgetnetbyname\fP (const char *)"
+.br
+.ti -1c
+.RI "struct \fBnetent\fP * \fBgetnetent\fP (void)"
+.br
+.ti -1c
+.RI "struct \fBprotoent\fP * \fBgetprotobyname\fP (const char *)"
+.br
+.ti -1c
+.RI "struct \fBprotoent\fP * \fBgetprotobynumber\fP (int)"
+.br
+.ti -1c
+.RI "struct \fBprotoent\fP * \fBgetprotoent\fP (void)"
+.br
+.ti -1c
+.RI "struct \fBservent\fP * \fBgetservbyname\fP (const char *, const char *)"
+.br
+.ti -1c
+.RI "struct \fBservent\fP * \fBgetservbyport\fP (int, const char *)"
+.br
+.ti -1c
+.RI "struct \fBservent\fP * \fBgetservent\fP (void)"
+.br
+.ti -1c
+.RI "void \fBsethostent\fP (int)"
+.br
+.ti -1c
+.RI "void \fBsetnetent\fP (int)"
+.br
+.ti -1c
+.RI "void \fBsetprotoent\fP (int)"
+.br
+.ti -1c
+.RI "void \fBsetservent\fP (int)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Definitions for network database operations\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+19 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBnetdb\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define AI_ADDRCONFIG   (1 << 6)"
+
+.PP
+Query only for address families configured on the system\&. 
+.PP
+Definition at line \fB111\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define AI_ALL   (1 << 5)"
+
+.PP
+Query for both IPv4 and IPv6 addresses\&. 
+.PP
+Definition at line \fB110\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define AI_CANONNAME   (1 << 1)"
+
+.PP
+Request for canonical name\&. 
+.PP
+Definition at line \fB106\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define AI_NUMERICHOST   (1 << 2)"
+
+.PP
+Return numeric host address as name\&. 
+.PP
+Definition at line \fB107\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define AI_NUMERICSERV   (1 << 3)"
+
+.PP
+Inhibit service name resolution\&. 
+.PP
+Definition at line \fB108\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define AI_PASSIVE   (1 << 0)"
+
+.PP
+Socket address is intended for bind()\&. 
+.PP
+Definition at line \fB105\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define AI_V4MAPPED   (1 << 4)"
+
+.PP
+Return IPv4-mapped IPv6 addresses if no IPv6 addresses are found\&. 
+.PP
+Definition at line \fB109\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define EAI_AGAIN   \-1"
+
+.PP
+Temporary failure in name resolution\&. 
+.PP
+Definition at line \fB120\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define EAI_BADFLAGS   \-2"
+
+.PP
+Invalid value for ai_flags\&. 
+.PP
+Definition at line \fB121\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define EAI_FAIL   \-3"
+
+.PP
+Non-recoverable failure in name resolution\&. 
+.PP
+Definition at line \fB122\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define EAI_FAMILY   \-4"
+
+.PP
+Address family not supported or address length invalid\&. 
+.PP
+Definition at line \fB123\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define EAI_MEMORY   \-5"
+
+.PP
+Memory allocation failure\&. 
+.PP
+Definition at line \fB124\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define EAI_NONAME   \-6"
+
+.PP
+Name or service is not known\&. 
+.PP
+Definition at line \fB125\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define EAI_OVERFLOW   \-10"
+
+.PP
+Argument buffer overflowed\&. 
+.PP
+Definition at line \fB129\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define EAI_SERVICE   \-7"
+
+.PP
+Service not supported for socket type\&. 
+.PP
+Definition at line \fB126\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define EAI_SOCKTYPE   \-8"
+
+.PP
+Socket type not supported\&. 
+.PP
+Definition at line \fB127\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define EAI_SYSTEM   \-9"
+
+.PP
+System error; error code is in errno\&. 
+.PP
+Definition at line \fB128\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define IPPORT_RESERVED   1024"
+
+.PP
+Highest reserved Internet port number\&. 
+.PP
+Definition at line \fB83\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define NI_DGRAM   (1 << 5)"
+
+.PP
+Indicate that the service is a datagram service (SOCK_DGRAM)\&. 
+.PP
+Definition at line \fB118\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define NI_NAMEREQD   (1 << 2)"
+
+.PP
+Return an error if the node name cannot be located\&. 
+.PP
+Definition at line \fB115\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define NI_NOFQDN   (1 << 0)"
+
+.PP
+Return only the nodename portion of the FQDN for local hosts\&. 
+.PP
+Definition at line \fB113\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define NI_NUMERICHOST   (1 << 1)"
+
+.PP
+Return numeric form of the node address instead of its name\&. 
+.PP
+Definition at line \fB114\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define NI_NUMERICSCOPE   (1 << 4)"
+
+.PP
+Return numeric form of the IPv6 scope identifier instead of its name\&. 
+.PP
+Definition at line \fB117\fP of file \fBnetdb\&.h\fP\&.
+.SS "#define NI_NUMERICSERV   (1 << 3)"
+
+.PP
+Return numeric form of the service address instead of its name\&. 
+.PP
+Definition at line \fB116\fP of file \fBnetdb\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

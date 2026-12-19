@@ -1,0 +1,106 @@
+.TH "addrinfo" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+addrinfo \- Address information structure returned by getaddrinfo()\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <netdb\&.h>\fP
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "int \fBai_flags\fP"
+.br
+.RI "Input flags\&. "
+.ti -1c
+.RI "int \fBai_family\fP"
+.br
+.RI "Address family of socket\&. "
+.ti -1c
+.RI "int \fBai_socktype\fP"
+.br
+.RI "Socket type\&. "
+.ti -1c
+.RI "int \fBai_protocol\fP"
+.br
+.RI "Protocol of socket\&. "
+.ti -1c
+.RI "socklen_t \fBai_addrlen\fP"
+.br
+.RI "Length of socket address\&. "
+.ti -1c
+.RI "struct \fBsockaddr\fP * \fBai_addr\fP"
+.br
+.RI "Socket address of socket\&. "
+.ti -1c
+.RI "char * \fBai_canonname\fP"
+.br
+.RI "Canonical name of service location\&. "
+.ti -1c
+.RI "struct \fBaddrinfo\fP * \fBai_next\fP"
+.br
+.RI "Pointer to next in list\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Address information structure returned by getaddrinfo()\&. 
+.PP
+Definition at line \fB92\fP of file \fBnetdb\&.h\fP\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "struct \fBsockaddr\fP* addrinfo::ai_addr"
+
+.PP
+Socket address of socket\&. 
+.PP
+Definition at line \fB99\fP of file \fBnetdb\&.h\fP\&.
+.SS "socklen_t addrinfo::ai_addrlen"
+
+.PP
+Length of socket address\&. 
+.PP
+Definition at line \fB98\fP of file \fBnetdb\&.h\fP\&.
+.SS "char* addrinfo::ai_canonname"
+
+.PP
+Canonical name of service location\&. 
+.PP
+Definition at line \fB100\fP of file \fBnetdb\&.h\fP\&.
+.SS "int addrinfo::ai_family"
+
+.PP
+Address family of socket\&. 
+.PP
+Definition at line \fB95\fP of file \fBnetdb\&.h\fP\&.
+.SS "int addrinfo::ai_flags"
+
+.PP
+Input flags\&. 
+.PP
+Definition at line \fB94\fP of file \fBnetdb\&.h\fP\&.
+.SS "struct \fBaddrinfo\fP* addrinfo::ai_next"
+
+.PP
+Pointer to next in list\&. 
+.PP
+Definition at line \fB101\fP of file \fBnetdb\&.h\fP\&.
+.SS "int addrinfo::ai_protocol"
+
+.PP
+Protocol of socket\&. 
+.PP
+Definition at line \fB97\fP of file \fBnetdb\&.h\fP\&.
+.SS "int addrinfo::ai_socktype"
+
+.PP
+Socket type\&. 
+.PP
+Definition at line \fB96\fP of file \fBnetdb\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

@@ -1,9 +1,7 @@
 var searchData=
 [
-  ['pid_5ft_0',['pid_t',['../types_8h.html#a4da13e794717e169a75d9705a62b6f41',1,'types.h']]],
-  ['posix_5fdent_5ft_1',['posix_dent_t',['../dirent_8h.html#a890c77d1d368f3030528e7ff8b8d0d86',1,'dirent.h']]],
-  ['pthread_5fattr_5ft_2',['pthread_attr_t',['../types_8h.html#a97e6d323c24b1e1345abe5a1b3f8e1f1',1,'types.h']]],
-  ['pthread_5fkey_5ft_3',['pthread_key_t',['../types_8h.html#a8fd226393057ab7a8b17ac1c8b061911',1,'types.h']]],
-  ['pthread_5fonce_5ft_4',['pthread_once_t',['../types_8h.html#a9584d2baf917d0c8ab746ca54abebd43',1,'types.h']]],
-  ['pthread_5ft_5',['pthread_t',['../types_8h.html#a5a968e6376296a133fae83572d4b2efc',1,'types.h']]]
+  ['netent_5ft_0',['netent_t',['../netdb_8h.html#aa534137df86a5744bd38ac481de4b05a',1,'netdb.h']]],
+  ['nl_5fcatd_1',['nl_catd',['../nl__types_8h.html#a72658584b136111128bd521148847e71',1,'nl_types.h']]],
+  ['nl_5fitem_2',['nl_item',['../nl__types_8h.html#a3e837d7c96871f164e3c8b28159f01bc',1,'nl_types.h']]],
+  ['nlink_5ft_3',['nlink_t',['../types_8h.html#aae921edb33395034051c64191932476a',1,'types.h']]]
 ];

@@ -1,6 +1,4 @@
 var searchData=
 [
-  ['clock_5ft_0',['clock_t',['../types_8h.html#a0001c50514d27f51d408e051dc803ad4',1,'types.h']]],
-  ['clockid_5ft_1',['clockid_t',['../types_8h.html#af509d60daf16ea1bc4dea76b031a9b9d',1,'types.h']]],
-  ['cmsghdr_2',['cmsghdr',['../socket_8h.html#afefff238da2bca8d8d53ee36595e1d23',1,'socket.h']]]
+  ['blksize_5ft_0',['blksize_t',['../types_8h.html#a54a3f3432318e662fb6d146a8fb6583e',1,'types.h']]]
 ];

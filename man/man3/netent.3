@@ -1,0 +1,66 @@
+.TH "netent" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+netent \- Network database entry\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <netdb\&.h>\fP
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "char * \fBn_name\fP"
+.br
+.RI "Official, fully-qualified name of the network\&. "
+.ti -1c
+.RI "char ** \fBn_aliases\fP"
+.br
+.RI "Null-terminated array of pointers to alternative network names\&. "
+.ti -1c
+.RI "int \fBn_addrtype\fP"
+.br
+.RI "Address type of the network\&. "
+.ti -1c
+.RI "uint32_t \fBn_net\fP"
+.br
+.RI "Network number in host byte order\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Network database entry\&. 
+.PP
+Definition at line \fB43\fP of file \fBnetdb\&.h\fP\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "int netent::n_addrtype"
+
+.PP
+Address type of the network\&. 
+.PP
+Definition at line \fB47\fP of file \fBnetdb\&.h\fP\&.
+.SS "char** netent::n_aliases"
+
+.PP
+Null-terminated array of pointers to alternative network names\&. 
+.PP
+Definition at line \fB46\fP of file \fBnetdb\&.h\fP\&.
+.SS "char* netent::n_name"
+
+.PP
+Official, fully-qualified name of the network\&. 
+.PP
+Definition at line \fB45\fP of file \fBnetdb\&.h\fP\&.
+.SS "uint32_t netent::n_net"
+
+.PP
+Network number in host byte order\&. 
+.PP
+Definition at line \fB48\fP of file \fBnetdb\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

@@ -1,0 +1,76 @@
+.TH "hostent" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+hostent \- Host database entry\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <netdb\&.h>\fP
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "char * \fBh_name\fP"
+.br
+.RI "Official name of the host\&. "
+.ti -1c
+.RI "char ** \fBh_aliases\fP"
+.br
+.RI "Null-terminated array of pointers to alternative host names\&. "
+.ti -1c
+.RI "int \fBh_addrtype\fP"
+.br
+.RI "Address type\&. "
+.ti -1c
+.RI "int \fBh_length\fP"
+.br
+.RI "Length, in bytes, of the address\&. "
+.ti -1c
+.RI "char ** \fBh_addr_list\fP"
+.br
+.RI "Null-terminated array of pointers to network addresses in network byte order\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Host database entry\&. 
+.PP
+Definition at line \fB26\fP of file \fBnetdb\&.h\fP\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "char** hostent::h_addr_list"
+
+.PP
+Null-terminated array of pointers to network addresses in network byte order\&. 
+.PP
+Definition at line \fB32\fP of file \fBnetdb\&.h\fP\&.
+.SS "int hostent::h_addrtype"
+
+.PP
+Address type\&. 
+.PP
+Definition at line \fB30\fP of file \fBnetdb\&.h\fP\&.
+.SS "char** hostent::h_aliases"
+
+.PP
+Null-terminated array of pointers to alternative host names\&. 
+.PP
+Definition at line \fB29\fP of file \fBnetdb\&.h\fP\&.
+.SS "int hostent::h_length"
+
+.PP
+Length, in bytes, of the address\&. 
+.PP
+Definition at line \fB31\fP of file \fBnetdb\&.h\fP\&.
+.SS "char* hostent::h_name"
+
+.PP
+Official name of the host\&. 
+.PP
+Definition at line \fB28\fP of file \fBnetdb\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

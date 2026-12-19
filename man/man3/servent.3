@@ -1,0 +1,66 @@
+.TH "servent" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+servent \- Service database entry\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <netdb\&.h>\fP
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "char * \fBs_name\fP"
+.br
+.RI "Official name of the service\&. "
+.ti -1c
+.RI "char ** \fBs_aliases\fP"
+.br
+.RI "Null-terminated array of pointers to alternative service names\&. "
+.ti -1c
+.RI "int \fBs_port\fP"
+.br
+.RI "Service port number in network byte order when converted to uint16_t\&. "
+.ti -1c
+.RI "char * \fBs_proto\fP"
+.br
+.RI "Name of the protocol to use when contacting the service\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Service database entry\&. 
+.PP
+Definition at line \fB74\fP of file \fBnetdb\&.h\fP\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "char** servent::s_aliases"
+
+.PP
+Null-terminated array of pointers to alternative service names\&. 
+.PP
+Definition at line \fB77\fP of file \fBnetdb\&.h\fP\&.
+.SS "char* servent::s_name"
+
+.PP
+Official name of the service\&. 
+.PP
+Definition at line \fB76\fP of file \fBnetdb\&.h\fP\&.
+.SS "int servent::s_port"
+
+.PP
+Service port number in network byte order when converted to uint16_t\&. 
+.PP
+Definition at line \fB78\fP of file \fBnetdb\&.h\fP\&.
+.SS "char* servent::s_proto"
+
+.PP
+Name of the protocol to use when contacting the service\&. 
+.PP
+Definition at line \fB79\fP of file \fBnetdb\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.
