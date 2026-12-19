@@ -6,7 +6,6 @@
  * @author Max Tyson
  */
 
-
 #ifndef LIBC_NET_IF_H
 #define LIBC_NET_IF_H
 
