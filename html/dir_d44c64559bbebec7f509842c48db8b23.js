@@ -28,6 +28,7 @@ var dir_d44c64559bbebec7f509842c48db8b23 =
     [ "langinfo.h", "langinfo_8h.html", "langinfo_8h" ],
     [ "libc_common.h", "libc__common_8h.html", null ],
     [ "libc_platform_specifics.h", "libc__platform__specifics_8h.html", null ],
+    [ "libgen.h", "libgen_8h.html", null ],
     [ "libintl.h", "libintl_8h.html", null ],
     [ "limits.h", "limits_8h.html", "limits_8h" ],
     [ "locale.h", "locale_8h.html", "locale_8h" ],
