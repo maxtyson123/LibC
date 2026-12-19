@@ -1,0 +1,123 @@
+.TH "include/ndbm.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/ndbm.h \- Definitions for ndbm database operations\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <stddef\&.h>\fP
+.br
+\fR#include <sys/types\&.h>\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "struct \fBNDBMData\fP"
+.br
+.RI "ndmb byte spam "
+.in -1c
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBDBM_INSERT\fP   0"
+.br
+.RI "Insertion of new entries only\&. "
+.ti -1c
+.RI "#define \fBDBM_REPLACE\fP   1"
+.br
+.RI "Allow replacing existing entries\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef struct \fBNDBMData\fP \fBdatum\fP"
+.br
+.RI "Alais for \fBNDBMData\fP\&. "
+.ti -1c
+.RI "typedef struct dbm \fBDBM\fP"
+.br
+.RI "Opaque database handle type for ndbm operations\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBdbm_clearerr\fP (\fBDBM\fP *)"
+.br
+.ti -1c
+.RI "void \fBdbm_close\fP (\fBDBM\fP *)"
+.br
+.ti -1c
+.RI "int \fBdbm_delete\fP (\fBDBM\fP *, \fBdatum\fP)"
+.br
+.ti -1c
+.RI "int \fBdbm_error\fP (\fBDBM\fP *)"
+.br
+.ti -1c
+.RI "\fBdatum\fP \fBdbm_fetch\fP (\fBDBM\fP *, \fBdatum\fP)"
+.br
+.ti -1c
+.RI "\fBdatum\fP \fBdbm_firstkey\fP (\fBDBM\fP *)"
+.br
+.ti -1c
+.RI "\fBdatum\fP \fBdbm_nextkey\fP (\fBDBM\fP *)"
+.br
+.ti -1c
+.RI "\fBDBM\fP * \fBdbm_open\fP (const char *, int, \fBmode_t\fP)"
+.br
+.ti -1c
+.RI "int \fBdbm_store\fP (\fBDBM\fP *, \fBdatum\fP, \fBdatum\fP, int)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Definitions for ndbm database operations\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+19 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBndbm\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define DBM_INSERT   0"
+
+.PP
+Insertion of new entries only\&. 
+.PP
+Definition at line \fB34\fP of file \fBndbm\&.h\fP\&.
+.SS "#define DBM_REPLACE   1"
+
+.PP
+Allow replacing existing entries\&. 
+.PP
+Definition at line \fB35\fP of file \fBndbm\&.h\fP\&.
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef struct dbm \fBDBM\fP"
+
+.PP
+Opaque database handle type for ndbm operations\&. 
+.PP
+Definition at line \fB32\fP of file \fBndbm\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

@@ -847,43 +847,43 @@ Definition in file \fBmath\&.h\fP\&.
 .PP
 Returned by ilogb() when argument is zero\&. 
 .PP
-Definition at line \fB105\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB104\fP of file \fBmath\&.h\fP\&.
 .SS "#define FP_ILOGBNAN   \fBINT_MAX\fP"
 
 .PP
 Returned by ilogb() when argument is NaN\&. 
 .PP
-Definition at line \fB106\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB105\fP of file \fBmath\&.h\fP\&.
 .SS "#define FP_INFINITE   1"
 
 .PP
 Floating-point classification for infinite values\&. 
 .PP
-Definition at line \fB87\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB86\fP of file \fBmath\&.h\fP\&.
 .SS "#define FP_NAN   2"
 
 .PP
 Floating-point classification for NaN values\&. 
 .PP
-Definition at line \fB88\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB87\fP of file \fBmath\&.h\fP\&.
 .SS "#define FP_NORMAL   3"
 
 .PP
 Floating-point classification for normal values\&. 
 .PP
-Definition at line \fB89\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB88\fP of file \fBmath\&.h\fP\&.
 .SS "#define FP_SUBNORMAL   4"
 
 .PP
 Floating-point classification for subnormal values\&. 
 .PP
-Definition at line \fB90\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB89\fP of file \fBmath\&.h\fP\&.
 .SS "#define FP_ZERO   0"
 
 .PP
 Floating-point classification for zero values\&. 
 .PP
-Definition at line \fB91\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB90\fP of file \fBmath\&.h\fP\&.
 .SS "#define fpclassify( x)"
 \fBValue:\fP
 .nf
@@ -894,31 +894,31 @@ __builtin_fpclassify(FP_NAN, FP_INFINITE, FP_NORMAL, FP_SUBNORMAL, FP_ZERO, (x))
 .PP
 Classify real-floating expression x\&. 
 .PP
-Definition at line \fB31\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB30\fP of file \fBmath\&.h\fP\&.
 .SS "#define HUGE_VAL   __builtin_huge_val()"
 
 .PP
 A positive double constant expression, not necessarily representable as a float\&. 
 .PP
-Definition at line \fB81\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB80\fP of file \fBmath\&.h\fP\&.
 .SS "#define HUGE_VALF   __builtin_huge_valf()"
 
 .PP
 A positive float constant expression\&. 
 .PP
-Definition at line \fB82\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB81\fP of file \fBmath\&.h\fP\&.
 .SS "#define HUGE_VALL   __builtin_huge_vall()"
 
 .PP
 A positive long double constant expression\&. 
 .PP
-Definition at line \fB83\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB82\fP of file \fBmath\&.h\fP\&.
 .SS "#define INFINITY   __builtin_inff()"
 
 .PP
 A constant expression of type float representing positive or unsigned infinity, if available; else a positive constant of type float that overflows at translation time\&. 
 .PP
-Definition at line \fB84\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB83\fP of file \fBmath\&.h\fP\&.
 .SS "#define isfinite( x)"
 \fBValue:\fP
 .nf
@@ -929,7 +929,7 @@ __builtin_isfinite((x))
 .PP
 Test whether real-floating expression x is finite\&. 
 .PP
-Definition at line \fB32\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB31\fP of file \fBmath\&.h\fP\&.
 .SS "#define isgreater( x,  y)"
 \fBValue:\fP
 .nf
@@ -940,7 +940,7 @@ __builtin_isgreater((x), (y))
 .PP
 Test whether x > y without raising exceptions\&. 
 .PP
-Definition at line \fB33\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB32\fP of file \fBmath\&.h\fP\&.
 .SS "#define isgreaterequal( x,  y)"
 \fBValue:\fP
 .nf
@@ -951,7 +951,7 @@ __builtin_isgreaterequal((x), (y))
 .PP
 Test whether x >= y without raising exceptions\&. 
 .PP
-Definition at line \fB34\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB33\fP of file \fBmath\&.h\fP\&.
 .SS "#define isinf( x)"
 \fBValue:\fP
 .nf
@@ -962,7 +962,7 @@ __builtin_isinf((x))
 .PP
 Test whether real-floating expression x is infinite\&. 
 .PP
-Definition at line \fB35\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB34\fP of file \fBmath\&.h\fP\&.
 .SS "#define isless( x,  y)"
 \fBValue:\fP
 .nf
@@ -973,7 +973,7 @@ __builtin_isless((x), (y))
 .PP
 Test whether x < y without raising exceptions\&. 
 .PP
-Definition at line \fB36\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB35\fP of file \fBmath\&.h\fP\&.
 .SS "#define islessequal( x,  y)"
 \fBValue:\fP
 .nf
@@ -984,7 +984,7 @@ __builtin_islessequal((x), (y))
 .PP
 Test whether x <= y without raising exceptions\&. 
 .PP
-Definition at line \fB37\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB36\fP of file \fBmath\&.h\fP\&.
 .SS "#define islessgreater( x,  y)"
 \fBValue:\fP
 .nf
@@ -995,7 +995,7 @@ __builtin_islessgreater((x), (y))
 .PP
 Test whether x < y or x > y without raising exceptions\&. 
 .PP
-Definition at line \fB38\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB37\fP of file \fBmath\&.h\fP\&.
 .SS "#define isnan( x)"
 \fBValue:\fP
 .nf
@@ -1006,7 +1006,7 @@ __builtin_isnan((x))
 .PP
 Test whether real-floating expression x is NaN\&. 
 .PP
-Definition at line \fB39\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB38\fP of file \fBmath\&.h\fP\&.
 .SS "#define isnormal( x)"
 \fBValue:\fP
 .nf
@@ -1017,7 +1017,7 @@ __builtin_isnormal((x))
 .PP
 Test whether real-floating expression x is normal\&. 
 .PP
-Definition at line \fB40\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB39\fP of file \fBmath\&.h\fP\&.
 .SS "#define isunordered( x,  y)"
 \fBValue:\fP
 .nf
@@ -1028,247 +1028,247 @@ __builtin_isunordered((x), (y))
 .PP
 Test whether x and y are unordered without raising exceptions\&. 
 .PP
-Definition at line \fB41\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB40\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_1_PI   0x1\&.45f306dc9c883p\-2"
 
 .PP
 Value of 1 / pi\&. 
 .PP
-Definition at line \fB64\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB63\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_1_PIl   0x1\&.45f306dc9c883p\-2L"
 
 .PP
 Value of 1 / pi\&. 
 .PP
-Definition at line \fB65\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB64\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_1_SQRTPI   0x1\&.20dd750429b6dp\-1"
 
 .PP
 Value of 1 / sqrt(pi)\&. 
 .PP
-Definition at line \fB66\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB65\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_1_SQRTPIl   0x1\&.20dd750429b6dp\-1L"
 
 .PP
 Value of 1 / sqrt(pi)\&. 
 .PP
-Definition at line \fB67\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB66\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_2_PI   0x1\&.45f306dc9c883p\-1"
 
 .PP
 Value of 2 / pi\&. 
 .PP
-Definition at line \fB68\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB67\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_2_PIl   0x1\&.45f306dc9c883p\-1L"
 
 .PP
 Value of 2 / pi\&. 
 .PP
-Definition at line \fB69\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB68\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_2_SQRTPI   0x1\&.20dd750429b6dp+0"
 
 .PP
 Value of 2 / sqrt(pi)\&. 
 .PP
-Definition at line \fB70\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB69\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_2_SQRTPIl   0x1\&.20dd750429b6dp+0L"
 
 .PP
 Value of 2 / sqrt(pi)\&. 
 .PP
-Definition at line \fB71\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB70\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_E   0x1\&.5bf0a8b145769p+1"
 
 .PP
 Value of e\&. 
 .PP
-Definition at line \fB44\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB43\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_EGAMMA   0x1\&.2788cfc6fb619p\-2"
 
 .PP
 Value of gamma\&. 
 .PP
-Definition at line \fB46\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB45\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_EGAMMAl   0x1\&.2788cfc6fb619p\-2L"
 
 .PP
 Value of gammaEuler-Mascheroni constant\&. 
 .PP
-Definition at line \fB47\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB46\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_El   0x1\&.5bf0a8b145769p+1L"
 
 .PP
 Value of e\&. 
 .PP
-Definition at line \fB45\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB44\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_LN10   0x1\&.26bb1bbb55516p+1"
 
 .PP
 Value of log_e 10\&. 
 .PP
-Definition at line \fB54\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB53\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_LN10l   0x1\&.26bb1bbb55516p+1L"
 
 .PP
 Value of log_e 10\&. 
 .PP
-Definition at line \fB55\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB54\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_LN2   0x1\&.62e42fefa39efp\-1"
 
 .PP
 Value of log_e 2\&. 
 .PP
-Definition at line \fB52\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB51\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_LN2l   0x1\&.62e42fefa39efp\-1L"
 
 .PP
 Value of log_e 2\&. 
 .PP
-Definition at line \fB53\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB52\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_LOG10E   0x1\&.bcb7b1526e50ep\-2"
 
 .PP
 Value of log_10 e\&. 
 .PP
-Definition at line \fB50\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB49\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_LOG10El   0x1\&.bcb7b1526e50ep\-2L"
 
 .PP
 Value of log_10 e\&. 
 .PP
-Definition at line \fB51\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB50\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_LOG2E   0x1\&.71547652b82fep+0"
 
 .PP
 Value of log_2 e\&. 
 .PP
-Definition at line \fB48\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB47\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_LOG2El   0x1\&.71547652b82fep+0L"
 
 .PP
 Value of log_2 e\&. 
 .PP
-Definition at line \fB49\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB48\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_PHI   0x1\&.9e3779b97f4a8p+0"
 
 .PP
 Value of phi, (1 + sqrt(5)) / 2 golden ratio constant\&. 
 .PP
-Definition at line \fB56\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB55\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_PHIl   0x1\&.9e3779b97f4a8p+0L"
 
 .PP
 Value of phi, (1 + sqrt(5)) / 2 golden ratio constant\&. 
 .PP
-Definition at line \fB57\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB56\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_PI   0x1\&.921fb54442d18p+1"
 
 .PP
 Value of pi\&. 
 .PP
-Definition at line \fB58\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB57\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_PI_2   0x1\&.921fb54442d18p+0"
 
 .PP
 Value of pi / 2\&. 
 .PP
-Definition at line \fB60\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB59\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_PI_2l   0x1\&.921fb54442d18p+0L"
 
 .PP
 Value of pi / 2\&. 
 .PP
-Definition at line \fB61\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB60\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_PI_4   0x1\&.921fb54442d18p\-1"
 
 .PP
 Value of pi / 4\&. 
 .PP
-Definition at line \fB62\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB61\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_PI_4l   0x1\&.921fb54442d18p\-1L"
 
 .PP
 Value of pi / 4\&. 
 .PP
-Definition at line \fB63\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB62\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_PIl   0x1\&.921fb54442d18p+1L"
 
 .PP
 Value of pi\&. 
 .PP
-Definition at line \fB59\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB58\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_SQRT1_2   0x1\&.6a09e667f3bcdp\-1"
 
 .PP
 Value of 1 / sqrt(2)\&. 
 .PP
-Definition at line \fB76\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB75\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_SQRT1_2l   0x1\&.6a09e667f3bcdp\-1L"
 
 .PP
 Value of 1 / sqrt(2)\&. 
 .PP
-Definition at line \fB77\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB76\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_SQRT1_3   0x1\&.279a74590331cp\-1"
 
 .PP
 Value of 1 / sqrt(3)\&. 
 .PP
-Definition at line \fB78\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB77\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_SQRT1_3l   0x1\&.279a74590331cp\-1L"
 
 .PP
 Value of 1 / sqrt(3)\&. 
 .PP
-Definition at line \fB79\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB78\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_SQRT2   0x1\&.6a09e667f3bcdp+0"
 
 .PP
 Value of sqrt(2)\&. 
 .PP
-Definition at line \fB72\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB71\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_SQRT2l   0x1\&.6a09e667f3bcdp+0L"
 
 .PP
 Value of sqrt(2)\&. 
 .PP
-Definition at line \fB73\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB72\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_SQRT3   0x1\&.bb67ae8584caap+0"
 
 .PP
 Value of sqrt(3)\&. 
 .PP
-Definition at line \fB74\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB73\fP of file \fBmath\&.h\fP\&.
 .SS "#define M_SQRT3l   0x1\&.bb67ae8584caap+0L"
 
 .PP
 Value of sqrt(3)\&. 
 .PP
-Definition at line \fB75\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB74\fP of file \fBmath\&.h\fP\&.
 .SS "#define MATH_ERREXCEPT   2"
 
 .PP
 Math error reporting uses floating-point exceptions\&. 
 .PP
-Definition at line \fB109\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB108\fP of file \fBmath\&.h\fP\&.
 .SS "#define math_errhandling   (\fBMATH_ERRNO\fP | \fBMATH_ERREXCEPT\fP)"
 
 .PP
 Active math error handling mechanisms\&. 
 .PP
-Definition at line \fB111\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB110\fP of file \fBmath\&.h\fP\&.
 .SS "#define MATH_ERRNO   1"
 
 .PP
 Math error reporting uses errno\&. 
 .PP
-Definition at line \fB108\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB107\fP of file \fBmath\&.h\fP\&.
 .SS "#define NAN   __builtin_nanf('')"
 
 .PP
 A constant expression of type float representing a quiet NaN\&. 
 .PP
-Definition at line \fB85\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB84\fP of file \fBmath\&.h\fP\&.
 .SS "#define signbit( x)"
 \fBValue:\fP
 .nf
@@ -1279,7 +1279,7 @@ __builtin_signbit((x))
 .PP
 Test the sign bit of real-floating expression x\&. 
 .PP
-Definition at line \fB42\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB41\fP of file \fBmath\&.h\fP\&.
 .SH "Typedef Documentation"
 .PP 
 .SS "typedef double \fBdouble_t\fP"
@@ -1287,7 +1287,7 @@ Definition at line \fB42\fP of file \fBmath\&.h\fP\&.
 .PP
 Real-floating type at least as wide as double, and at least as wide as float_t\&. 
 .PP
-Definition at line \fB28\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB27\fP of file \fBmath\&.h\fP\&.
 .SH "Variable Documentation"
 .PP 
 .SS "CPP_START typedef float float_t"
@@ -1295,7 +1295,7 @@ Definition at line \fB28\fP of file \fBmath\&.h\fP\&.
 .PP
 Real-floating type at least as wide as float\&. 
 .PP
-Definition at line \fB27\fP of file \fBmath\&.h\fP\&.
+Definition at line \fB26\fP of file \fBmath\&.h\fP\&.
 .SH "Author"
 .PP 
 Generated automatically by Doxygen for LibC from the source code\&.

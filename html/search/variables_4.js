@@ -8,5 +8,7 @@ var searchData=
   ['dli_5ffbase_5',['dli_fbase',['../structDynamicLinkingInfo.html#ad90dd25fe777da3aa573fdb1ab1da4d7',1,'DynamicLinkingInfo']]],
   ['dli_5ffname_6',['dli_fname',['../structDynamicLinkingInfo.html#af259a3995239e26d7818626fbfb53686',1,'DynamicLinkingInfo']]],
   ['dli_5fsaddr_7',['dli_saddr',['../structDynamicLinkingInfo.html#ad692f4742c0819da655fcfa484e9f98d',1,'DynamicLinkingInfo']]],
-  ['dli_5fsname_8',['dli_sname',['../structDynamicLinkingInfo.html#af41426b24e60183a4e166abc480249c9',1,'DynamicLinkingInfo']]]
+  ['dli_5fsname_8',['dli_sname',['../structDynamicLinkingInfo.html#af41426b24e60183a4e166abc480249c9',1,'DynamicLinkingInfo']]],
+  ['dptr_9',['dptr',['../structNDBMData.html#a58b1316257887a99fe980b3feca0baa6',1,'NDBMData']]],
+  ['dsize_10',['dsize',['../structNDBMData.html#ae4cc117da5c9c5083ba5317edfb598e6',1,'NDBMData']]]
 ];

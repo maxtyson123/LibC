@@ -35,6 +35,7 @@ var dir_d44c64559bbebec7f509842c48db8b23 =
     [ "math.h", "math_8h.html", "math_8h" ],
     [ "monetary.h", "monetary_8h.html", null ],
     [ "mqueue.h", "mqueue_8h.html", "mqueue_8h" ],
+    [ "ndbm.h", "ndbm_8h.html", "ndbm_8h" ],
     [ "nl_types.h", "nl__types_8h.html", "nl__types_8h" ],
     [ "platform.h", "platform_8h_source.html", null ],
     [ "signal.h", "signal_8h.html", "signal_8h" ],

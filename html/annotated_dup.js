@@ -28,6 +28,7 @@ var annotated_dup =
     [ "linger", "structlinger.html", null ],
     [ "MessageHeader", "structMessageHeader.html", "structMessageHeader" ],
     [ "mq_attr", "structmq__attr.html", "structmq__attr" ],
+    [ "NDBMData", "structNDBMData.html", "structNDBMData" ],
     [ "posix_dent", "structposix__dent.html", "structposix__dent" ],
     [ "sigaction", "structsigaction.html", "structsigaction" ],
     [ "sigevent", "structsigevent.html", "structsigevent" ],
