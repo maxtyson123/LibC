@@ -41,6 +41,8 @@ var dir_d44c64559bbebec7f509842c48db8b23 =
     [ "nl_types.h", "nl__types_8h.html", "nl__types_8h" ],
     [ "platform.h", "platform_8h_source.html", null ],
     [ "poll.h", "poll_8h.html", "poll_8h" ],
+    [ "pthread.h", "pthread_8h.html", "pthread_8h" ],
+    [ "sched.h", "sched_8h.html", "sched_8h" ],
     [ "signal.h", "signal_8h.html", "signal_8h" ],
     [ "stdarg.h", "stdarg_8h.html", null ],
     [ "stddef.h", "stddef_8h.html", "stddef_8h" ],

@@ -1,0 +1,128 @@
+.TH "include/sched.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/sched.h \- Execution scheduling\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <sys/types\&.h>\fP
+.br
+\fR#include <time\&.h>\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "struct \fBsched_param\fP"
+.br
+.RI "Scheduling parameters for a process or thread\&. "
+.in -1c
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBSCHED_FIFO\fP   0"
+.br
+.RI "First in-first out (FIFO) scheduling policy\&. "
+.ti -1c
+.RI "#define \fBSCHED_RR\fP   1"
+.br
+.RI "Round robin scheduling policy\&. "
+.ti -1c
+.RI "#define \fBSCHED_SPORADIC\fP   2"
+.br
+.RI "Sporadic server scheduling policy\&. "
+.ti -1c
+.RI "#define \fBSCHED_OTHER\fP   3"
+.br
+.RI "Another scheduling policy\&. "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef struct \fBsched_param\fP \fBsched_param_t\fP"
+.br
+.RI "Alias for \fBsched_param\fP\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBsched_get_priority_max\fP (int)"
+.br
+.ti -1c
+.RI "int \fBsched_get_priority_min\fP (int)"
+.br
+.ti -1c
+.RI "int \fBsched_getparam\fP (\fBpid_t\fP, struct \fBsched_param\fP *)"
+.br
+.ti -1c
+.RI "int \fBsched_getscheduler\fP (\fBpid_t\fP)"
+.br
+.ti -1c
+.RI "int \fBsched_rr_get_interval\fP (\fBpid_t\fP, struct \fBtimespec\fP *)"
+.br
+.ti -1c
+.RI "int \fBsched_setparam\fP (\fBpid_t\fP, const struct \fBsched_param\fP *)"
+.br
+.ti -1c
+.RI "int \fBsched_setscheduler\fP (\fBpid_t\fP, int, const struct \fBsched_param\fP *)"
+.br
+.ti -1c
+.RI "int \fBsched_yield\fP (void)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Execution scheduling\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+19 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBsched\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define SCHED_FIFO   0"
+
+.PP
+First in-first out (FIFO) scheduling policy\&. 
+.PP
+Definition at line \fB34\fP of file \fBsched\&.h\fP\&.
+.SS "#define SCHED_OTHER   3"
+
+.PP
+Another scheduling policy\&. 
+.PP
+Definition at line \fB37\fP of file \fBsched\&.h\fP\&.
+.SS "#define SCHED_RR   1"
+
+.PP
+Round robin scheduling policy\&. 
+.PP
+Definition at line \fB35\fP of file \fBsched\&.h\fP\&.
+.SS "#define SCHED_SPORADIC   2"
+
+.PP
+Sporadic server scheduling policy\&. 
+.PP
+Definition at line \fB36\fP of file \fBsched\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

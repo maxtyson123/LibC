@@ -1,0 +1,626 @@
+.TH "include/pthread.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/pthread.h \- Threads\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <sys/types\&.h>\fP
+.br
+\fR#include <sched\&.h>\fP
+.br
+\fR#include <time\&.h>\fP
+.br
+
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBPTHREAD_BARRIER_SERIAL_THREAD\fP   (\-1)"
+.br
+.RI "Returned to one thread when a barrier wait completes\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_CANCEL_ASYNCHRONOUS\fP   0"
+.br
+.RI "Cancellation request acts immediately\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_CANCEL_ENABLE\fP   1"
+.br
+.RI "Thread cancellation is enabled\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_CANCEL_DEFERRED\fP   2"
+.br
+.RI "Cancellation is deferred until a cancellation point\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_CANCEL_DISABLE\fP   3"
+.br
+.RI "Thread cancellation is disabled\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_CANCELED\fP   ((void *)\-1)"
+.br
+.RI "Exit status of a thread cancelled by pthread_cancel()\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_CREATE_DETACHED\fP   0"
+.br
+.RI "Detached thread attribute\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_CREATE_JOINABLE\fP   1"
+.br
+.RI "Joinable thread attribute\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_EXPLICIT_SCHED\fP   0"
+.br
+.RI "Scheduling policy and parameters come from attributes\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_INHERIT_SCHED\fP   1"
+.br
+.RI "Scheduling policy and parameters inherited from creator\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_MUTEX_DEFAULT\fP   0"
+.br
+.RI "Default mutex type\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_MUTEX_ERRORCHECK\fP   1"
+.br
+.RI "Error-checking mutex type\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_MUTEX_NORMAL\fP   3"
+.br
+.RI "Normal (non-error-checking, non-recursive) mutex type\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_MUTEX_RECURSIVE\fP   4"
+.br
+.RI "Recursive mutex type\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_MUTEX_ROBUST\fP   5"
+.br
+.RI "Robust mutex protocol state\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_MUTEX_STALLED\fP   6"
+.br
+.RI "Non-robust (stalled) mutex protocol state\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_ONCE_INIT\fP   { 0 }"
+.br
+.RI "Static initialization value for \fBpthread_once_t\fP\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_PRIO_INHERIT\fP   0"
+.br
+.RI "Priority inheritance mutex protocol\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_PRIO_NONE\fP   1"
+.br
+.RI "No priority inheritance or ceiling protocol\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_PRIO_PROTECT\fP   2"
+.br
+.RI "Priority ceiling mutex protocol\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_PROCESS_SHARED\fP   0"
+.br
+.RI "Object may be shared across processes\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_PROCESS_PRIVATE\fP   1"
+.br
+.RI "Object is private to the creating process\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_SCOPE_PROCESS\fP   0"
+.br
+.RI "Process-wide scheduling contention scope\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_SCOPE_SYSTEM\fP   1"
+.br
+.RI "System-wide scheduling contention scope\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_COND_INITIALIZER\fP   { 0 }"
+.br
+.RI "Static initializer for pthread_cond_t\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_MUTEX_INITIALIZER\fP   { 0 }"
+.br
+.RI "Static initializer for pthread_mutex_t\&. "
+.ti -1c
+.RI "#define \fBPTHREAD_RWLOCK_INITIALIZER\fP   { 0 }"
+.br
+.RI "Static initializer for pthread_rwlock_t\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBpthread_atfork\fP (void(*)(void), void(*)(void), void(*)(void))"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_destroy\fP (\fBpthread_attr_t\fP *)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_getdetachstate\fP (const \fBpthread_attr_t\fP *, int *)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_getguardsize\fP (const \fBpthread_attr_t\fP *restrict, \fBsize_t\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_getinheritsched\fP (const \fBpthread_attr_t\fP *restrict, int *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_getschedparam\fP (const \fBpthread_attr_t\fP *restrict, struct \fBsched_param\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_getschedpolicy\fP (const \fBpthread_attr_t\fP *restrict, int *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_getscope\fP (const \fBpthread_attr_t\fP *restrict, int *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_getstack\fP (const \fBpthread_attr_t\fP *restrict, void **restrict, \fBsize_t\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_getstacksize\fP (const \fBpthread_attr_t\fP *restrict, \fBsize_t\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_init\fP (\fBpthread_attr_t\fP *)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_setdetachstate\fP (\fBpthread_attr_t\fP *, int)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_setguardsize\fP (\fBpthread_attr_t\fP *, \fBsize_t\fP)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_setinheritsched\fP (\fBpthread_attr_t\fP *, int)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_setschedparam\fP (\fBpthread_attr_t\fP *restrict, const struct \fBsched_param\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_setschedpolicy\fP (\fBpthread_attr_t\fP *, int)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_setscope\fP (\fBpthread_attr_t\fP *, int)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_setstack\fP (\fBpthread_attr_t\fP *, void *, \fBsize_t\fP)"
+.br
+.ti -1c
+.RI "int \fBpthread_attr_setstacksize\fP (\fBpthread_attr_t\fP *, \fBsize_t\fP)"
+.br
+.ti -1c
+.RI "int \fBpthread_barrier_destroy\fP (pthread_barrier_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_barrier_init\fP (pthread_barrier_t *restrict, const pthread_barrierattr_t *restrict, unsigned)"
+.br
+.ti -1c
+.RI "int \fBpthread_barrier_wait\fP (pthread_barrier_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_barrierattr_destroy\fP (pthread_barrierattr_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_barrierattr_getpshared\fP (const pthread_barrierattr_t *restrict, int *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_barrierattr_init\fP (pthread_barrierattr_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_barrierattr_setpshared\fP (pthread_barrierattr_t *, int)"
+.br
+.ti -1c
+.RI "int \fBpthread_cancel\fP (\fBpthread_t\fP)"
+.br
+.ti -1c
+.RI "int \fBpthread_cond_broadcast\fP (pthread_cond_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_cond_clockwait\fP (pthread_cond_t *restrict, pthread_mutex_t *restrict, \fBclockid_t\fP, const struct \fBtimespec\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_cond_destroy\fP (pthread_cond_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_cond_init\fP (pthread_cond_t *restrict, const pthread_condattr_t *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_cond_signal\fP (pthread_cond_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_cond_timedwait\fP (pthread_cond_t *restrict, pthread_mutex_t *restrict, const struct \fBtimespec\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_cond_wait\fP (pthread_cond_t *restrict, pthread_mutex_t *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_condattr_destroy\fP (pthread_condattr_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_condattr_getclock\fP (const pthread_condattr_t *restrict, \fBclockid_t\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_condattr_getpshared\fP (const pthread_condattr_t *restrict, int *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_condattr_init\fP (pthread_condattr_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_condattr_setclock\fP (pthread_condattr_t *, \fBclockid_t\fP)"
+.br
+.ti -1c
+.RI "int \fBpthread_condattr_setpshared\fP (pthread_condattr_t *, int)"
+.br
+.ti -1c
+.RI "int \fBpthread_create\fP (\fBpthread_t\fP *restrict, const \fBpthread_attr_t\fP *restrict, void *(*)(void *), void *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_detach\fP (\fBpthread_t\fP)"
+.br
+.ti -1c
+.RI "int \fBpthread_equal\fP (\fBpthread_t\fP, \fBpthread_t\fP)"
+.br
+.ti -1c
+.RI "_Noreturn void \fBpthread_exit\fP (void *)"
+.br
+.ti -1c
+.RI "int \fBpthread_getcpuclockid\fP (\fBpthread_t\fP, \fBclockid_t\fP *)"
+.br
+.ti -1c
+.RI "int \fBpthread_getschedparam\fP (\fBpthread_t\fP, int *restrict, struct \fBsched_param\fP *restrict)"
+.br
+.ti -1c
+.RI "void * \fBpthread_getspecific\fP (\fBpthread_key_t\fP)"
+.br
+.ti -1c
+.RI "int \fBpthread_join\fP (\fBpthread_t\fP, void **)"
+.br
+.ti -1c
+.RI "int \fBpthread_key_create\fP (\fBpthread_key_t\fP *, void(*)(void *))"
+.br
+.ti -1c
+.RI "int \fBpthread_key_delete\fP (\fBpthread_key_t\fP)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutex_clocklock\fP (pthread_mutex_t *restrict, \fBclockid_t\fP, const struct \fBtimespec\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutex_consistent\fP (pthread_mutex_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutex_destroy\fP (pthread_mutex_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutex_getprioceiling\fP (const pthread_mutex_t *restrict, int *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutex_init\fP (pthread_mutex_t *restrict, const pthread_mutexattr_t *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutex_lock\fP (pthread_mutex_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutex_setprioceiling\fP (pthread_mutex_t *restrict, int, int *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutex_timedlock\fP (pthread_mutex_t *restrict, const struct \fBtimespec\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutex_trylock\fP (pthread_mutex_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutex_unlock\fP (pthread_mutex_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutexattr_destroy\fP (pthread_mutexattr_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutexattr_getprioceiling\fP (const pthread_mutexattr_t *restrict, int *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutexattr_getprotocol\fP (const pthread_mutexattr_t *restrict, int *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutexattr_getpshared\fP (const pthread_mutexattr_t *restrict, int *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutexattr_getrobust\fP (const pthread_mutexattr_t *restrict, int *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutexattr_gettype\fP (const pthread_mutexattr_t *restrict, int *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutexattr_init\fP (pthread_mutexattr_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutexattr_setprioceiling\fP (pthread_mutexattr_t *, int)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutexattr_setprotocol\fP (pthread_mutexattr_t *, int)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutexattr_setpshared\fP (pthread_mutexattr_t *, int)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutexattr_setrobust\fP (pthread_mutexattr_t *, int)"
+.br
+.ti -1c
+.RI "int \fBpthread_mutexattr_settype\fP (pthread_mutexattr_t *, int)"
+.br
+.ti -1c
+.RI "int \fBpthread_once\fP (\fBpthread_once_t\fP *, void(*)(void))"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlock_destroy\fP (pthread_rwlock_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlock_init\fP (pthread_rwlock_t *restrict, const pthread_rwlockattr_t *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlock_clockrdlock\fP (pthread_rwlock_t *restrict, \fBclockid_t\fP, const struct \fBtimespec\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlock_clockwrlock\fP (pthread_rwlock_t *restrict, \fBclockid_t\fP, const struct \fBtimespec\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlock_rdlock\fP (pthread_rwlock_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlock_timedrdlock\fP (pthread_rwlock_t *restrict, const struct \fBtimespec\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlock_timedwrlock\fP (pthread_rwlock_t *restrict, const struct \fBtimespec\fP *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlock_tryrdlock\fP (pthread_rwlock_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlock_trywrlock\fP (pthread_rwlock_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlock_unlock\fP (pthread_rwlock_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlock_wrlock\fP (pthread_rwlock_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlockattr_destroy\fP (pthread_rwlockattr_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlockattr_getpshared\fP (const pthread_rwlockattr_t *restrict, int *restrict)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlockattr_init\fP (pthread_rwlockattr_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_rwlockattr_setpshared\fP (pthread_rwlockattr_t *, int)"
+.br
+.ti -1c
+.RI "\fBpthread_t\fP \fBpthread_self\fP (void)"
+.br
+.ti -1c
+.RI "int \fBpthread_setcancelstate\fP (int, int *)"
+.br
+.ti -1c
+.RI "int \fBpthread_setcanceltype\fP (int, int *)"
+.br
+.ti -1c
+.RI "int \fBpthread_setschedparam\fP (\fBpthread_t\fP, int, const struct \fBsched_param\fP *)"
+.br
+.ti -1c
+.RI "int \fBpthread_setschedprio\fP (\fBpthread_t\fP, int)"
+.br
+.ti -1c
+.RI "int \fBpthread_setspecific\fP (\fBpthread_key_t\fP, const void *)"
+.br
+.ti -1c
+.RI "int \fBpthread_spin_destroy\fP (pthread_spinlock_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_spin_init\fP (pthread_spinlock_t *, int)"
+.br
+.ti -1c
+.RI "int \fBpthread_spin_lock\fP (pthread_spinlock_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_spin_trylock\fP (pthread_spinlock_t *)"
+.br
+.ti -1c
+.RI "int \fBpthread_spin_unlock\fP (pthread_spinlock_t *)"
+.br
+.ti -1c
+.RI "void \fBpthread_testcancel\fP (void)"
+.br
+.ti -1c
+.RI "void \fBpthread_cleanup_push\fP (void(*routine)(void *), void *arg)"
+.br
+.ti -1c
+.RI "void \fBpthread_cleanup_pop\fP (int execute)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Threads\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+19 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBpthread\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define PTHREAD_BARRIER_SERIAL_THREAD   (\-1)"
+
+.PP
+Returned to one thread when a barrier wait completes\&. 
+.PP
+Definition at line \fB20\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_CANCEL_ASYNCHRONOUS   0"
+
+.PP
+Cancellation request acts immediately\&. 
+.PP
+Definition at line \fB22\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_CANCEL_DEFERRED   2"
+
+.PP
+Cancellation is deferred until a cancellation point\&. 
+.PP
+Definition at line \fB24\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_CANCEL_DISABLE   3"
+
+.PP
+Thread cancellation is disabled\&. 
+.PP
+Definition at line \fB25\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_CANCEL_ENABLE   1"
+
+.PP
+Thread cancellation is enabled\&. 
+.PP
+Definition at line \fB23\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_CANCELED   ((void *)\-1)"
+
+.PP
+Exit status of a thread cancelled by pthread_cancel()\&. 
+.PP
+Definition at line \fB26\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_COND_INITIALIZER   { 0 }"
+
+.PP
+Static initializer for pthread_cond_t\&. 
+.PP
+Definition at line \fB53\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_CREATE_DETACHED   0"
+
+.PP
+Detached thread attribute\&. 
+.PP
+Definition at line \fB28\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_CREATE_JOINABLE   1"
+
+.PP
+Joinable thread attribute\&. 
+.PP
+Definition at line \fB29\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_EXPLICIT_SCHED   0"
+
+.PP
+Scheduling policy and parameters come from attributes\&. 
+.PP
+Definition at line \fB31\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_INHERIT_SCHED   1"
+
+.PP
+Scheduling policy and parameters inherited from creator\&. 
+.PP
+Definition at line \fB32\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_MUTEX_DEFAULT   0"
+
+.PP
+Default mutex type\&. 
+.PP
+Definition at line \fB34\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_MUTEX_ERRORCHECK   1"
+
+.PP
+Error-checking mutex type\&. 
+.PP
+Definition at line \fB35\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_MUTEX_INITIALIZER   { 0 }"
+
+.PP
+Static initializer for pthread_mutex_t\&. 
+.PP
+Definition at line \fB54\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_MUTEX_NORMAL   3"
+
+.PP
+Normal (non-error-checking, non-recursive) mutex type\&. 
+.PP
+Definition at line \fB36\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_MUTEX_RECURSIVE   4"
+
+.PP
+Recursive mutex type\&. 
+.PP
+Definition at line \fB37\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_MUTEX_ROBUST   5"
+
+.PP
+Robust mutex protocol state\&. 
+.PP
+Definition at line \fB38\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_MUTEX_STALLED   6"
+
+.PP
+Non-robust (stalled) mutex protocol state\&. 
+.PP
+Definition at line \fB39\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_ONCE_INIT   { 0 }"
+
+.PP
+Static initialization value for \fBpthread_once_t\fP\&. 
+.PP
+Definition at line \fB41\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_PRIO_INHERIT   0"
+
+.PP
+Priority inheritance mutex protocol\&. 
+.PP
+Definition at line \fB43\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_PRIO_NONE   1"
+
+.PP
+No priority inheritance or ceiling protocol\&. 
+.PP
+Definition at line \fB44\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_PRIO_PROTECT   2"
+
+.PP
+Priority ceiling mutex protocol\&. 
+.PP
+Definition at line \fB45\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_PROCESS_PRIVATE   1"
+
+.PP
+Object is private to the creating process\&. 
+.PP
+Definition at line \fB48\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_PROCESS_SHARED   0"
+
+.PP
+Object may be shared across processes\&. 
+.PP
+Definition at line \fB47\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_RWLOCK_INITIALIZER   { 0 }"
+
+.PP
+Static initializer for pthread_rwlock_t\&. 
+.PP
+Definition at line \fB55\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_SCOPE_PROCESS   0"
+
+.PP
+Process-wide scheduling contention scope\&. 
+.PP
+Definition at line \fB50\fP of file \fBpthread\&.h\fP\&.
+.SS "#define PTHREAD_SCOPE_SYSTEM   1"
+
+.PP
+System-wide scheduling contention scope\&. 
+.PP
+Definition at line \fB51\fP of file \fBpthread\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

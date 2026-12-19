@@ -1,0 +1,76 @@
+.TH "sched_param" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+sched_param \- Scheduling parameters for a process or thread\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <sched\&.h>\fP
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "int \fBsched_priority\fP"
+.br
+.RI "Process or thread execution scheduling priority\&. "
+.ti -1c
+.RI "int \fBsched_ss_low_priority\fP"
+.br
+.RI "Low scheduling priority for sporadic server\&. "
+.ti -1c
+.RI "struct \fBtimespec\fP \fBsched_ss_repl_period\fP"
+.br
+.RI "Replenishment period for sporadic server\&. "
+.ti -1c
+.RI "struct \fBtimespec\fP \fBsched_ss_init_budget\fP"
+.br
+.RI "Initial budget for sporadic server\&. "
+.ti -1c
+.RI "int \fBsched_ss_max_repl\fP"
+.br
+.RI "Maximum pending replenishments for sporadic server\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Scheduling parameters for a process or thread\&. 
+.PP
+Definition at line \fB24\fP of file \fBsched\&.h\fP\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "int sched_param::sched_priority"
+
+.PP
+Process or thread execution scheduling priority\&. 
+.PP
+Definition at line \fB26\fP of file \fBsched\&.h\fP\&.
+.SS "struct \fBtimespec\fP sched_param::sched_ss_init_budget"
+
+.PP
+Initial budget for sporadic server\&. 
+.PP
+Definition at line \fB29\fP of file \fBsched\&.h\fP\&.
+.SS "int sched_param::sched_ss_low_priority"
+
+.PP
+Low scheduling priority for sporadic server\&. 
+.PP
+Definition at line \fB27\fP of file \fBsched\&.h\fP\&.
+.SS "int sched_param::sched_ss_max_repl"
+
+.PP
+Maximum pending replenishments for sporadic server\&. 
+.PP
+Definition at line \fB30\fP of file \fBsched\&.h\fP\&.
+.SS "struct \fBtimespec\fP sched_param::sched_ss_repl_period"
+
+.PP
+Replenishment period for sporadic server\&. 
+.PP
+Definition at line \fB28\fP of file \fBsched\&.h\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.
