@@ -1,0 +1,286 @@
+.TH "include/regex.h" 3 "Version 0.1" "LibC" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+include/regex.h \- Regular expression matching types\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+\fR#include <libc_common\&.h>\fP
+.br
+\fR#include <stddef\&.h>\fP
+.br
+
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "struct \fBregex_t\fP"
+.br
+.RI "Compiled regular expression structure\&. "
+.ti -1c
+.RI "struct \fBregmatch_t\fP"
+.br
+.RI "Subexpression match offsets for regexec()\&. "
+.in -1c
+.SS "Macros"
+
+.in +1c
+.ti -1c
+.RI "#define \fBREG_EXTENDED\fP   (1 << 0)"
+.br
+.RI "Use Extended Regular Expressions\&. "
+.ti -1c
+.RI "#define \fBREG_ICASE\fP   (1 << 1)"
+.br
+.RI "Perform pattern matching in a case-insensitive manner\&. "
+.ti -1c
+.RI "#define \fBREG_MINIMAL\fP   (1 << 2)"
+.br
+.RI "Change default matching behavior to leftmost shortest possible match\&. "
+.ti -1c
+.RI "#define \fBREG_NOSUB\fP   (1 << 3)"
+.br
+.RI "Report only success or fail in regexec()\&. "
+.ti -1c
+.RI "#define \fBREG_NEWLINE\fP   (1 << 4)"
+.br
+.RI "Change the handling of <newline>\&. "
+.ti -1c
+.RI "#define \fBREG_NOTBOL\fP   (1 << 0)"
+.br
+.RI "'^' does not match the beginning of string "
+.ti -1c
+.RI "#define \fBREG_NOTEOL\fP   (1 << 1)"
+.br
+.RI "'$' does not match the end of string "
+.ti -1c
+.RI "#define \fBREG_NOMATCH\fP   1"
+.br
+.RI "regexec() failed to match "
+.ti -1c
+.RI "#define \fBREG_BADPAT\fP   2"
+.br
+.RI "Invalid regular expression\&. "
+.ti -1c
+.RI "#define \fBREG_ECOLLATE\fP   3"
+.br
+.RI "Invalid collating element referenced\&. "
+.ti -1c
+.RI "#define \fBREG_ECTYPE\fP   4"
+.br
+.RI "Invalid character class type referenced\&. "
+.ti -1c
+.RI "#define \fBREG_EESCAPE\fP   5"
+.br
+.RI "Trailing <backslash> character in pattern\&. "
+.ti -1c
+.RI "#define \fBREG_ESUBREG\fP   6"
+.br
+.RI "Number in \\digit invalid or in error\&. "
+.ti -1c
+.RI "#define \fBREG_EBRACK\fP   7"
+.br
+.RI ""[]" imbalance "
+.ti -1c
+.RI "#define \fBREG_EPAREN\fP   8"
+.br
+.RI ""\\(\\)" or "()" imbalance "
+.ti -1c
+.RI "#define \fBREG_EBRACE\fP   9"
+.br
+.RI ""\\{\\}" imbalance "
+.ti -1c
+.RI "#define \fBREG_BADBR\fP   10"
+.br
+.RI "Content of "\\{\\}" invalid\&. "
+.ti -1c
+.RI "#define \fBREG_ERANGE\fP   11"
+.br
+.RI "Invalid endpoint in range expression\&. "
+.ti -1c
+.RI "#define \fBREG_ESPACE\fP   12"
+.br
+.RI "Out of memory\&. "
+.ti -1c
+.RI "#define \fBREG_BADRPT\fP   13"
+.br
+.RI "'?', '*', or '+' not preceded by valid regular expression "
+.in -1c
+.SS "Typedefs"
+
+.in +1c
+.ti -1c
+.RI "typedef long \fBregoff_t\fP"
+.br
+.RI "Signed integer type capable of holding the largest value of ptrdiff_t or ssize_t\&. "
+.in -1c
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBregcomp\fP (\fBregex_t\fP *restrict, const char *restrict, int)"
+.br
+.ti -1c
+.RI "\fBsize_t\fP \fBregerror\fP (int, const \fBregex_t\fP *restrict, char *restrict, \fBsize_t\fP)"
+.br
+.ti -1c
+.RI "int \fBregexec\fP (const \fBregex_t\fP *restrict, const char *restrict, \fBsize_t\fP, \fBregmatch_t\fP[restrict], int)"
+.br
+.ti -1c
+.RI "void \fBregfree\fP (\fBregex_t\fP *)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Regular expression matching types\&. 
+
+
+.PP
+\fBDate\fP
+.RS 4
+19 December 2026 
+.RE
+.PP
+\fBAuthor\fP
+.RS 4
+Max Tyson 
+.RE
+.PP
+
+.PP
+Definition in file \fBregex\&.h\fP\&.
+.SH "Macro Definition Documentation"
+.PP 
+.SS "#define REG_BADBR   10"
+
+.PP
+Content of "\\{\\}" invalid\&. 
+.PP
+Definition at line \fB64\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_BADPAT   2"
+
+.PP
+Invalid regular expression\&. 
+.PP
+Definition at line \fB56\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_BADRPT   13"
+
+.PP
+'?', '*', or '+' not preceded by valid regular expression 
+.PP
+Definition at line \fB67\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_EBRACE   9"
+
+.PP
+"\\{\\}" imbalance 
+.PP
+Definition at line \fB63\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_EBRACK   7"
+
+.PP
+"[]" imbalance 
+.PP
+Definition at line \fB61\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_ECOLLATE   3"
+
+.PP
+Invalid collating element referenced\&. 
+.PP
+Definition at line \fB57\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_ECTYPE   4"
+
+.PP
+Invalid character class type referenced\&. 
+.PP
+Definition at line \fB58\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_EESCAPE   5"
+
+.PP
+Trailing <backslash> character in pattern\&. 
+.PP
+Definition at line \fB59\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_EPAREN   8"
+
+.PP
+"\\(\\)" or "()" imbalance 
+.PP
+Definition at line \fB62\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_ERANGE   11"
+
+.PP
+Invalid endpoint in range expression\&. 
+.PP
+Definition at line \fB65\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_ESPACE   12"
+
+.PP
+Out of memory\&. 
+.PP
+Definition at line \fB66\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_ESUBREG   6"
+
+.PP
+Number in \\digit invalid or in error\&. 
+.PP
+Definition at line \fB60\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_EXTENDED   (1 << 0)"
+
+.PP
+Use Extended Regular Expressions\&. 
+.PP
+Definition at line \fB46\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_ICASE   (1 << 1)"
+
+.PP
+Perform pattern matching in a case-insensitive manner\&. 
+.PP
+Definition at line \fB47\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_MINIMAL   (1 << 2)"
+
+.PP
+Change default matching behavior to leftmost shortest possible match\&. 
+.PP
+Definition at line \fB48\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_NEWLINE   (1 << 4)"
+
+.PP
+Change the handling of <newline>\&. 
+.PP
+Definition at line \fB50\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_NOMATCH   1"
+
+.PP
+regexec() failed to match 
+.PP
+Definition at line \fB55\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_NOSUB   (1 << 3)"
+
+.PP
+Report only success or fail in regexec()\&. 
+.PP
+Definition at line \fB49\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_NOTBOL   (1 << 0)"
+
+.PP
+'^' does not match the beginning of string 
+.PP
+Definition at line \fB52\fP of file \fBregex\&.h\fP\&.
+.SS "#define REG_NOTEOL   (1 << 1)"
+
+.PP
+'$' does not match the end of string 
+.PP
+Definition at line \fB53\fP of file \fBregex\&.h\fP\&.
+.SH "Typedef Documentation"
+.PP 
+.SS "typedef long \fBregoff_t\fP"
+
+.PP
+Signed integer type capable of holding the largest value of ptrdiff_t or ssize_t\&. 
+.PP
+Definition at line \fB30\fP of file \fBregex\&.h\fP\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for LibC from the source code\&.

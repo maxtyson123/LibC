@@ -37,6 +37,8 @@ var annotated_dup =
     [ "pollfd", "structpollfd.html", "structpollfd" ],
     [ "posix_dent", "structposix__dent.html", "structposix__dent" ],
     [ "protoent", "structprotoent.html", "structprotoent" ],
+    [ "regex_t", "structregex__t.html", "structregex__t" ],
+    [ "regmatch_t", "structregmatch__t.html", "structregmatch__t" ],
     [ "sched_param", "structsched__param.html", "structsched__param" ],
     [ "servent", "structservent.html", "structservent" ],
     [ "sigaction", "structsigaction.html", "structsigaction" ],
